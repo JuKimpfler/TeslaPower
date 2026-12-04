@@ -6,12 +6,17 @@ on:
     tags: ['**']
   pull_request:
   workflow_dispatch:
+    inputs:
+      hires:
+        description: 'HiRes-Renderings via eagle-runner erzeugen'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 jobs:
-  docu:
+  doku-hosted:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -44,7 +49,111 @@ jobs:
               || echo "iBOM fehlgeschlagen fuer $b (wird ignoriert)"
           done
 
-      - name: Upload artifacts
+      - name: Upload hosted docu
+        uses: actions/upload-artifact@v4
+        with:
+          name: docu-hosted
+          path: |
+            renders/
+            pdfs/
+            iBOM/
+          if-no-files-found: ignore
+
+  doku-eagle:
+    if: vars.EAGLE_RUNNER_ENABLED == 'true'
+    continue-on-error: true
+    timeout-minutes: 30
+    runs-on: [self-hosted, eagle]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: eagle-runner Doku
+        run: |
+          shopt -s nullglob
+          boards=($(find . -name '*.brd' -not -path './.git/*'))
+          for b in "${boards[@]}"; do
+            name="$(basename "$b")"
+            eagle-runner --default --json "${name%.*}"
+          done
+          command -v povray-cleanup >/dev/null 2>&1 && povray-cleanup || true
+
+      - name: Upload eagle-runner docu
+        uses: actions/upload-artifact@v4
+        with:
+          name: eagle-runner-docu
+          path: |
+            renders/
+            pdfs/
+            3D/
+          if-no-files-found: ignore
+
+  doku-eagle-hires:
+    if: vars.EAGLE_RUNNER_ENABLED == 'true' && inputs.hires == true
+    continue-on-error: true
+    timeout-minutes: 60
+    runs-on: [self-hosted, eagle]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: eagle-runner HiRes Doku
+        run: |
+          shopt -s nullglob
+          boards=($(find . -name '*.brd' -not -path './.git/*'))
+          for b in "${boards[@]}"; do
+            name="$(basename "$b")"
+            eagle-runner --default -q -i "${name%.*}"
+          done
+          command -v povray-cleanup >/dev/null 2>&1 && povray-cleanup || true
+
+      - name: Upload eagle-runner HiRes docu
+        uses: actions/upload-artifact@v4
+        with:
+          name: eagle-runner-docu-hires
+          path: |
+            renders/
+            pdfs/
+            3D/
+          if-no-files-found: ignore
+
+  publish:
+    needs: [doku-hosted, doku-eagle, doku-eagle-hires]
+    if: >-
+      always() &&
+      needs.doku-hosted.result == 'success' &&
+      (needs.doku-eagle.result == 'success' || needs.doku-eagle.result == 'skipped') &&
+      (needs.doku-eagle-hires.result == 'success' || needs.doku-eagle-hires.result == 'skipped') &&
+      (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download hosted docu
+        uses: actions/download-artifact@v4
+        with:
+          name: docu-hosted
+          path: .
+
+      - name: Overlay eagle-runner docu
+        uses: actions/download-artifact@v4
+        with:
+          name: eagle-runner-docu
+          path: .
+        continue-on-error: true
+
+      - name: Overlay eagle-runner HiRes docu
+        uses: actions/download-artifact@v4
+        with:
+          name: eagle-runner-docu-hires
+          path: .
+        continue-on-error: true
+
+      - name: Merge overlay (HiRes und eagle-runner ersetzen Hosted-Ergebnisse)
+        run: |
+          mkdir -p renders pdfs iBOM 3D
+          echo "--- renders:"; ls renders 2>/dev/null || true
+          echo "--- pdfs:"; ls pdfs 2>/dev/null || true
+          echo "--- 3D:"; ls 3D 2>/dev/null || true
+          echo "--- iBOM:"; ls iBOM 2>/dev/null || true
+
+      - name: Upload merged docu
         uses: actions/upload-artifact@v4
         with:
           name: eagle-docu
@@ -52,22 +161,27 @@ jobs:
             renders/
             pdfs/
             iBOM/
+            3D/
           if-no-files-found: ignore
 
       - name: Publish to eagle-docs branch
-        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
         run: |
           if [ -z "$(ls -A renders 2>/dev/null)" ]; then
             echo "Keine Renders vorhanden."
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git clone --depth 1 --branch eagle-docs "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" eagle-docs-repo 2>/dev/null \
+            || git clone --depth 1 "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" eagle-docs-repo
+          cd eagle-docs-repo
           git checkout --orphan eagle-docs-tmp
           git rm -rf --quiet . 2>/dev/null || true
-          git clean -fdq -e renders -e pdfs -e iBOM
+          git clean -fdq -e renders -e pdfs -e iBOM -e 3D
+          cp -r "$GITHUB_WORKSPACE/renders" "$GITHUB_WORKSPACE/pdfs" "$GITHUB_WORKSPACE/iBOM" . 2>/dev/null || true
+          cp -r "$GITHUB_WORKSPACE/3D" . 2>/dev/null || true
           git add -f -A
-          git commit -m "EAGLE Docu fuer ${GITHUB_SHA::8}"
+          git commit -m "EAGLE Docu fuer ${GITHUB_SHA::8}" || true
           git branch -M eagle-docs
           git push -f origin eagle-docs
 
@@ -76,8 +190,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          zip -r eagle-docu-${GITHUB_REF_NAME}.zip renders pdfs iBOM
+          zip -r "eagle-docu-${GITHUB_REF_NAME}.zip" renders pdfs iBOM 3D
           gh release create "${GITHUB_REF_NAME}" "eagle-docu-${GITHUB_REF_NAME}.zip" \
             --title "${GITHUB_REF_NAME}" \
-            --notes "EAGLE-Dokumentation: Renders, PDFs und iBOM" \
+            --notes "EAGLE-Dokumentation: Renders, PDFs, iBOM und 3D" \
             || gh release upload "${GITHUB_REF_NAME}" "eagle-docu-${GITHUB_REF_NAME}.zip"

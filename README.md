@@ -28,8 +28,11 @@ das Interactive HTML BOM. Die Ergebnisse liegen als Artifact `eagle-docu` am Run
 auf `main` nach [`eagle-docs`](https://github.com/JuKimpfler/TeslaPower/tree/eagle-docs) gepusht und
 bei Tags als ZIP an ein Release angehängt. iBOM via
 [InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom), Renders via
-`scripts/eagle_render.py` direkt aus den Eagle-XML-Dateien (kein EAGLE-Lizenzaufwand; 3D-/POV-Ray-Renderings
-des `eagle-runner` auf GitLab gibt es hier nicht). Rendern lokal:
+`scripts/eagle_render.py` direkt aus den Eagle-XML-Dateien. Zusätzlich kann ein selbstgehosteter
+Runner (Label `eagle`) mit eurem `eagle-runner` die gitlab-identischen Renderings, PDFs und
+3D-/POV-Ray-Ansichten erzeugen: Repo-Variable `EAGLE_RUNNER_ENABLED` auf `true` setzen und den
+Runner mit Label `eagle` verbinden. Die eagle-runner-Ergebnisse überschreiben dann die
+Hosted-Ergebnisse (HiRes optional per workflow_dispatch-Häkchen). Rendern lokal:
 `pip install svglib reportlab pymupdf pypdf && python3 scripts/eagle_render.py Tesla.brd Tesla.sch`
 
 </details>
