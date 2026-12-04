@@ -68,6 +68,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: eagle-runner Doku
+        shell: bash
         run: |
           shopt -s nullglob
           boards=($(find . -name '*.brd' -not -path './.git/*'))
@@ -96,6 +97,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: eagle-runner HiRes Doku
+        shell: bash
         run: |
           shopt -s nullglob
           boards=($(find . -name '*.brd' -not -path './.git/*'))
