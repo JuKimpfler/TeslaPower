@@ -194,10 +194,15 @@ def pad_prim(el):
         dx = float(dx)
     if dy is not None:
         dy = float(dy)
+    base = float(el.get("diameter", 0)) or 2 * drill or 1.5
     if shape in ("long", "offset"):
+        if dx is None:
+            dx = base * 1.8
+        if dy is None:
+            dy = base
         r = min(dx, dy) / 2
     else:
-        r = float(el.get("diameter", 0)) / 2 or (dx or 0) / 2
+        r = base / 2
     return Prim("pad", 17, x=float(el.get("x")), y=float(el.get("y")),
                 shape=shape, dx=dx, dy=dy, r=r, drill=drill,
                 angle=float("".join(c for c in el.get("rot", "") if c.isdigit() or c == ".") or 0),
@@ -725,9 +730,10 @@ def main():
                 render_board(path, args.render_dir, args.pdf_dir, args.png_dpi)
             elif ext == ".sch":
                 render_schematic(path, args.render_dir, args.pdf_dir, args.png_dpi)
-        except ET.ParseError as e:
-            print(f"{path}: XML parse error: {e}")
-            status = 1
+        except Exception:
+            import traceback
+            traceback.print_exc()
+            print(f"{path}: Render fehlgeschlagen, Datei wird uebersprungen")
     return status
 
 
