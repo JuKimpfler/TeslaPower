@@ -6,7 +6,9 @@ Usage: eagle_render.py FILE.brd [FILE.sch ...] [--render-dir renders] [--pdf-dir
 import argparse
 import math
 import os
+import re
 import sys
+import time
 import xml.etree.ElementTree as ET
 
 LAYER_COLORS = {
@@ -29,6 +31,31 @@ DRAW_ORDER = {2: 0, 15: 0, 1: 1, 16: 1, 17: 2, 18: 2, 19: 3, 29: 4, 30: 4,
 
 INK = "#1c2833"
 PIN_COLOR = "#b03a2e"
+
+
+def apply_subst(text, subst):
+    return re.sub(r">([A-Z_]+)", lambda m: subst.get(m.group(1), m.group(0)), text)
+
+
+def split_align(align):
+    ha = va = None
+    for tok in (align or "bottom-left").split("-"):
+        if tok in ("left", "right"):
+            ha = tok
+        elif tok in ("top", "bottom"):
+            va = tok
+        elif tok == "center":
+            if ha is None and va is None:
+                ha = va = "center"
+            elif ha is None:
+                ha = "center"
+            elif va is None:
+                va = "center"
+    return (ha or "left"), (va or "bottom")
+
+
+def flip_h(ha):
+    return {"left": "right", "right": "left", "center": "center"}[ha]
 
 
 def parse_rot(rot):
@@ -81,8 +108,13 @@ class Prim:
             return [(p[0], p[1]) for p in self.points]
         if k == "text":
             size = self.size
-            w = size * 0.7 * max(1, len(self.text))
-            return [(self.x - w / 2, self.y - size), (self.x + w / 2, self.y + size)]
+            w = size * 0.8 * max(1, len(self.text))
+            ha, va = split_align(self.align)
+            if self.mirror:
+                ha = flip_h(ha)
+            x0 = self.x - {"left": 0, "center": w / 2, "right": w}[ha]
+            y0 = self.y + {"bottom": 0, "center": -size / 2, "top": -size}[va]
+            return [(x0, y0), (x0 + w, y0 + size)]
         if k in ("smd",):
             return [(self.x - self.dx / 2, self.y - self.dy / 2),
                     (self.x + self.dx / 2, self.y + self.dy / 2)]
@@ -116,7 +148,7 @@ class Prim:
             p = xf(self.x, self.y)
             return Prim("text", self.layer, x=p[0], y=p[1], text=self.text, size=self.size,
                         angle=self.angle + xf.angle, mirror=(self.mirror != xf.mirror),
-                        color=self.color, anchor=self.anchor)
+                        color=self.color, align=self.align)
         if k == "smd":
             pts = [(-self.dx / 2, -self.dy / 2), (self.dx / 2, -self.dy / 2),
                    (self.dx / 2, self.dy / 2), (-self.dx / 2, self.dy / 2)]
@@ -132,6 +164,11 @@ class Prim:
             p = xf(self.x, self.y)
             return Prim(k, self.layer, x=p[0], y=p[1], r=self.r,
                         drill=getattr(self, "drill", 0), color=self.color)
+        if k == "pin":
+            p = xf(self.x, self.y)
+            return Prim("pin", self.layer, x=p[0], y=p[1], angle=self.angle + xf.angle,
+                        mirror=(self.mirror != xf.mirror), name=self.name,
+                        visible=self.visible, length=self.length, color=self.color)
         return None
 
 
@@ -173,13 +210,16 @@ def collect_rect(el, layer_default=None):
                 w=float(el.get("width", 0)), fill=False, color=None)
 
 
-def collect_text(el, layer_default=None, default_size=1.27):
+def collect_text(el, layer_default=None, default_size=1.27, subst=None):
     layer = int(el.get("layer", layer_default or 0))
     mirror, angle = parse_rot(el.get("rot", "R0"))
+    text = (el.text or "").strip()
+    if subst:
+        text = apply_subst(text, subst)
     return Prim("text", layer, x=float(el.get("x")), y=float(el.get("y")),
-                text=(el.text or "").strip(), size=float(el.get("size", default_size)),
+                text=text, size=float(el.get("size", default_size)),
                 angle=angle, mirror=mirror, color=None,
-                anchor=el.get("align", "bottom-left"))
+                align=el.get("align", "bottom-left"))
 
 
 def mirror_layer(layer):
@@ -272,14 +312,15 @@ def collect_board_prims(root):
             prims.append(Prim("text", int(attr.get("layer", 25)), x=float(attr.get("x")),
                               y=float(attr.get("y")), text=text,
                               size=float(attr.get("size", 1.27)), angle=angle,
-                              mirror=mirror, color=None, anchor=attr.get("align", "bottom-left")))
+                              mirror=mirror, color=None,
+                              align=attr.get("align", "bottom-left")))
         if not smashed:
             prims.append(Prim("text", 25, x=ex, y=ey, text=elem.get("name"),
                               size=1.27, angle=xf.angle, mirror=xf.mirror,
-                              color=None, anchor="center"))
+                              color=None, align="center"))
             prims.append(Prim("text", 27, x=ex, y=ey - 1.7, text=elem.get("value"),
                               size=1.27, angle=xf.angle, mirror=xf.mirror,
-                              color=None, anchor="center"))
+                              color=None, align="center"))
     return prims
 
 
@@ -343,12 +384,17 @@ def load_sch_symbol_lookup(root):
     return symbols, devicesets
 
 
-def collect_sch_prims(root):
+def collect_sch_prims(root, drawing_name=""):
     sch = root.find("drawing/schematic")
     symbols, devicesets = load_sch_symbol_lookup(root)
     parts = {p.get("name"): p for p in sch.find("parts").findall("part")}
+    sheet_elems = sch.find("sheets").findall("sheet")
+    now = time.strftime("%d.%m.%Y %H:%M")
     sheets = []
-    for sheet in sch.find("sheets").findall("sheet"):
+    for sheet_idx, sheet in enumerate(sheet_elems, 1):
+        global_subst = {"SHEET": f"{sheet_idx}/{len(sheet_elems)}",
+                        "DRAWING_NAME": drawing_name,
+                        "LAST_DATE_TIME": now}
         prims = []
         plain = sheet.find("plain")
         if plain is not None:
@@ -356,7 +402,7 @@ def collect_sch_prims(root):
                 if el.tag == "wire":
                     prims.append(collect_wire(el))
                 elif el.tag == "text":
-                    prims.append(collect_text(el))
+                    prims.append(collect_text(el, subst=global_subst))
                 elif el.tag == "frame":
                     prims.append(Prim("rect", 94, x1=float(el.get("x1")), y1=float(el.get("y1")),
                                       x2=float(el.get("x2")), y2=float(el.get("y2")),
@@ -382,14 +428,30 @@ def collect_sch_prims(root):
             sym = symbols.get((part.get("library"), gate.get("symbol")))
             if sym is None:
                 continue
+            subst = dict(global_subst, NAME=part.get("name"), VALUE=part.get("value") or "")
             xf = make_xform(float(inst.get("x")), float(inst.get("y")), inst.get("rot", "R0"))
             for ch in sym:
-                p = collect_symbol_el(ch)
+                p = collect_symbol_el(ch, subst)
                 if p is None:
                     continue
                 t = p.transform(xf)
                 if t is not None:
                     prims.append(t)
+            for attr in inst.findall("attribute"):
+                aname = attr.get("name")
+                text = attr.get("value")
+                if text is None:
+                    text = {"NAME": subst["NAME"], "VALUE": subst["VALUE"],
+                            "SHEET": subst["SHEET"], "DRAWING_NAME": subst["DRAWING_NAME"],
+                            "LAST_DATE_TIME": subst["LAST_DATE_TIME"]}.get(aname, "")
+                if not text:
+                    continue
+                mirror, angle = parse_rot(attr.get("rot", "R0"))
+                prims.append(Prim("text", int(attr.get("layer", 95)), x=float(attr.get("x")),
+                                  y=float(attr.get("y")), text=text,
+                                  size=float(attr.get("size", 1.27)), angle=angle,
+                                  mirror=mirror, color=None,
+                                  align=attr.get("align", "bottom-left")))
         for net in sheet.findall("nets/net"):
             for seg in net.findall("segment"):
                 for el in seg:
@@ -403,7 +465,7 @@ def collect_sch_prims(root):
                         prims.append(Prim("text", 91, x=float(el.get("x")), y=float(el.get("y")),
                                           text=net.get("name"), size=float(el.get("size", 2.54)),
                                           angle=angle, mirror=mirror, color=None,
-                                          anchor=el.get("xref") and "bottom-left" or "bottom-left"))
+                                          align="bottom-left"))
                     elif el.tag == "text":
                         prims.append(collect_text(el))
         for bus in sheet.findall("busses/bus"):
@@ -418,12 +480,12 @@ def collect_sch_prims(root):
                         prims.append(Prim("text", 92, x=float(el.get("x")), y=float(el.get("y")),
                                           text=bus.get("name"), size=float(el.get("size", 2.54)),
                                           angle=angle, mirror=mirror, color=None,
-                                          anchor="bottom-left"))
+                                          align="bottom-left"))
         sheets.append(prims)
     return sheets
 
 
-def collect_symbol_el(ch):
+def collect_symbol_el(ch, subst=None):
     if ch.tag == "wire":
         return collect_wire(ch)
     if ch.tag == "polygon":
@@ -433,12 +495,13 @@ def collect_symbol_el(ch):
     if ch.tag == "rectangle":
         return collect_rect(ch)
     if ch.tag == "text":
-        return collect_text(ch)
+        return collect_text(ch, subst=subst)
     if ch.tag == "pin":
         mirror, angle = parse_rot(ch.get("rot", "R0"))
         return Prim("pin", 93, x=float(ch.get("x")), y=float(ch.get("y")),
                     angle=angle, mirror=mirror, name=ch.get("name"),
-                    visible=ch.get("visible", "pin") != "off", color=None)
+                    visible=ch.get("visible", "pin"), length=ch.get("length", "short"),
+                    color=None)
     if ch.tag == "frame":
         return Prim("rect", 94, x1=float(ch.get("x1")), y1=float(ch.get("y1")),
                     x2=float(ch.get("x2")), y2=float(ch.get("y2")),
@@ -483,10 +546,10 @@ def svg_for(prims, dark, layers_filter=None, mirror_x=False):
         pts.extend(p.bbox())
     if not pts:
         return None, None
-    xmin = min(p[0] for p in pts) - 3
-    xmax = max(p[0] for p in pts) + 3
-    ymin = min(p[1] for p in pts) - 3
-    ymax = max(p[1] for p in pts) + 3
+    xmin = min(p[0] for p in pts) - 5
+    xmax = max(p[0] for p in pts) + 5
+    ymin = min(p[1] for p in pts) - 5
+    ymax = max(p[1] for p in pts) + 5
     W, H = xmax - xmin, ymax - ymin
 
     def X(x, y):
@@ -545,26 +608,43 @@ def svg_for(prims, dark, layers_filter=None, mirror_x=False):
             out.append(f'<circle cx="{cx:.4f}" cy="{cy:.4f}" r="{p.r:.4f}" fill="{col}"/>')
         elif k == "pin":
             cx, cy = X(p.x, p.y)
-            out.append(f'<circle cx="{cx:.4f}" cy="{cy:.4f}" r="0.4" fill="{col}"/>')
-            if p.visible and p.name and p.name != "?P":
-                a = math.radians(p.angle)
-                dx = -math.cos(a) * 1.6
-                dy = math.sin(a) * 1.6
-                lx, ly = cx + (dx if not mirror_x else -dx), cy + dy
-                out.append(f'<text x="{lx:.3f}" y="{ly:.3f}" font-size="1.0" fill="{col}" '
-                           f'text-anchor="middle" font-family="Helvetica,Arial,sans-serif">'
-                           f'{esc(p.name)}</text>')
+            a = math.radians(p.angle)
+            length_mm = {"point": 0.0, "short": 2.54, "middle": 5.08, "long": 7.62}.get(p.length, 2.54)
+            if length_mm > 0:
+                bx, by = X(p.x + math.cos(a) * length_mm, p.y + math.sin(a) * length_mm)
+                out.append(f'<line x1="{cx:.4f}" y1="{cy:.4f}" x2="{bx:.4f}" y2="{by:.4f}" '
+                           f'stroke="{col}" stroke-width="0.15"/>')
+            out.append(f'<circle cx="{cx:.4f}" cy="{cy:.4f}" r="0.25" fill="{col}"/>')
+            if p.visible != "off" and p.name:
+                dx, dyv = math.cos(a), math.sin(a)
+                nx, ny = X(p.x - dx * 1.2, p.y - dyv * 1.2)
+                if abs(dx) > abs(dyv):
+                    align = "bottom-right" if dx > 0 else "bottom-left"
+                else:
+                    align = "top-center" if dyv > 0 else "bottom-center"
+                out.append(text_svg(p.name, nx, ny, 1.016, col, align, 0, False, mirror_x))
         elif k == "text":
             cx, cy = X(p.x, p.y)
-            ang = -p.angle
-            sx = (-1 if p.mirror else 1) * (-1 if mirror_x else 1)
-            t = (f'<text x="0" y="0" font-size="{p.size:.3f}" fill="{col}" '
-                 f'text-anchor="middle" font-family="Helvetica,Arial,sans-serif" '
-                 f'dominant-baseline="middle">{esc(p.text)}</text>')
-            out.append(f'<g transform="translate({cx:.4f} {cy:.4f}) rotate({ang:.2f}) '
-                       f'scale({sx} 1)">{t}</g>')
+            out.append(text_svg(p.text, cx, cy, p.size, col, p.align,
+                                -p.angle, p.mirror, mirror_x))
     out.append("</svg>")
     return "\n".join(out), (W, H)
+
+
+def text_svg(text, cx, cy, size, col, align, angle, mirror, mirror_x=False):
+    ha, va = split_align(align)
+    sx = (-1 if mirror else 1) * (-1 if mirror_x else 1)
+    if sx < 0:
+        ha = flip_h(ha)
+    anchor = {"left": "start", "center": "middle", "right": "end"}[ha]
+    if sx < 0:
+        anchor = {"start": "end", "end": "start", "middle": "middle"}[anchor]
+    dy = {"bottom": size * 0.2, "center": size * 0.35, "top": size * 0.8}[va]
+    t = (f'<text x="0" y="{dy:.3f}" font-size="{size:.3f}" fill="{col}" '
+         f'text-anchor="{anchor}" font-family="Helvetica,Arial,sans-serif">'
+         f'{esc(text)}</text>')
+    return (f'<g transform="translate({cx:.4f} {cy:.4f}) rotate({angle:.2f}) '
+            f'scale({sx} 1)">{t}</g>')
 
 
 def pad_svg(p, cx, cy, col):
@@ -686,7 +766,7 @@ def render_board(path, render_dir, pdf_dir, dpi):
 def render_schematic(path, render_dir, pdf_dir, dpi):
     name = os.path.splitext(os.path.basename(path))[0]
     root = ET.parse(path).getroot()
-    sheets = collect_sch_prims(root)
+    sheets = collect_sch_prims(root, drawing_name=name)
     pages = []
     for i, prims in enumerate(sheets, 1):
         svg, _ = svg_for(prims, dark=False)
