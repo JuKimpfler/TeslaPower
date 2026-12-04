@@ -22,7 +22,7 @@ jobs:
 
       - name: Install tools
         run: |
-          pip install svglib reportlab pymupdf jsonschema
+          pip install svglib reportlab pymupdf pypdf jsonschema
           pip install --no-deps git+https://github.com/openscopeproject/InteractiveHtmlBom.git
 
       - name: Render EAGLE files
