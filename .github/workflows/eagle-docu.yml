@@ -66,7 +66,6 @@ jobs:
           git checkout --orphan eagle-docs-tmp
           git rm -rf --quiet . 2>/dev/null || true
           git clean -fdq -e renders -e pdfs -e iBOM
-          cp -r renders pdfs iBOM .
           git add -f -A
           git commit -m "EAGLE Docu fuer ${GITHUB_SHA::8}"
           git branch -M eagle-docs
