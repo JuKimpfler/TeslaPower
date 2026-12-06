@@ -10872,7 +10872,7 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <attribute name="URSPRUNG" value="TeslaPower"/>
 <attribute name="VERSION" value="V1"/>
 </part>
-<part name="J1" library="1_Robo-Connect" deviceset="XT60?-M" device="PW" package3d_urn="urn:adsk.eagle:package:26685209/26" value="0-48V/2-3A"/>
+<part name="J1" library="1_Robo-Connect" deviceset="XT60?-M" device="UPB" package3d_urn="urn:adsk.eagle:package:26685200/6" value="0-48V/2-3A"/>
 <part name="SUPPLY1" library="1_Robo-Supply" deviceset="VBAT" device="" value="VPow"/>
 <part name="F1" library="1_Robo-Classic" deviceset="FUSE" device="_SHK20L" package3d_urn="urn:adsk.eagle:package:26611723/4" value="5A"/>
 <part name="D1" library="diode" library_urn="urn:adsk.eagle:library:210" deviceset="DIODE-" device="SMC" package3d_urn="urn:adsk.eagle:package:43425/2" value="MURS360"/>
@@ -10902,7 +10902,7 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <part name="FRAME2" library="1_Robo-Classic" deviceset="RAHMEN_A4_8Z-19S_RAG" device=""/>
 <part name="J4" library="1_Robo-Connect" deviceset="XT60?-M" device="UPB" package3d_urn="urn:adsk.eagle:package:26685200/6"/>
 <part name="GND10" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="C6" library="1_Robo-Passiv" deviceset="CPOL-EU_*-?" device="D8" package3d_urn="urn:adsk.eagle:package:34883218/7" technology="100U-25V" value="100µ/25V"/>
+<part name="C6" library="1_Robo-Passiv" deviceset="CPOL-EU_*-?" device="E2.5-6.3" package3d_urn="urn:adsk.eagle:package:26767787/5" technology="100U-25V" value="100µ/25V"/>
 <part name="GND11" library="1_Robo-Supply" deviceset="GND" device=""/>
 <part name="IC1" library="1_Robo-IC" deviceset="TSR_1-*" device="" package3d_urn="urn:adsk.eagle:package:26714421/4" technology="2450"/>
 <part name="GND12" library="1_Robo-Supply" deviceset="GND" device=""/>
@@ -10934,7 +10934,6 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <part name="IC2" library="74xx-eu" library_urn="urn:adsk.eagle:library:85" deviceset="74*14" device="N" package3d_urn="urn:adsk.eagle:package:16407/2" technology="HC">
 <attribute name="SPICEPREFIX" value="I"/>
 </part>
-<part name="JP2" library="1_Robo-Switch" deviceset="SJ" device="" package3d_urn="urn:adsk.eagle:package:26779414/7"/>
 <part name="SUPPLY7" library="1_Robo-Supply" deviceset="+5V" device=""/>
 <part name="GND15" library="1_Robo-Supply" deviceset="GND" device=""/>
 <part name="IC3" library="74xx-eu" library_urn="urn:adsk.eagle:library:85" deviceset="74*08" device="N" package3d_urn="urn:adsk.eagle:package:16407/2" technology="HC"/>
@@ -10963,6 +10962,8 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <part name="C11" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
 <part name="GND24" library="1_Robo-Supply" deviceset="GND" device=""/>
 <part name="SUPPLY13" library="1_Robo-Supply" deviceset="VBAT-3S" device=""/>
+<part name="C12" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
+<part name="GND1" library="1_Robo-Supply" deviceset="GND" device=""/>
 </parts>
 <sheets>
 <sheet>
@@ -11377,22 +11378,22 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <instance part="GND11" gate="GND" x="35.56" y="152.4" smashed="yes" grouprefs="12V-&gt;5V">
 <attribute name="VALUE" x="33.02" y="149.86" size="1.778" layer="96"/>
 </instance>
-<instance part="IC1" gate="G$1" x="58.42" y="175.26" smashed="yes" grouprefs="12V-&gt;5V">
-<attribute name="NAME" x="50.8" y="180.975" size="1.778" layer="95"/>
-<attribute name="VALUE" x="50.8" y="178.435" size="1.778" layer="96"/>
+<instance part="IC1" gate="G$1" x="63.5" y="175.26" smashed="yes" grouprefs="12V-&gt;5V">
+<attribute name="NAME" x="55.88" y="180.975" size="1.778" layer="95"/>
+<attribute name="VALUE" x="55.88" y="178.435" size="1.778" layer="96"/>
 </instance>
-<instance part="GND12" gate="GND" x="58.42" y="152.4" smashed="yes" grouprefs="12V-&gt;5V">
-<attribute name="VALUE" x="55.88" y="149.86" size="1.778" layer="96"/>
+<instance part="GND12" gate="GND" x="63.5" y="152.4" smashed="yes" grouprefs="12V-&gt;5V">
+<attribute name="VALUE" x="60.96" y="149.86" size="1.778" layer="96"/>
 </instance>
-<instance part="C7" gate="G$1" x="76.2" y="165.1" smashed="yes" grouprefs="12V-&gt;5V">
-<attribute name="NAME" x="77.47" y="166.878" size="1.778" layer="95"/>
-<attribute name="VALUE" x="77.47" y="163.322" size="1.778" layer="96" align="top-left"/>
+<instance part="C7" gate="G$1" x="81.28" y="165.1" smashed="yes" grouprefs="12V-&gt;5V">
+<attribute name="NAME" x="82.55" y="166.878" size="1.778" layer="95"/>
+<attribute name="VALUE" x="82.55" y="163.322" size="1.778" layer="96" align="top-left"/>
 </instance>
-<instance part="GND13" gate="GND" x="76.2" y="152.4" smashed="yes" grouprefs="12V-&gt;5V">
-<attribute name="VALUE" x="73.66" y="149.86" size="1.778" layer="96"/>
+<instance part="GND13" gate="GND" x="81.28" y="152.4" smashed="yes" grouprefs="12V-&gt;5V">
+<attribute name="VALUE" x="78.74" y="149.86" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY4" gate="+5V" x="88.9" y="177.8" smashed="yes" grouprefs="12V-&gt;5V">
-<attribute name="VALUE" x="88.9" y="180.975" size="1.778" layer="96" align="bottom-center"/>
+<instance part="SUPPLY4" gate="+5V" x="93.98" y="177.8" smashed="yes" grouprefs="12V-&gt;5V">
+<attribute name="VALUE" x="93.98" y="180.975" size="1.778" layer="96" align="bottom-center"/>
 </instance>
 <instance part="SUPPLY5" gate="G$1" x="15.24" y="177.8" smashed="yes" grouprefs="12V-&gt;5V">
 <attribute name="VALUE" x="15.24" y="183.515" size="1.778" layer="96" align="bottom-center"/>
@@ -11482,10 +11483,6 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <instance part="IC2" gate="A" x="73.66" y="88.9" smashed="yes" grouprefs="ANTENNE">
 <attribute name="NAME" x="74.93" y="92.075" size="1.778" layer="95"/>
 <attribute name="VALUE" x="74.93" y="83.82" size="1.778" layer="96"/>
-</instance>
-<instance part="JP2" gate="1" x="88.9" y="96.52" smashed="yes" rot="R90" grouprefs="ANTENNE">
-<attribute name="NAME" x="86.36" y="93.98" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="92.71" y="93.98" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="IC2" gate="B" x="101.6" y="88.9" smashed="yes" grouprefs="ANTENNE">
 <attribute name="NAME" x="102.87" y="92.075" size="1.778" layer="95"/>
@@ -11620,6 +11617,13 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <attribute name="NAME" x="68.58" y="31.115" size="1.778" layer="95"/>
 <attribute name="VALUE" x="68.58" y="22.86" size="1.778" layer="96"/>
 </instance>
+<instance part="C12" gate="G$1" x="50.8" y="165.1" smashed="yes" grouprefs="12V-&gt;5V">
+<attribute name="NAME" x="52.07" y="166.878" size="1.778" layer="95"/>
+<attribute name="VALUE" x="52.07" y="163.322" size="1.778" layer="96" align="top-left"/>
+</instance>
+<instance part="GND1" gate="GND" x="50.8" y="152.4" smashed="yes" grouprefs="12V-&gt;5V">
+<attribute name="VALUE" x="48.26" y="149.86" size="1.778" layer="96"/>
+</instance>
 </instances>
 <busses>
 </busses>
@@ -11638,12 +11642,12 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 </segment>
 <segment>
 <pinref part="IC1" gate="G$1" pin="GND"/>
-<wire x1="58.42" y1="167.64" x2="58.42" y2="154.94" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
+<wire x1="63.5" y1="167.64" x2="63.5" y2="154.94" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
 <pinref part="GND12" gate="GND" pin="GND"/>
 </segment>
 <segment>
 <pinref part="C7" gate="G$1" pin="2"/>
-<wire x1="76.2" y1="160.02" x2="76.2" y2="154.94" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
+<wire x1="81.28" y1="160.02" x2="81.28" y2="154.94" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
 <pinref part="GND13" gate="GND" pin="GND"/>
 </segment>
 <segment>
@@ -11724,6 +11728,11 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <pinref part="GND24" gate="GND" pin="GND"/>
 <pinref part="C11" gate="G$1" pin="2"/>
 </segment>
+<segment>
+<pinref part="C12" gate="G$1" pin="2"/>
+<wire x1="50.8" y1="160.02" x2="50.8" y2="154.94" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
+<pinref part="GND1" gate="GND" pin="GND"/>
+</segment>
 </net>
 <net name="VBAT-3S" class="0">
 <segment>
@@ -11731,13 +11740,17 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <wire x1="20.32" y1="167.64" x2="15.24" y2="167.64" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
 <wire x1="15.24" y1="167.64" x2="15.24" y2="175.26" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
 <wire x1="15.24" y1="175.26" x2="35.56" y2="175.26" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
-<wire x1="35.56" y1="175.26" x2="48.26" y2="175.26" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
+<wire x1="35.56" y1="175.26" x2="50.8" y2="175.26" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
 <junction x="35.56" y="175.26" grouprefs="12V-&gt;5V"/>
 <pinref part="C6" gate="G$1" pin="+"/>
+<wire x1="50.8" y1="175.26" x2="53.34" y2="175.26" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
 <wire x1="35.56" y1="170.18" x2="35.56" y2="175.26" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
 <pinref part="IC1" gate="G$1" pin="VI"/>
 <pinref part="SUPPLY5" gate="G$1" pin="VBAT-3S"/>
 <junction x="15.24" y="175.26" grouprefs="12V-&gt;5V"/>
+<pinref part="C12" gate="G$1" pin="1"/>
+<wire x1="50.8" y1="175.26" x2="50.8" y2="170.18" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
+<junction x="50.8" y="175.26" grouprefs="12V-&gt;5V"/>
 </segment>
 <segment>
 <pinref part="U1" gate="A" pin="VDD"/>
@@ -11753,11 +11766,11 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <net name="+5V" class="0">
 <segment>
 <pinref part="IC1" gate="G$1" pin="VO"/>
-<wire x1="68.58" y1="175.26" x2="76.2" y2="175.26" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
+<wire x1="73.66" y1="175.26" x2="81.28" y2="175.26" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
 <pinref part="C7" gate="G$1" pin="1"/>
-<wire x1="76.2" y1="170.18" x2="76.2" y2="175.26" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
-<wire x1="76.2" y1="175.26" x2="88.9" y2="175.26" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
-<junction x="76.2" y="175.26" grouprefs="12V-&gt;5V"/>
+<wire x1="81.28" y1="170.18" x2="81.28" y2="175.26" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
+<wire x1="81.28" y1="175.26" x2="93.98" y2="175.26" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
+<junction x="81.28" y="175.26" grouprefs="12V-&gt;5V"/>
 <pinref part="SUPPLY4" gate="+5V" pin="+5V"/>
 </segment>
 <segment>
@@ -11907,23 +11920,16 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <pinref part="R16" gate="G$1" pin="1"/>
 <wire x1="45.72" y1="116.84" x2="45.72" y2="121.92" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <wire x1="45.72" y1="121.92" x2="109.22" y2="121.92" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="109.22" y1="121.92" x2="109.22" y2="104.14" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="109.22" y1="104.14" x2="88.9" y2="104.14" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="88.9" y1="104.14" x2="88.9" y2="101.6" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<pinref part="JP2" gate="1" pin="2"/>
-<pinref part="IC2" gate="C" pin="I"/>
-<junction x="109.22" y="104.14" grouprefs="ANTENNE"/>
-</segment>
-</net>
-<net name="N$25" class="0">
-<segment>
 <pinref part="IC2" gate="A" pin="O"/>
-<wire x1="91.44" y1="88.9" x2="88.9" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<pinref part="JP2" gate="1" pin="1"/>
-<wire x1="88.9" y1="88.9" x2="83.82" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="88.9" y1="91.44" x2="88.9" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<junction x="88.9" y="88.9" grouprefs="ANTENNE"/>
 <pinref part="IC2" gate="B" pin="I"/>
+<wire x1="91.44" y1="88.9" x2="88.9" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<junction x="88.9" y="88.9" grouprefs="ANTENNE"/>
+<pinref part="IC2" gate="C" pin="I"/>
+<wire x1="109.22" y1="104.14" x2="88.9" y2="104.14" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="88.9" y1="104.14" x2="88.9" y2="88.9" width="0.1524" layer="91"/>
+<wire x1="88.9" y1="88.9" x2="83.82" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="109.22" y1="121.92" x2="109.22" y2="104.14" width="0.1524" layer="91"/>
+<junction x="109.22" y="104.14"/>
 </segment>
 </net>
 <net name="ANTENNE_OUT" class="0">
