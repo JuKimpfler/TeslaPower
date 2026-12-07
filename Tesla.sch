@@ -10813,6 +10813,389 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 </deviceset>
 </devicesets>
 </library>
+<library name="1_Robo-Mechanik">
+<description>&lt;b&gt;Roboter-AG BZM Markdorf Components library - Mechanik&lt;/b&gt;&lt;br&gt;
+&lt;author&gt;Created by Bodenseefische and extended by various other Teams&lt;/author&gt;
+&lt;p&gt;&lt;a href="https://ragm.cc/uSIGX"&gt;Datasheets&lt;/a&gt; for all Devices in this libraray&lt;/p&gt;</description>
+<packages>
+<package name="3,3-PAD" urn="urn:adsk.eagle:footprint:26779390/3">
+<description>&lt;b&gt;MOUNTING PAD&lt;/b&gt; 3.3 mm, round&lt;br&gt;
+&lt;a href="https://ragm.cc/bStOA"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<circle x="0" y="0" radius="3.8" width="0.15" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="3.048" width="2.54" layer="39"/>
+<circle x="0" y="0" radius="3.048" width="2.54" layer="40"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="43"/>
+<circle x="0" y="0" radius="1.75" width="0.15" layer="51"/>
+<wire x1="-2.159" y1="0" x2="0" y2="-2.159" width="3.2" layer="51" curve="90" cap="flat"/>
+<wire x1="2.159" y1="0" x2="0" y2="2.159" width="3.2" layer="51" curve="90" cap="flat"/>
+<pad name="B3,3" x="0" y="0" drill="3.3" diameter="7.3"/>
+</package>
+<package name="4,3-PAD" urn="urn:adsk.eagle:footprint:26779392/3">
+<description>&lt;b&gt;MOUNTING PAD&lt;/b&gt; 4.3 mm, round&lt;br&gt;
+&lt;a href="https://ragm.cc/1OeZG"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<wire x1="-2.54" y1="0" x2="0" y2="-2.54" width="5.9" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="0" width="5.9" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="5.5" width="0.15" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="5.588" width="2" layer="43"/>
+<circle x="0" y="0" radius="5.588" width="2" layer="39"/>
+<circle x="0" y="0" radius="5.588" width="2" layer="40"/>
+<circle x="0" y="0" radius="2.25" width="0.2" layer="51"/>
+<pad name="B4,3" x="0" y="0" drill="4.3" diameter="9"/>
+</package>
+<package name="3,3-PAD-NYLON" urn="urn:adsk.eagle:footprint:26779393/3">
+<description>&lt;b&gt;MOUNTING PAD&lt;/b&gt; 3.3 mm, round&lt;br&gt;
+&lt;a href="https://ragm.cc/yfaqz"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<wire x1="-2.159" y1="0" x2="0" y2="-2.159" width="2.54" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.159" x2="2.159" y2="0" width="2.54" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="3.5" width="0.15" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="3.7" width="1.27" layer="39"/>
+<circle x="0" y="0" radius="3.7" width="1.27" layer="40"/>
+<circle x="0" y="0" radius="3.6" width="1.016" layer="43"/>
+<circle x="0" y="0" radius="1.75" width="0.2" layer="51"/>
+<pad name="B3,3" x="0" y="0" drill="3.3" diameter="3.9"/>
+</package>
+<package name="4,3-PAD-NYLON" urn="urn:adsk.eagle:footprint:26779391/3">
+<description>&lt;b&gt;MOUNTING PAD&lt;/b&gt; 4.3 mm, round&lt;br&gt;
+&lt;a href="https://ragm.cc/ij2gQ"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<wire x1="-2.54" y1="0" x2="0" y2="-2.54" width="5.9" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="0" width="5.9" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="5.5" width="0.15" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="5.588" width="2" layer="43"/>
+<circle x="0" y="0" radius="5.588" width="2" layer="39"/>
+<circle x="0" y="0" radius="5.588" width="2" layer="40"/>
+<circle x="0" y="0" radius="2.25" width="0.2" layer="51"/>
+<pad name="B4,3" x="0" y="0" drill="4.3" diameter="4.9"/>
+</package>
+<package name="2,9-PAD" urn="urn:adsk.eagle:footprint:26779394/3">
+<description>&lt;b&gt;MOUNTING PAD&lt;/b&gt; 2.9 mm, round&lt;br&gt;
+&lt;a href="https://ragm.cc/JAOlc"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<wire x1="-2.159" y1="0" x2="0" y2="-2.159" width="2.4" layer="51" curve="90" cap="flat"/>
+<wire x1="2.159" y1="0" x2="0" y2="2.159" width="2.4" layer="51" curve="90" cap="flat"/>
+<circle x="0" y="0" radius="3.3" width="0.15" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="3.4" width="1.27" layer="39"/>
+<circle x="0" y="0" radius="3.4" width="1.27" layer="40"/>
+<circle x="0" y="0" radius="3.3" width="1.016" layer="43"/>
+<circle x="0" y="0" radius="1.75" width="0.2" layer="51"/>
+<pad name="B2,9" x="0" y="0" drill="2.9" diameter="6.3"/>
+</package>
+<package name="2,7-PAD" urn="urn:adsk.eagle:footprint:45144179/2">
+<description>&lt;b&gt;MOUNTING PAD&lt;/b&gt; 2.7 mm, round&lt;br&gt;
+&lt;a href="https://ragm.cc/Y1dbJ"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<wire x1="-1.95" y1="0" x2="0" y2="-1.95" width="2.4" layer="51" curve="90" cap="flat"/>
+<wire x1="1.95" y1="0" x2="0" y2="1.95" width="2.4" layer="51" curve="90" cap="flat"/>
+<circle x="0" y="0" radius="3.2" width="0.15" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="3.2" width="1.27" layer="39"/>
+<circle x="0" y="0" radius="3.2" width="1.27" layer="40"/>
+<circle x="0" y="0" radius="3.1" width="1.016" layer="43"/>
+<circle x="0" y="0" radius="1.75" width="0.2" layer="51"/>
+<pad name="B2,7" x="0" y="0" drill="2.7" diameter="6.1"/>
+</package>
+<package name="3,3" urn="urn:adsk.eagle:footprint:35087680/3">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 3.3 mm with drill center&lt;br&gt;
+&lt;a href="https://ragm.cc/fQus9"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<circle x="0" y="0" radius="3.8" width="0.15" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="3.048" width="2.54" layer="39"/>
+<circle x="0" y="0" radius="3.048" width="2.54" layer="40"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="43"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="41"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="42"/>
+<circle x="0" y="0" radius="1.75" width="0.15" layer="21"/>
+<hole x="0" y="0" drill="3.3"/>
+<wire x1="-2.159" y1="0" x2="0" y2="-2.159" width="3.2" layer="51" curve="90" cap="flat"/>
+<wire x1="2.159" y1="0" x2="0" y2="2.159" width="3.2" layer="51" curve="90" cap="flat"/>
+</package>
+<package name="4,3" urn="urn:adsk.eagle:footprint:35087678/3">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 4.3 mm with drill center&lt;br&gt;
+&lt;a href="https://ragm.cc/wmjoK"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<wire x1="-2.54" y1="0" x2="0" y2="-2.54" width="3.9116" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="0" width="3.9116" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="4.4958" width="0.15" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.1524" layer="51"/>
+<circle x="0" y="0" radius="4.699" width="4.5466" layer="39"/>
+<circle x="0" y="0" radius="4.699" width="4.5466" layer="40"/>
+<circle x="0" y="0" radius="3.8184" width="2.54" layer="41"/>
+<circle x="0" y="0" radius="3.81" width="2.54" layer="42"/>
+<circle x="0" y="0" radius="3.81" width="2.54" layer="43"/>
+<circle x="0" y="0" radius="2.25" width="0.15" layer="21"/>
+<hole x="0" y="0" drill="4.3"/>
+</package>
+<package name="2,9" urn="urn:adsk.eagle:footprint:35087686/3">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 2.9 mm with drill center&lt;br&gt;
+&lt;a href="https://ragm.cc/LHUwc"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<wire x1="-2.159" y1="0" x2="0" y2="-2.159" width="2.4" layer="51" curve="90" cap="flat"/>
+<wire x1="2.159" y1="0" x2="0" y2="2.159" width="2.4" layer="51" curve="90" cap="flat"/>
+<circle x="0" y="0" radius="3.3" width="0.15" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="3.4" width="1.27" layer="39"/>
+<circle x="0" y="0" radius="3.4" width="1.27" layer="40"/>
+<circle x="0" y="0" radius="1.75" width="0.2" layer="51"/>
+<circle x="0" y="0" radius="3.3" width="1.016" layer="43"/>
+<hole x="0" y="0" drill="2.9"/>
+</package>
+<package name="2,7" urn="urn:adsk.eagle:footprint:45144191/3">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 2.7 mm with drill center&lt;br&gt;
+&lt;a href="https://ragm.cc/5oNf8"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<wire x1="-1.95" y1="0" x2="0" y2="-1.95" width="2.4" layer="51" curve="90" cap="flat"/>
+<wire x1="1.95" y1="0" x2="0" y2="1.95" width="2.4" layer="51" curve="90" cap="flat"/>
+<circle x="0" y="0" radius="3.2" width="0.15" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="3.2" width="1.27" layer="39"/>
+<circle x="0" y="0" radius="3.2" width="1.27" layer="40"/>
+<circle x="0" y="0" radius="1.75" width="0.2" layer="51"/>
+<circle x="0" y="0" radius="3.1" width="1.016" layer="43"/>
+<hole x="0" y="0" drill="2.7"/>
+</package>
+</packages>
+<packages3d>
+<package3d name="3,3-PAD" urn="urn:adsk.eagle:package:26779407/4" type="empty">
+<description>&lt;b&gt;MOUNTING PAD&lt;/b&gt; 3.3 mm, round&lt;br&gt;
+&lt;a href="https://ragm.cc/bStOA"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<packageinstances>
+<packageinstance name="3,3-PAD"/>
+</packageinstances>
+</package3d>
+<package3d name="4,3-PAD" urn="urn:adsk.eagle:package:26779409/4" type="empty">
+<description>&lt;b&gt;MOUNTING PAD&lt;/b&gt; 4.3 mm, round&lt;br&gt;
+&lt;a href="https://ragm.cc/1OeZG"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<packageinstances>
+<packageinstance name="4,3-PAD"/>
+</packageinstances>
+</package3d>
+<package3d name="3,3-PAD-NYLON" urn="urn:adsk.eagle:package:26779410/4" type="empty">
+<description>&lt;b&gt;MOUNTING PAD&lt;/b&gt; 3.3 mm, round&lt;br&gt;
+&lt;a href="https://ragm.cc/yfaqz"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<packageinstances>
+<packageinstance name="3,3-PAD-NYLON"/>
+</packageinstances>
+</package3d>
+<package3d name="4,3-PAD-NYLON" urn="urn:adsk.eagle:package:26779408/4" type="empty">
+<description>&lt;b&gt;MOUNTING PAD&lt;/b&gt; 4.3 mm, round&lt;br&gt;
+&lt;a href="https://ragm.cc/ij2gQ"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<packageinstances>
+<packageinstance name="4,3-PAD-NYLON"/>
+</packageinstances>
+</package3d>
+<package3d name="2,9-PAD" urn="urn:adsk.eagle:package:26779411/4" type="empty">
+<description>&lt;b&gt;MOUNTING PAD&lt;/b&gt; 2.9 mm, round&lt;br&gt;
+&lt;a href="https://ragm.cc/JAOlc"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<packageinstances>
+<packageinstance name="2,9-PAD"/>
+</packageinstances>
+</package3d>
+<package3d name="2,7-PAD" urn="urn:adsk.eagle:package:45144181/3" type="empty">
+<description>&lt;b&gt;MOUNTING PAD&lt;/b&gt; 2.7 mm, round&lt;br&gt;
+&lt;a href="https://ragm.cc/Y1dbJ"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<packageinstances>
+<packageinstance name="2,7-PAD"/>
+</packageinstances>
+</package3d>
+<package3d name="3,3" urn="urn:adsk.eagle:package:35087691/3" type="empty">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 3.3 mm with drill center&lt;br&gt;
+&lt;a href="https://ragm.cc/fQus9"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<packageinstances>
+<packageinstance name="3,3"/>
+</packageinstances>
+</package3d>
+<package3d name="4,3" urn="urn:adsk.eagle:package:35087689/3" type="empty">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 4.3 mm with drill center&lt;br&gt;
+&lt;a href="https://ragm.cc/wmjoK"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<packageinstances>
+<packageinstance name="4,3"/>
+</packageinstances>
+</package3d>
+<package3d name="2,9" urn="urn:adsk.eagle:package:35087697/3" type="empty">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 2.9 mm with drill center&lt;br&gt;
+&lt;a href="https://ragm.cc/LHUwc"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<packageinstances>
+<packageinstance name="2,9"/>
+</packageinstances>
+</package3d>
+<package3d name="2,7" urn="urn:adsk.eagle:package:45144192/3" type="empty">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 2.7 mm with drill center&lt;br&gt;
+&lt;a href="https://ragm.cc/5oNf8"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<packageinstances>
+<packageinstance name="2,7"/>
+</packageinstances>
+</package3d>
+</packages3d>
+<symbols>
+<symbol name="MOUNT-PAD">
+<wire x1="0.254" y1="2.032" x2="2.032" y2="0.254" width="1.016" layer="94" curve="-75.749967" cap="flat"/>
+<wire x1="-2.032" y1="0.254" x2="-0.254" y2="2.032" width="1.016" layer="94" curve="-75.749967" cap="flat"/>
+<wire x1="-2.032" y1="-0.254" x2="-0.254" y2="-2.032" width="1.016" layer="94" curve="75.749967" cap="flat"/>
+<wire x1="0.254" y1="-2.032" x2="2.032" y2="-0.254" width="1.016" layer="94" curve="75.749967" cap="flat"/>
+<circle x="0" y="0" radius="1.524" width="0.0508" layer="94"/>
+<text x="2.794" y="0.5842" size="1.778" layer="95">&gt;NAME</text>
+<text x="2.794" y="-2.4638" size="1.778" layer="96">&gt;VALUE</text>
+<pin name="MOUNT" x="-2.54" y="0" visible="off" length="short" direction="pas"/>
+</symbol>
+<symbol name="MOUNT-HOLE">
+<wire x1="0" y1="1.27" x2="1.27" y2="0" width="1.524" layer="94" curve="-90" cap="flat"/>
+<wire x1="-1.27" y1="0" x2="0" y2="-1.27" width="1.524" layer="94" curve="90" cap="flat"/>
+<wire x1="-0.508" y1="0" x2="0.508" y2="0" width="0.0508" layer="94"/>
+<wire x1="0" y1="0.508" x2="0" y2="-0.508" width="0.0508" layer="94"/>
+<circle x="0" y="0" radius="2.032" width="0.0508" layer="94"/>
+<circle x="0" y="0" radius="0.508" width="0.0508" layer="94"/>
+<text x="2.032" y="0.5842" size="1.778" layer="95">&gt;NAME</text>
+<text x="2.032" y="-2.4638" size="1.778" layer="96">&gt;VALUE</text>
+</symbol>
+</symbols>
+<devicesets>
+<deviceset name="MOUNT-PAD" prefix="MNT">
+<description>&lt;check-lbr error-datasheet="skip"/&gt;
+&lt;b&gt;MOUNTING PAD&lt;/b&gt;, round</description>
+<gates>
+<gate name="G$1" symbol="MOUNT-PAD" x="0" y="0"/>
+</gates>
+<devices>
+<device name="3.3" package="3,3-PAD">
+<connects>
+<connect gate="G$1" pin="MOUNT" pad="B3,3"/>
+</connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:26779407/4"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="BOM_IGNORE" value="1"/>
+<attribute name="DATASHEET" value="" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="4.3" package="4,3-PAD">
+<connects>
+<connect gate="G$1" pin="MOUNT" pad="B4,3"/>
+</connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:26779409/4"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="BOM_IGNORE" value="1"/>
+<attribute name="DATASHEET" value="" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="3.3-NYLON" package="3,3-PAD-NYLON">
+<connects>
+<connect gate="G$1" pin="MOUNT" pad="B3,3"/>
+</connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:26779410/4"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="BOM_IGNORE" value="1"/>
+<attribute name="DATASHEET" value="" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="4.3-NYLON" package="4,3-PAD-NYLON">
+<connects>
+<connect gate="G$1" pin="MOUNT" pad="B4,3"/>
+</connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:26779408/4"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="BOM_IGNORE" value="1"/>
+<attribute name="DATASHEET" value="" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="2.9" package="2,9-PAD">
+<connects>
+<connect gate="G$1" pin="MOUNT" pad="B2,9"/>
+</connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:26779411/4"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="BOM_IGNORE" value="1"/>
+<attribute name="DATASHEET" value="" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="2.7" package="2,7-PAD">
+<connects>
+<connect gate="G$1" pin="MOUNT" pad="B2,7"/>
+</connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:45144181/3"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="BOM_IGNORE" value="1"/>
+<attribute name="DATASHEET" value="" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="MOUNT-HOLE" prefix="MNT">
+<description>&lt;check-lbr error-datasheet="skip"/&gt;
+&lt;b&gt;MOUNTING HOLE&lt;/b&gt; with drill center marker</description>
+<gates>
+<gate name="G$1" symbol="MOUNT-HOLE" x="0" y="0"/>
+</gates>
+<devices>
+<device name="3.3" package="3,3">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:35087691/3"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="BOM_IGNORE" value="1"/>
+<attribute name="DATASHEET" value="" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="4.3" package="4,3">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:35087689/3"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="BOM_IGNORE" value="1"/>
+<attribute name="DATASHEET" value="" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="2.9" package="2,9">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:35087697/3"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="BOM_IGNORE" value="1"/>
+<attribute name="DATASHEET" value="" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="2.7" package="2,7">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:45144192/3"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="BOM_IGNORE" value="1"/>
+<attribute name="DATASHEET" value="" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</devicesets>
+</library>
 </libraries>
 <attributes>
 <attribute name="AENDERUNG1" value=""/>
@@ -10850,6 +11233,9 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <schematic_group name="ANTENNE"/>
 <schematic_group name="DRIVER"/>
 <schematic_group name="IC"/>
+<schematic_group name="FAN"/>
+<schematic_group name="MASSE_STERN"/>
+<schematic_group name="MOUNT"/>
 </groups>
 <parts>
 <part name="FRAME1" library="1_Robo-Classic" deviceset="RAHMEN_A4_8Z-19S_RAG" device="">
@@ -10930,7 +11316,6 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <part name="SUPPLY6" library="1_Robo-Supply" deviceset="+5V" device=""/>
 <part name="D3" library="1_Robo-Diode" deviceset="DIODE-*-?" device="SOD523" package3d_urn="urn:adsk.eagle:package:26712339/5" technology="1N4148" value="1N4148"/>
 <part name="GND14" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="TP1" library="1_Robo-Classic" deviceset="TESTPUNKT" device="B2,54" package3d_urn="urn:adsk.eagle:package:26779399/5"/>
 <part name="IC2" library="74xx-eu" library_urn="urn:adsk.eagle:library:85" deviceset="74*14" device="N" package3d_urn="urn:adsk.eagle:package:16407/2" technology="HC">
 <attribute name="SPICEPREFIX" value="I"/>
 </part>
@@ -10964,6 +11349,27 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <part name="SUPPLY13" library="1_Robo-Supply" deviceset="VBAT-3S" device=""/>
 <part name="C12" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
 <part name="GND1" library="1_Robo-Supply" deviceset="GND" device=""/>
+<part name="J6" library="1_Robo-Connect" deviceset="PSS-1X2" device="G" package3d_urn="urn:adsk.eagle:package:26685192/4" value="Fan2_12V"/>
+<part name="J7" library="1_Robo-Connect" deviceset="PSS-1X2" device="G" package3d_urn="urn:adsk.eagle:package:26685192/4" value="FAN1_12V"/>
+<part name="GND2" library="1_Robo-Supply" deviceset="GND" device=""/>
+<part name="SUPPLY14" library="1_Robo-Supply" deviceset="VBAT-3S" device=""/>
+<part name="C13" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
+<part name="SUPPLY15" library="1_Robo-Supply" deviceset="+5V" device=""/>
+<part name="GND3" library="1_Robo-Supply" deviceset="GND" device=""/>
+<part name="TP2" library="1_Robo-Classic" deviceset="TESTPUNKT" device="P1-13" package3d_urn="urn:adsk.eagle:package:26779402/5" value="TESTPUNKTP1-13"/>
+<part name="TP5" library="1_Robo-Classic" deviceset="TESTPUNKT" device="P1-13" package3d_urn="urn:adsk.eagle:package:26779402/5" value="TESTPUNKTP1-13"/>
+<part name="TP6" library="1_Robo-Classic" deviceset="TESTPUNKT" device="P1-13" package3d_urn="urn:adsk.eagle:package:26779402/5" value="TESTPUNKTP1-13"/>
+<part name="TP7" library="1_Robo-Classic" deviceset="TESTPUNKT" device="P1-13" package3d_urn="urn:adsk.eagle:package:26779402/5" value="TESTPUNKTP1-13"/>
+<part name="TP9" library="1_Robo-Classic" deviceset="TESTPUNKT" device="P1-13" package3d_urn="urn:adsk.eagle:package:26779402/5" value="TESTPUNKTP1-13"/>
+<part name="TP10" library="1_Robo-Classic" deviceset="TESTPUNKT" device="P1-13" package3d_urn="urn:adsk.eagle:package:26779402/5" value="TESTPUNKTP1-13"/>
+<part name="R25" library="1_Robo-Passiv" deviceset="R-EU" device="_R1210" package3d_urn="urn:adsk.eagle:package:26767785/4" value="0R"/>
+<part name="GND4" library="1_Robo-Supply" deviceset="GND" device=""/>
+<part name="MNT1" library="1_Robo-Mechanik" deviceset="MOUNT-PAD" device="3.3" package3d_urn="urn:adsk.eagle:package:26779407/4" value="PAD_Gehäuse"/>
+<part name="MNT2" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3"/>
+<part name="MNT3" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3"/>
+<part name="MNT4" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3"/>
+<part name="LP2" library="1_Robo-Connect" deviceset="SOLDER-PAD" device="10" package3d_urn="urn:adsk.eagle:package:26779404/4" value="NETZTEIL_PE"/>
+<part name="LP3" library="1_Robo-Connect" deviceset="SOLDER-PAD" device="10" package3d_urn="urn:adsk.eagle:package:26779404/4" value="SEK_Spule_PE"/>
 </parts>
 <sheets>
 <sheet>
@@ -11098,6 +11504,14 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <attribute name="NAME" x="153.67" y="181.229" size="1.778" layer="95"/>
 <attribute name="VALUE" x="153.67" y="165.1" size="1.778" layer="96"/>
 </instance>
+<instance part="TP9" gate="G$1" x="50.8" y="116.84" smashed="yes" rot="R90">
+<attribute name="NAME" x="53.34" y="115.824" size="1.778" layer="95" rot="R180"/>
+<attribute name="TP_SIGNAL_NAME" x="48.26" y="118.11" size="1.778" layer="97" rot="R90"/>
+</instance>
+<instance part="TP10" gate="G$1" x="50.8" y="106.68" smashed="yes" rot="R90">
+<attribute name="NAME" x="53.34" y="105.664" size="1.778" layer="95" rot="R180"/>
+<attribute name="TP_SIGNAL_NAME" x="48.26" y="107.95" size="1.778" layer="97" rot="R90"/>
+</instance>
 </instances>
 <busses>
 </busses>
@@ -11178,8 +11592,13 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <net name="GATE2" class="0">
 <segment>
 <pinref part="Q2" gate="G$1" pin="G"/>
-<wire x1="55.88" y1="111.76" x2="53.34" y2="111.76" width="0.1524" layer="91" grouprefs="MOSFETS"/>
+<wire x1="55.88" y1="111.76" x2="54.61" y2="111.76" width="0.1524" layer="91" grouprefs="MOSFETS"/>
 <label x="53.34" y="111.76" size="1.27" layer="95" rot="R180" xref="yes" grouprefs="MOSFETS"/>
+<pinref part="TP9" gate="G$1" pin="TP"/>
+<wire x1="54.61" y1="111.76" x2="53.34" y2="111.76" width="0.1524" layer="91" grouprefs="MOSFETS"/>
+<wire x1="53.34" y1="116.84" x2="54.61" y2="116.84" width="0.1524" layer="91"/>
+<wire x1="54.61" y1="116.84" x2="54.61" y2="111.76" width="0.1524" layer="91"/>
+<junction x="54.61" y="111.76"/>
 </segment>
 <segment>
 <pinref part="R5" gate="G$1" pin="2"/>
@@ -11198,8 +11617,13 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <net name="GATE1" class="0">
 <segment>
 <pinref part="Q1" gate="G$1" pin="G"/>
-<wire x1="55.88" y1="101.6" x2="53.34" y2="101.6" width="0.1524" layer="91" grouprefs="MOSFETS"/>
+<wire x1="55.88" y1="101.6" x2="54.61" y2="101.6" width="0.1524" layer="91" grouprefs="MOSFETS"/>
 <label x="53.34" y="101.6" size="1.27" layer="95" rot="R180" xref="yes" grouprefs="MOSFETS"/>
+<pinref part="TP10" gate="G$1" pin="TP"/>
+<wire x1="54.61" y1="101.6" x2="53.34" y2="101.6" width="0.1524" layer="91" grouprefs="MOSFETS"/>
+<wire x1="53.34" y1="106.68" x2="54.61" y2="106.68" width="0.1524" layer="91"/>
+<wire x1="54.61" y1="106.68" x2="54.61" y2="101.6" width="0.1524" layer="91"/>
+<junction x="54.61" y="101.6"/>
 </segment>
 <segment>
 <pinref part="ZD3" gate="G$1" pin="A"/>
@@ -11476,10 +11900,6 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <instance part="GND14" gate="GND" x="45.72" y="76.2" smashed="yes" grouprefs="ANTENNE">
 <attribute name="VALUE" x="43.18" y="73.66" size="1.778" layer="96"/>
 </instance>
-<instance part="TP1" gate="G$1" x="55.88" y="96.52" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="54.864" y="93.98" size="1.778" layer="95" rot="R90"/>
-<attribute name="TP_SIGNAL_NAME" x="57.15" y="99.06" size="1.778" layer="97"/>
-</instance>
 <instance part="IC2" gate="A" x="73.66" y="88.9" smashed="yes" grouprefs="ANTENNE">
 <attribute name="NAME" x="74.93" y="92.075" size="1.778" layer="95"/>
 <attribute name="VALUE" x="74.93" y="83.82" size="1.778" layer="96"/>
@@ -11492,13 +11912,13 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <attribute name="NAME" x="120.65" y="107.315" size="1.778" layer="95"/>
 <attribute name="VALUE" x="120.65" y="99.06" size="1.778" layer="96"/>
 </instance>
-<instance part="IC2" gate="D" x="193.04" y="165.1" smashed="yes" grouprefs="LWL_IN">
+<instance part="IC2" gate="D" x="170.18" y="165.1" smashed="yes" grouprefs="LWL_IN">
+<attribute name="NAME" x="171.45" y="168.275" size="1.778" layer="95"/>
+<attribute name="VALUE" x="171.45" y="160.02" size="1.778" layer="96"/>
+</instance>
+<instance part="IC2" gate="F" x="193.04" y="165.1" smashed="yes" grouprefs="LWL_IN">
 <attribute name="NAME" x="194.31" y="168.275" size="1.778" layer="95"/>
 <attribute name="VALUE" x="194.31" y="160.02" size="1.778" layer="96"/>
-</instance>
-<instance part="IC2" gate="F" x="215.9" y="165.1" smashed="yes" grouprefs="LWL_IN">
-<attribute name="NAME" x="217.17" y="168.275" size="1.778" layer="95"/>
-<attribute name="VALUE" x="217.17" y="160.02" size="1.778" layer="96"/>
 </instance>
 <instance part="IC2" gate="P" x="228.6" y="66.04" smashed="yes" grouprefs="IC">
 <attribute name="NAME" x="227.965" y="65.405" size="1.778" layer="95"/>
@@ -11526,16 +11946,16 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <instance part="GND16" gate="GND" x="266.7" y="53.34" smashed="yes" grouprefs="IC">
 <attribute name="VALUE" x="264.16" y="50.8" size="1.778" layer="96"/>
 </instance>
-<instance part="SW1" gate="G$1" x="238.76" y="167.64" smashed="yes" grouprefs="LWL_IN">
-<attribute name="NAME" x="236.855" y="173.99" size="1.778" layer="95"/>
-<attribute name="VALUE" x="241.935" y="171.45" size="1.778" layer="96"/>
+<instance part="SW1" gate="G$1" x="215.9" y="167.64" smashed="yes" grouprefs="LWL_IN">
+<attribute name="NAME" x="213.995" y="173.99" size="1.778" layer="95"/>
+<attribute name="VALUE" x="219.075" y="171.45" size="1.778" layer="96"/>
 </instance>
-<instance part="R24" gate="G$1" x="256.54" y="160.02" smashed="yes" rot="R90" grouprefs="LWL_IN">
-<attribute name="NAME" x="255.016" y="160.02" size="1.778" layer="95" rot="R90" align="bottom-center"/>
-<attribute name="VALUE" x="258.064" y="160.02" size="1.778" layer="96" rot="R90" align="top-center"/>
+<instance part="R24" gate="G$1" x="233.68" y="160.02" smashed="yes" rot="R90" grouprefs="LWL_IN">
+<attribute name="NAME" x="232.156" y="160.02" size="1.778" layer="95" rot="R90" align="bottom-center"/>
+<attribute name="VALUE" x="235.204" y="160.02" size="1.778" layer="96" rot="R90" align="top-center"/>
 </instance>
-<instance part="GND18" gate="GND" x="256.54" y="152.4" smashed="yes" grouprefs="LWL_IN">
-<attribute name="VALUE" x="254" y="149.86" size="1.778" layer="96"/>
+<instance part="GND18" gate="GND" x="233.68" y="152.4" smashed="yes" grouprefs="LWL_IN">
+<attribute name="VALUE" x="231.14" y="149.86" size="1.778" layer="96"/>
 </instance>
 <instance part="IC4" gate="G$1" x="119.38" y="170.18" smashed="yes" grouprefs="LWL_IN">
 <attribute name="NAME" x="148.59" y="177.8" size="1.778" layer="95" align="center-left"/>
@@ -11623,6 +12043,77 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 </instance>
 <instance part="GND1" gate="GND" x="50.8" y="152.4" smashed="yes" grouprefs="12V-&gt;5V">
 <attribute name="VALUE" x="48.26" y="149.86" size="1.778" layer="96"/>
+</instance>
+<instance part="J6" gate="G$1" x="241.3" y="114.3" smashed="yes" rot="R180" grouprefs="FAN">
+<attribute name="NAME" x="247.65" y="108.585" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="247.65" y="119.38" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="J7" gate="G$1" x="256.54" y="114.3" smashed="yes" rot="R180" grouprefs="FAN">
+<attribute name="NAME" x="262.89" y="108.585" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="262.89" y="119.38" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="GND2" gate="GND" x="266.7" y="99.06" smashed="yes" grouprefs="FAN">
+<attribute name="VALUE" x="264.16" y="96.52" size="1.778" layer="96"/>
+</instance>
+<instance part="SUPPLY14" gate="G$1" x="266.7" y="127" smashed="yes" grouprefs="FAN">
+<attribute name="VALUE" x="266.7" y="132.715" size="1.778" layer="96" align="bottom-center"/>
+</instance>
+<instance part="C13" gate="G$1" x="261.62" y="165.1" smashed="yes" grouprefs="LWL_IN">
+<attribute name="NAME" x="262.89" y="166.878" size="1.778" layer="95"/>
+<attribute name="VALUE" x="262.89" y="163.322" size="1.778" layer="96" align="top-left"/>
+</instance>
+<instance part="SUPPLY15" gate="+5V" x="261.62" y="175.26" smashed="yes" grouprefs="LWL_IN">
+<attribute name="VALUE" x="261.62" y="178.435" size="1.778" layer="96" align="bottom-center"/>
+</instance>
+<instance part="GND3" gate="GND" x="261.62" y="154.94" smashed="yes" grouprefs="LWL_IN">
+<attribute name="VALUE" x="259.08" y="152.4" size="1.778" layer="96"/>
+</instance>
+<instance part="TP2" gate="G$1" x="27.94" y="48.26" smashed="yes">
+<attribute name="NAME" x="26.924" y="45.72" size="1.778" layer="95" rot="R90"/>
+<attribute name="TP_SIGNAL_NAME" x="29.21" y="50.8" size="1.778" layer="97"/>
+</instance>
+<instance part="TP5" gate="G$1" x="233.68" y="172.72" smashed="yes">
+<attribute name="NAME" x="232.664" y="170.18" size="1.778" layer="95" rot="R90"/>
+<attribute name="TP_SIGNAL_NAME" x="234.95" y="175.26" size="1.778" layer="97"/>
+</instance>
+<instance part="TP6" gate="G$1" x="172.72" y="43.18" smashed="yes">
+<attribute name="NAME" x="171.704" y="40.64" size="1.778" layer="95" rot="R90"/>
+<attribute name="TP_SIGNAL_NAME" x="173.99" y="45.72" size="1.778" layer="97"/>
+</instance>
+<instance part="TP7" gate="G$1" x="172.72" y="22.86" smashed="yes" rot="R180">
+<attribute name="NAME" x="173.736" y="25.4" size="1.778" layer="95" rot="R270"/>
+<attribute name="TP_SIGNAL_NAME" x="171.45" y="20.32" size="1.778" layer="97" rot="R180"/>
+</instance>
+<instance part="R25" gate="G$1" x="220.98" y="109.22" smashed="yes" rot="R90" grouprefs="MASSE_STERN">
+<attribute name="NAME" x="219.456" y="109.22" size="1.778" layer="95" rot="R90" align="bottom-center"/>
+<attribute name="VALUE" x="222.504" y="109.22" size="1.778" layer="96" rot="R90" align="top-center"/>
+</instance>
+<instance part="GND4" gate="GND" x="220.98" y="99.06" smashed="yes" grouprefs="MASSE_STERN">
+<attribute name="VALUE" x="218.44" y="96.52" size="1.778" layer="96"/>
+</instance>
+<instance part="MNT1" gate="G$1" x="182.88" y="129.54" smashed="yes" rot="R180" grouprefs="MOUNT">
+<attribute name="NAME" x="180.086" y="128.9558" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="180.086" y="132.0038" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="MNT2" gate="G$1" x="182.88" y="121.92" smashed="yes" grouprefs="MOUNT">
+<attribute name="NAME" x="184.912" y="122.5042" size="1.778" layer="95"/>
+<attribute name="VALUE" x="184.912" y="119.4562" size="1.778" layer="96"/>
+</instance>
+<instance part="MNT3" gate="G$1" x="182.88" y="114.3" smashed="yes" grouprefs="MOUNT">
+<attribute name="NAME" x="184.912" y="114.8842" size="1.778" layer="95"/>
+<attribute name="VALUE" x="184.912" y="111.8362" size="1.778" layer="96"/>
+</instance>
+<instance part="MNT4" gate="G$1" x="182.88" y="106.68" smashed="yes" grouprefs="MOUNT">
+<attribute name="NAME" x="184.912" y="107.2642" size="1.778" layer="95"/>
+<attribute name="VALUE" x="184.912" y="104.2162" size="1.778" layer="96"/>
+</instance>
+<instance part="LP2" gate="1" x="184.15" y="99.06" smashed="yes" rot="R90" grouprefs="MOUNT">
+<attribute name="NAME" x="179.07" y="98.679" size="1.778" layer="95" rot="R180" align="bottom-center"/>
+<attribute name="VALUE" x="184.15" y="96.139" size="1.778" layer="96" rot="R180" align="bottom-center"/>
+</instance>
+<instance part="LP3" gate="1" x="184.15" y="88.9" smashed="yes" rot="R90" grouprefs="MOUNT">
+<attribute name="NAME" x="179.07" y="88.519" size="1.778" layer="95" rot="R180" align="bottom-center"/>
+<attribute name="VALUE" x="184.15" y="85.979" size="1.778" layer="96" rot="R180" align="bottom-center"/>
 </instance>
 </instances>
 <busses>
@@ -11733,6 +12224,28 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <wire x1="50.8" y1="160.02" x2="50.8" y2="154.94" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
 <pinref part="GND1" gate="GND" pin="GND"/>
 </segment>
+<segment>
+<pinref part="J7" gate="G$1" pin="1"/>
+<wire x1="264.16" y1="111.76" x2="266.7" y2="111.76" width="0.1524" layer="91" grouprefs="FAN"/>
+<wire x1="266.7" y1="111.76" x2="266.7" y2="104.14" width="0.1524" layer="91" grouprefs="FAN"/>
+<wire x1="266.7" y1="104.14" x2="251.46" y2="104.14" width="0.1524" layer="91" grouprefs="FAN"/>
+<pinref part="J6" gate="G$1" pin="1"/>
+<wire x1="251.46" y1="104.14" x2="251.46" y2="111.76" width="0.1524" layer="91" grouprefs="FAN"/>
+<wire x1="251.46" y1="111.76" x2="248.92" y2="111.76" width="0.1524" layer="91" grouprefs="FAN"/>
+<pinref part="GND2" gate="GND" pin="GND"/>
+<wire x1="266.7" y1="104.14" x2="266.7" y2="101.6" width="0.1524" layer="91" grouprefs="FAN"/>
+<junction x="266.7" y="104.14" grouprefs="FAN"/>
+</segment>
+<segment>
+<wire x1="261.62" y1="160.02" x2="261.62" y2="157.48" width="0.1524" layer="91" grouprefs="LWL_IN"/>
+<pinref part="GND3" gate="GND" pin="GND"/>
+<pinref part="C13" gate="G$1" pin="2"/>
+</segment>
+<segment>
+<pinref part="R25" gate="G$1" pin="1"/>
+<pinref part="GND4" gate="GND" pin="GND"/>
+<wire x1="220.98" y1="104.14" x2="220.98" y2="101.6" width="0.1524" layer="91" grouprefs="MASSE_STERN"/>
+</segment>
 </net>
 <net name="VBAT-3S" class="0">
 <segment>
@@ -11761,6 +12274,18 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <segment>
 <pinref part="SUPPLY13" gate="G$1" pin="VBAT-3S"/>
 <pinref part="C11" gate="G$1" pin="1"/>
+</segment>
+<segment>
+<pinref part="J6" gate="G$1" pin="2"/>
+<wire x1="248.92" y1="114.3" x2="251.46" y2="114.3" width="0.1524" layer="91" grouprefs="FAN"/>
+<wire x1="251.46" y1="114.3" x2="251.46" y2="121.92" width="0.1524" layer="91" grouprefs="FAN"/>
+<wire x1="251.46" y1="121.92" x2="266.7" y2="121.92" width="0.1524" layer="91" grouprefs="FAN"/>
+<wire x1="266.7" y1="121.92" x2="266.7" y2="114.3" width="0.1524" layer="91" grouprefs="FAN"/>
+<pinref part="J7" gate="G$1" pin="2"/>
+<wire x1="266.7" y1="114.3" x2="264.16" y2="114.3" width="0.1524" layer="91" grouprefs="FAN"/>
+<pinref part="SUPPLY14" gate="G$1" pin="VBAT-3S"/>
+<wire x1="266.7" y1="121.92" x2="266.7" y2="124.46" width="0.1524" layer="91" grouprefs="FAN"/>
+<junction x="266.7" y="121.92" grouprefs="FAN"/>
 </segment>
 </net>
 <net name="+5V" class="0">
@@ -11803,6 +12328,11 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <pinref part="SUPPLY12" gate="+5V" pin="+5V"/>
 <pinref part="C9" gate="G$1" pin="1"/>
 </segment>
+<segment>
+<wire x1="261.62" y1="170.18" x2="261.62" y2="172.72" width="0.1524" layer="91" grouprefs="LWL_IN"/>
+<pinref part="SUPPLY15" gate="+5V" pin="+5V"/>
+<pinref part="C13" gate="G$1" pin="1"/>
+</segment>
 </net>
 <net name="N$7" class="0">
 <segment>
@@ -11834,11 +12364,7 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <pinref part="D3" gate="G$1" pin="C"/>
 <wire x1="45.72" y1="88.9" x2="45.72" y2="86.36" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <junction x="45.72" y="88.9" grouprefs="ANTENNE"/>
-<wire x1="45.72" y1="88.9" x2="55.88" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="55.88" y1="88.9" x2="55.88" y2="93.98" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="55.88" y1="88.9" x2="63.5" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<junction x="55.88" y="88.9" grouprefs="ANTENNE"/>
-<pinref part="TP1" gate="G$1" pin="TP"/>
+<wire x1="45.72" y1="88.9" x2="63.5" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <pinref part="IC2" gate="A" pin="I"/>
 </segment>
 </net>
@@ -11952,17 +12478,22 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <label x="25.4" y="25.4" size="1.27" layer="95" rot="R180" xref="yes" grouprefs="DRIVER"/>
 <pinref part="IC2" gate="E" pin="I"/>
 <pinref part="IC3" gate="A" pin="I0"/>
+<pinref part="TP2" gate="G$1" pin="TP"/>
+<wire x1="27.94" y1="43.18" x2="27.94" y2="45.72" width="0.1524" layer="91"/>
+<junction x="27.94" y="43.18"/>
 </segment>
 </net>
 <net name="INT_EN" class="0">
 <segment>
 <pinref part="SW1" gate="G$1" pin="NC"/>
-<wire x1="243.84" y1="167.64" x2="256.54" y2="167.64" width="0.1524" layer="91" grouprefs="LWL_IN"/>
+<wire x1="220.98" y1="167.64" x2="233.68" y2="167.64" width="0.1524" layer="91" grouprefs="LWL_IN"/>
 <pinref part="R24" gate="G$1" pin="2"/>
-<wire x1="256.54" y1="167.64" x2="256.54" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<wire x1="256.54" y1="167.64" x2="264.16" y2="167.64" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<junction x="256.54" y="167.64" grouprefs="LWL_IN"/>
-<label x="264.16" y="167.64" size="1.27" layer="95" xref="yes" grouprefs="LWL_IN"/>
+<wire x1="233.68" y1="167.64" x2="233.68" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
+<wire x1="233.68" y1="167.64" x2="241.3" y2="167.64" width="0.1524" layer="91" grouprefs="LWL_IN"/>
+<junction x="233.68" y="167.64" grouprefs="LWL_IN"/>
+<label x="241.3" y="167.64" size="1.27" layer="95" xref="yes" grouprefs="LWL_IN"/>
+<pinref part="TP5" gate="G$1" pin="TP"/>
+<wire x1="233.68" y1="170.18" x2="233.68" y2="167.64" width="0.1524" layer="91"/>
 </segment>
 <segment>
 <wire x1="58.42" y1="38.1" x2="55.88" y2="38.1" width="0.1524" layer="91" grouprefs="DRIVER"/>
@@ -11979,25 +12510,25 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <segment>
 <pinref part="IC2" gate="F" pin="I"/>
 <pinref part="IC2" gate="D" pin="O"/>
-<wire x1="205.74" y1="165.1" x2="203.2" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
+<wire x1="182.88" y1="165.1" x2="180.34" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
 </segment>
 </net>
 <net name="N$34" class="0">
 <segment>
 <pinref part="IC2" gate="F" pin="O"/>
-<wire x1="226.06" y1="165.1" x2="233.68" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
+<wire x1="203.2" y1="165.1" x2="210.82" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
 <pinref part="SW1" gate="G$1" pin="C"/>
 </segment>
 </net>
 <net name="N$35" class="0">
 <segment>
 <pinref part="IC2" gate="D" pin="I"/>
-<wire x1="182.88" y1="165.1" x2="165.1" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
+<wire x1="160.02" y1="165.1" x2="157.48" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
 <pinref part="IC4" gate="G$1" pin="OUTPUT"/>
 <wire x1="119.38" y1="162.56" x2="116.84" y2="162.56" width="0.1524" layer="91" grouprefs="LWL_IN"/>
 <wire x1="116.84" y1="162.56" x2="116.84" y2="157.48" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<wire x1="116.84" y1="157.48" x2="165.1" y2="157.48" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<wire x1="165.1" y1="157.48" x2="165.1" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
+<wire x1="116.84" y1="157.48" x2="157.48" y2="157.48" width="0.1524" layer="91" grouprefs="LWL_IN"/>
+<wire x1="157.48" y1="157.48" x2="157.48" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
 </segment>
 </net>
 <net name="N$27" class="0">
@@ -12042,17 +12573,47 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <net name="N$32" class="0">
 <segment>
 <pinref part="R22" gate="G$1" pin="2"/>
-<wire x1="170.18" y1="35.56" x2="175.26" y2="35.56" width="0.1524" layer="91" grouprefs="DRIVER"/>
+<wire x1="170.18" y1="35.56" x2="172.72" y2="35.56" width="0.1524" layer="91" grouprefs="DRIVER"/>
 <pinref part="J5" gate="G$1" pin="1"/>
+<wire x1="172.72" y1="35.56" x2="175.26" y2="35.56" width="0.1524" layer="91" grouprefs="DRIVER"/>
 <wire x1="175.26" y1="35.56" x2="175.26" y2="33.02" width="0.1524" layer="91" grouprefs="DRIVER"/>
 <wire x1="175.26" y1="33.02" x2="177.8" y2="33.02" width="0.1524" layer="91" grouprefs="DRIVER"/>
+<pinref part="TP6" gate="G$1" pin="TP"/>
+<wire x1="172.72" y1="40.64" x2="172.72" y2="35.56" width="0.1524" layer="91"/>
+<junction x="172.72" y="35.56"/>
 </segment>
 </net>
 <net name="N$36" class="0">
 <segment>
 <pinref part="R23" gate="G$1" pin="2"/>
-<wire x1="170.18" y1="30.48" x2="177.8" y2="30.48" width="0.1524" layer="91" grouprefs="DRIVER"/>
+<wire x1="170.18" y1="30.48" x2="172.72" y2="30.48" width="0.1524" layer="91" grouprefs="DRIVER"/>
 <pinref part="J5" gate="G$1" pin="2"/>
+<pinref part="TP7" gate="G$1" pin="TP"/>
+<wire x1="172.72" y1="30.48" x2="177.8" y2="30.48" width="0.1524" layer="91" grouprefs="DRIVER"/>
+<wire x1="172.72" y1="25.4" x2="172.72" y2="30.48" width="0.1524" layer="91"/>
+<junction x="172.72" y="30.48"/>
+</segment>
+</net>
+<net name="GND_HV" class="0">
+<segment>
+<pinref part="R25" gate="G$1" pin="2"/>
+<wire x1="220.98" y1="114.3" x2="220.98" y2="116.84" width="0.1524" layer="91" grouprefs="MASSE_STERN"/>
+<label x="220.98" y="116.84" size="1.27" layer="95" rot="R90" xref="yes" grouprefs="MASSE_STERN"/>
+</segment>
+<segment>
+<pinref part="MNT1" gate="G$1" pin="MOUNT"/>
+<wire x1="185.42" y1="129.54" x2="190.5" y2="129.54" width="0.1524" layer="91" grouprefs="MOUNT"/>
+<label x="190.5" y="129.54" size="1.27" layer="95" xref="yes" grouprefs="MOUNT"/>
+</segment>
+<segment>
+<pinref part="LP2" gate="1" pin="MP"/>
+<wire x1="186.69" y1="99.06" x2="191.77" y2="99.06" width="0.1524" layer="91" grouprefs="MOUNT"/>
+<label x="191.77" y="99.06" size="1.27" layer="95" xref="yes" grouprefs="MOUNT"/>
+</segment>
+<segment>
+<pinref part="LP3" gate="1" pin="MP"/>
+<wire x1="186.69" y1="88.9" x2="191.77" y2="88.9" width="0.1524" layer="91" grouprefs="MOUNT"/>
+<label x="191.77" y="88.9" size="1.27" layer="95" xref="yes" grouprefs="MOUNT"/>
 </segment>
 </net>
 </nets>
