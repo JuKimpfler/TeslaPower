@@ -11265,14 +11265,14 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <part name="C1" library="capacitor-wima" library_urn="urn:adsk.eagle:library:116" deviceset="C" device="7.5/6" package3d_urn="urn:adsk.eagle:package:5435/1" value="2,2mF/63V/POL"/>
 <part name="R1" library="1_Robo-Passiv" deviceset="R-EU" device="_0207/12" package3d_urn="urn:adsk.eagle:package:26767790/4" value="22K/1W"/>
 <part name="R2" library="1_Robo-Passiv" deviceset="R-EU" device="_0207/12" package3d_urn="urn:adsk.eagle:package:26767790/4" value="22K/1W"/>
-<part name="C3" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="1U" value="1µ/100V"/>
+<part name="C3" library="capacitor-wima" library_urn="urn:adsk.eagle:library:116" deviceset="C" device="5/7.2" package3d_urn="urn:adsk.eagle:package:5430/1" value="1µ/100V"/>
 <part name="C2" library="capacitor-wima" library_urn="urn:adsk.eagle:library:116" deviceset="C" device="7.5/6" package3d_urn="urn:adsk.eagle:package:5435/1" value="1mF/63V/POL"/>
 <part name="SUPPLY2" library="1_Robo-Supply" deviceset="VBAT" device="" value="VPow"/>
 <part name="C4" library="capacitor-wima" library_urn="urn:adsk.eagle:library:116" deviceset="C" device="7.5/6" package3d_urn="urn:adsk.eagle:package:5435/1" value="1mF/63V/POL"/>
 <part name="R3" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="100K" value="100k"/>
 <part name="R4" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="100K" value="100k"/>
 <part name="J2" library="1_Robo-Connect" deviceset="XT60?-F" device="UPB" package3d_urn="urn:adsk.eagle:package:35085696/5"/>
-<part name="C5" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="1U" value="1µ/100V"/>
+<part name="C5" library="capacitor-wima" library_urn="urn:adsk.eagle:library:116" deviceset="C" device="5/7.2" package3d_urn="urn:adsk.eagle:package:5430/1" value="1µ/100V"/>
 <part name="Q1" library="transistor-power" library_urn="urn:adsk.eagle:library:400" deviceset="IRFP240" device="" package3d_urn="urn:adsk.eagle:package:29500/1" value="IRFP460"/>
 <part name="Q2" library="transistor-power" library_urn="urn:adsk.eagle:library:400" deviceset="IRFP240" device="" package3d_urn="urn:adsk.eagle:package:29500/1" value="IRFP460"/>
 <part name="SUPPLY3" library="1_Robo-Supply" deviceset="VBAT" device="" value="VPow"/>
@@ -11427,8 +11427,8 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <attribute name="VALUE" x="29.464" y="158.75" size="1.778" layer="96" rot="R90" align="top-center"/>
 </instance>
 <instance part="C3" gate="G$1" x="15.24" y="160.02" smashed="yes" grouprefs="POWER_IN">
-<attribute name="NAME" x="17.272" y="161.29" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="10.668" y="154.94" size="1.778" layer="96" rot="R90" align="top-left"/>
+<attribute name="NAME" x="14.859" y="160.274" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="17.399" y="160.274" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="C2" gate="G$1" x="15.24" y="99.06" smashed="yes" grouprefs="MOSFETS">
 <attribute name="NAME" x="15.621" y="102.616" size="1.778" layer="95" rot="R270"/>
@@ -11454,8 +11454,8 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <attribute name="VALUE" x="45.7118" y="83.553709375" size="1.778" layer="96"/>
 </instance>
 <instance part="C5" gate="G$1" x="35.56" y="101.6" smashed="yes" grouprefs="MOSFETS">
-<attribute name="NAME" x="37.592" y="102.87" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="30.988" y="96.52" size="1.778" layer="96" rot="R90" align="top-left"/>
+<attribute name="NAME" x="37.084" y="101.981" size="1.778" layer="95"/>
+<attribute name="VALUE" x="37.084" y="96.901" size="1.778" layer="96"/>
 </instance>
 <instance part="Q1" gate="G$1" x="58.42" y="104.14" smashed="yes" grouprefs="MOSFETS">
 <attribute name="NAME" x="64.77" y="106.68" size="1.778" layer="95"/>
@@ -11545,7 +11545,7 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <junction x="27.94" y="175.26" grouprefs="POWER_IN"/>
 <junction x="38.1" y="175.26" grouprefs="POWER_IN"/>
 <pinref part="C3" gate="G$1" pin="1"/>
-<wire x1="15.24" y1="165.1" x2="15.24" y2="175.26" width="0.1524" layer="91" grouprefs="POWER_IN"/>
+<wire x1="15.24" y1="162.56" x2="15.24" y2="175.26" width="0.1524" layer="91" grouprefs="POWER_IN"/>
 <wire x1="15.24" y1="175.26" x2="22.86" y2="175.26" width="0.1524" layer="91" grouprefs="POWER_IN"/>
 <junction x="22.86" y="175.26" grouprefs="POWER_IN"/>
 </segment>
@@ -11660,7 +11660,7 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <wire x1="60.96" y1="109.22" x2="35.56" y2="109.22" width="0.1524" layer="91" grouprefs="MOSFETS"/>
 <junction x="60.96" y="109.22" grouprefs="MOSFETS"/>
 <pinref part="C5" gate="G$1" pin="1"/>
-<wire x1="35.56" y1="109.22" x2="35.56" y2="106.68" width="0.1524" layer="91" grouprefs="MOSFETS"/>
+<wire x1="35.56" y1="109.22" x2="35.56" y2="104.14" width="0.1524" layer="91" grouprefs="MOSFETS"/>
 <wire x1="71.12" y1="109.22" x2="60.96" y2="109.22" width="0.1524" layer="91" grouprefs="MOSFETS"/>
 <label x="71.12" y="109.22" size="1.27" layer="95" xref="yes" grouprefs="MOSFETS"/>
 </segment>

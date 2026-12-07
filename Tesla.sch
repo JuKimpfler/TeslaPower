@@ -9660,31 +9660,6 @@ Ingenieurb&amp;uuml;ro ing-rb, mail@ing-rb.de&lt;/i&gt;&lt;/p&gt;&lt;/author&gt;
 &lt;author&gt;Created by Bodenseefische and extended by various other Teams&lt;/author&gt;
 &lt;p&gt;&lt;a href="https://ragm.cc/H2Q4x"&gt;Datasheets&lt;/a&gt; for all Devices in this libraray&lt;/p&gt;</description>
 <packages>
-<package name="SJ" urn="urn:adsk.eagle:footprint:26779397/6">
-<description>&lt;b&gt;Solder jumper&lt;/b&gt;&lt;br&gt;
-&lt;a href="https://ragm.cc/KbDnE"&gt;PAC-Datasheet&lt;/a&gt;</description>
-<wire x1="1.397" y1="-1.016" x2="-1.397" y2="-1.016" width="0.1524" layer="21"/>
-<wire x1="1.397" y1="1.016" x2="1.651" y2="0.762" width="0.1524" layer="21" curve="-90"/>
-<wire x1="-1.651" y1="0.762" x2="-1.397" y2="1.016" width="0.1524" layer="21" curve="-90"/>
-<wire x1="-1.651" y1="-0.762" x2="-1.397" y2="-1.016" width="0.1524" layer="21" curve="90"/>
-<wire x1="1.397" y1="-1.016" x2="1.651" y2="-0.762" width="0.1524" layer="21" curve="90"/>
-<wire x1="1.651" y1="-0.762" x2="1.651" y2="0.762" width="0.1524" layer="21"/>
-<wire x1="-1.651" y1="-0.762" x2="-1.651" y2="0.762" width="0.1524" layer="21"/>
-<wire x1="-1.397" y1="1.016" x2="1.397" y2="1.016" width="0.1524" layer="21"/>
-<wire x1="1.016" y1="0" x2="1.524" y2="0" width="0.1524" layer="51"/>
-<wire x1="-1.016" y1="0" x2="-1.524" y2="0" width="0.1524" layer="51"/>
-<wire x1="-0.254" y1="-0.127" x2="-0.254" y2="0.127" width="1.27" layer="51" curve="-180" cap="flat"/>
-<wire x1="0.254" y1="0.127" x2="0.254" y2="-0.127" width="1.27" layer="51" curve="-180" cap="flat"/>
-<wire x1="-2.1" y1="1.4" x2="2.1" y2="1.4" width="0" layer="39"/>
-<wire x1="2.1" y1="1.4" x2="2.1" y2="-1.4" width="0" layer="39"/>
-<wire x1="2.1" y1="-1.4" x2="-2.1" y2="-1.4" width="0" layer="39"/>
-<wire x1="-2.1" y1="-1.4" x2="-2.1" y2="1.4" width="0" layer="39"/>
-<smd name="1" x="-0.762" y="0" dx="1.1684" dy="1.6002" layer="1" cream="no"/>
-<smd name="2" x="0.762" y="0" dx="1.1684" dy="1.6002" layer="1" cream="no"/>
-<text x="0" y="1.6" size="1" layer="25" font="vector" ratio="10" align="bottom-center">&gt;NAME</text>
-<text x="0.0001" y="-1.6" size="1" layer="27" font="vector" ratio="10" align="top-center">&gt;VALUE</text>
-<rectangle x1="-0.1762" y1="-0.9144" x2="0.1762" y2="0.9144" layer="29"/>
-</package>
 <package name="25136NH" urn="urn:adsk.eagle:footprint:26768744/3">
 <description>&lt;b&gt;SLIDING SWITCH&lt;/b&gt;&lt;p&gt;
 Mors, distributor Buerklin, 11G702&lt;br&gt;
@@ -9910,13 +9885,6 @@ Marquardt&lt;br&gt;
 </package>
 </packages>
 <packages3d>
-<package3d name="SJ" urn="urn:adsk.eagle:package:26779414/7" type="empty">
-<description>&lt;b&gt;Solder jumper&lt;/b&gt;&lt;br&gt;
-&lt;a href="https://ragm.cc/KbDnE"&gt;PAC-Datasheet&lt;/a&gt;</description>
-<packageinstances>
-<packageinstance name="SJ"/>
-</packageinstances>
-</package3d>
 <package3d name="25136NH" urn="urn:adsk.eagle:package:26768759/4" type="model">
 <description>&lt;b&gt;SLIDING SWITCH&lt;/b&gt;&lt;p&gt;
 Mors, distributor Buerklin, 11G702&lt;br&gt;
@@ -9957,16 +9925,6 @@ Marquardt&lt;br&gt;
 </package3d>
 </packages3d>
 <symbols>
-<symbol name="SJ">
-<wire x1="0.381" y1="0.635" x2="0.381" y2="-0.635" width="1.27" layer="94" curve="-180" cap="flat"/>
-<wire x1="-0.381" y1="-0.635" x2="-0.381" y2="0.635" width="1.27" layer="94" curve="-180" cap="flat"/>
-<wire x1="2.54" y1="0" x2="1.651" y2="0" width="0.1524" layer="94"/>
-<wire x1="-2.54" y1="0" x2="-1.651" y2="0" width="0.1524" layer="94"/>
-<text x="-2.54" y="2.54" size="1.778" layer="95">&gt;NAME</text>
-<text x="-2.54" y="-3.81" size="1.778" layer="96">&gt;VALUE</text>
-<pin name="2" x="5.08" y="0" visible="pad" length="short" direction="pas" swaplevel="1" rot="R180"/>
-<pin name="1" x="-5.08" y="0" visible="pad" length="short" direction="pas" swaplevel="1"/>
-</symbol>
 <symbol name="SW_SPDT">
 <description>Single Pole, Double Throw - latching</description>
 <wire x1="1.905" y1="3.81" x2="0" y2="3.81" width="0.254" layer="94"/>
@@ -9991,30 +9949,6 @@ Marquardt&lt;br&gt;
 </symbol>
 </symbols>
 <devicesets>
-<deviceset name="SJ" prefix="JP" uservalue="yes">
-<description>&lt;check-lbr error-datasheet="skip"/&gt;
-SMD solder &lt;b&gt;JUMPER&lt;/b&gt;</description>
-<gates>
-<gate name="1" symbol="SJ" x="0" y="0"/>
-</gates>
-<devices>
-<device name="" package="SJ">
-<connects>
-<connect gate="1" pin="1" pad="1"/>
-<connect gate="1" pin="2" pad="2"/>
-</connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:26779414/7"/>
-</package3dinstances>
-<technologies>
-<technology name="">
-<attribute name="BOM_IGNORE" value="1"/>
-<attribute name="DATASHEET" value="" constant="no"/>
-</technology>
-</technologies>
-</device>
-</devices>
-</deviceset>
 <deviceset name="SW_SPDT" prefix="SW" uservalue="yes">
 <description>&lt;b&gt;Single Pole, Double Throw - latching Switch&lt;/b&gt;
 &lt;p&gt;&lt;a href="https://ragm.cc/3ZYBy"&gt;Datasheets&lt;/a&gt;&lt;/p&gt;</description>
@@ -11299,7 +11233,6 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <part name="LP1" library="1_Robo-Connect" deviceset="SOLDER-PAD" device="10" package3d_urn="urn:adsk.eagle:package:26779404/4" value="Antenne"/>
 <part name="C8" library="1_Robo-Passiv" deviceset="C-EU" device="_C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" value="1nF/2kV"/>
 <part name="R9" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="4K7" value="4k7"/>
-<part name="JP1" library="1_Robo-Switch" deviceset="SJ" device="" package3d_urn="urn:adsk.eagle:package:26779414/7"/>
 <part name="R10" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="100K" value="100k"/>
 <part name="R11" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="100K" value="100k"/>
 <part name="R12" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="100K" value="100k"/>
@@ -11834,10 +11767,6 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <attribute name="NAME" x="13.716" y="101.6" size="1.778" layer="95" rot="R90" align="bottom-center"/>
 <attribute name="VALUE" x="16.764" y="101.6" size="1.778" layer="96" rot="R90" align="top-center"/>
 </instance>
-<instance part="JP1" gate="1" x="40.64" y="111.76" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="38.1" y="114.3" size="1.778" layer="95"/>
-<attribute name="VALUE" x="38.1" y="107.95" size="1.778" layer="96"/>
-</instance>
 <instance part="R10" gate="G$1" x="50.8" y="111.76" smashed="yes" grouprefs="ANTENNE">
 <attribute name="NAME" x="50.8" y="113.284" size="1.778" layer="95" align="bottom-center"/>
 <attribute name="VALUE" x="50.8" y="110.236" size="1.778" layer="96" align="top-center"/>
@@ -12352,8 +12281,6 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <segment>
 <pinref part="R9" gate="G$1" pin="1"/>
 <wire x1="15.24" y1="96.52" x2="15.24" y2="93.98" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<pinref part="JP1" gate="1" pin="1"/>
-<wire x1="35.56" y1="111.76" x2="27.94" y2="111.76" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <wire x1="27.94" y1="111.76" x2="27.94" y2="93.98" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <wire x1="27.94" y1="93.98" x2="15.24" y2="93.98" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <junction x="15.24" y="93.98" grouprefs="ANTENNE"/>
@@ -12366,12 +12293,8 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <junction x="45.72" y="88.9" grouprefs="ANTENNE"/>
 <wire x1="45.72" y1="88.9" x2="63.5" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <pinref part="IC2" gate="A" pin="I"/>
-</segment>
-</net>
-<net name="N$11" class="0">
-<segment>
-<pinref part="JP1" gate="1" pin="2"/>
 <pinref part="R10" gate="G$1" pin="1"/>
+<wire x1="27.94" y1="111.76" x2="45.72" y2="111.76" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$12" class="0">
