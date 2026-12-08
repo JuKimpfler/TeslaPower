@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/24a46439-692c-408e-8b55-cd47245cab28?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # TeslaPower ![EAGLE Docu](https://github.com/JuKimpfler/TeslaPower/actions/workflows/eagle-docu.yml/badge.svg)
 
 [Dokumentation](https://github.com/JuKimpfler/TeslaPower/tree/eagle-docs) ·
