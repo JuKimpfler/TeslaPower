@@ -11169,7 +11169,7 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <schematic_group name="IC"/>
 <schematic_group name="FAN"/>
 <schematic_group name="MASSE_STERN"/>
-<schematic_group name="MOUNT"/>
+<schematic_group name="MOUNT1"/>
 </groups>
 <parts>
 <part name="FRAME1" library="1_Robo-Classic" deviceset="RAHMEN_A4_8Z-19S_RAG" device="">
@@ -11230,8 +11230,6 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <part name="GND13" library="1_Robo-Supply" deviceset="GND" device=""/>
 <part name="SUPPLY4" library="1_Robo-Supply" deviceset="+5V" device=""/>
 <part name="SUPPLY5" library="1_Robo-Supply" deviceset="VBAT-3S" device=""/>
-<part name="LP1" library="1_Robo-Connect" deviceset="SOLDER-PAD" device="10" package3d_urn="urn:adsk.eagle:package:26779404/4" value="Antenne"/>
-<part name="C8" library="1_Robo-Passiv" deviceset="C-EU" device="_C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" value="1nF/2kV"/>
 <part name="R9" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="4K7" value="4k7"/>
 <part name="R10" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="100K" value="100k"/>
 <part name="R11" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="100K" value="100k"/>
@@ -11297,6 +11295,8 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <part name="TP10" library="1_Robo-Classic" deviceset="TESTPUNKT" device="P1-13" package3d_urn="urn:adsk.eagle:package:26779402/5" value="TESTPUNKTP1-13"/>
 <part name="R25" library="1_Robo-Passiv" deviceset="R-EU" device="_R1210" package3d_urn="urn:adsk.eagle:package:26767785/4" value="0R"/>
 <part name="GND4" library="1_Robo-Supply" deviceset="GND" device=""/>
+<part name="LP1" library="1_Robo-Connect" deviceset="SOLDER-PAD" device="10" package3d_urn="urn:adsk.eagle:package:26779404/4" value="Antenne"/>
+<part name="C8" library="1_Robo-Passiv" deviceset="C-EU" device="_C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" value="1nF/2kV"/>
 <part name="MNT1" library="1_Robo-Mechanik" deviceset="MOUNT-PAD" device="3.3" package3d_urn="urn:adsk.eagle:package:26779407/4" value="PAD_Gehäuse"/>
 <part name="MNT2" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3"/>
 <part name="MNT3" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3"/>
@@ -11444,6 +11444,30 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <instance part="TP10" gate="G$1" x="50.8" y="106.68" smashed="yes" rot="R90">
 <attribute name="NAME" x="53.34" y="105.664" size="1.778" layer="95" rot="R180"/>
 <attribute name="TP_SIGNAL_NAME" x="48.26" y="107.95" size="1.778" layer="97" rot="R90"/>
+</instance>
+<instance part="MNT1" gate="G$1" x="116.84" y="116.84" smashed="yes" rot="R180" grouprefs="MOUNT1">
+<attribute name="NAME" x="114.046" y="116.2558" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="114.046" y="119.3038" size="1.778" layer="96" rot="R180"/>
+</instance>
+<instance part="MNT2" gate="G$1" x="116.84" y="109.22" smashed="yes" grouprefs="MOUNT1">
+<attribute name="NAME" x="118.872" y="109.8042" size="1.778" layer="95"/>
+<attribute name="VALUE" x="118.872" y="106.7562" size="1.778" layer="96"/>
+</instance>
+<instance part="MNT3" gate="G$1" x="116.84" y="101.6" smashed="yes" grouprefs="MOUNT1">
+<attribute name="NAME" x="118.872" y="102.1842" size="1.778" layer="95"/>
+<attribute name="VALUE" x="118.872" y="99.1362" size="1.778" layer="96"/>
+</instance>
+<instance part="MNT4" gate="G$1" x="116.84" y="93.98" smashed="yes" grouprefs="MOUNT1">
+<attribute name="NAME" x="118.872" y="94.5642" size="1.778" layer="95"/>
+<attribute name="VALUE" x="118.872" y="91.5162" size="1.778" layer="96"/>
+</instance>
+<instance part="LP2" gate="1" x="118.11" y="86.36" smashed="yes" rot="R90" grouprefs="MOUNT1">
+<attribute name="NAME" x="113.03" y="85.979" size="1.778" layer="95" rot="R180" align="bottom-center"/>
+<attribute name="VALUE" x="118.11" y="83.439" size="1.778" layer="96" rot="R180" align="bottom-center"/>
+</instance>
+<instance part="LP3" gate="1" x="118.11" y="76.2" smashed="yes" rot="R90" grouprefs="MOUNT1">
+<attribute name="NAME" x="113.03" y="75.819" size="1.778" layer="95" rot="R180" align="bottom-center"/>
+<attribute name="VALUE" x="118.11" y="73.279" size="1.778" layer="96" rot="R180" align="bottom-center"/>
 </instance>
 </instances>
 <busses>
@@ -11691,11 +11715,30 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <wire x1="60.96" y1="99.06" x2="60.96" y2="93.98" width="0.1524" layer="91"/>
 <label x="60.96" y="93.98" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
+<segment>
+<pinref part="MNT1" gate="G$1" pin="MOUNT"/>
+<wire x1="119.38" y1="116.84" x2="124.46" y2="116.84" width="0.1524" layer="91" grouprefs="MOUNT1"/>
+<label x="124.46" y="116.84" size="1.27" layer="95" xref="yes" grouprefs="MOUNT1"/>
+</segment>
+<segment>
+<pinref part="LP2" gate="1" pin="MP"/>
+<wire x1="120.65" y1="86.36" x2="125.73" y2="86.36" width="0.1524" layer="91" grouprefs="MOUNT1"/>
+<label x="125.73" y="86.36" size="1.27" layer="95" xref="yes" grouprefs="MOUNT1"/>
+</segment>
+<segment>
+<pinref part="LP3" gate="1" pin="MP"/>
+<wire x1="120.65" y1="76.2" x2="125.73" y2="76.2" width="0.1524" layer="91" grouprefs="MOUNT1"/>
+<label x="125.73" y="76.2" size="1.27" layer="95" xref="yes" grouprefs="MOUNT1"/>
+</segment>
 </net>
 </nets>
 </sheet>
 <sheet>
 <plain>
+<text x="10.16" y="83.82" size="1.27" layer="97" grouprefs="ANTENNE">Funktionsgenerator oder Antennen Kopplung
+-&gt; Funktionsgenerator: 
+         100-300KHZ / 50% dutycycle / Max. 12V MainPower ( Hitze ) 
+-&gt; Antenne: 13-20cm zu Toroid.</text>
 </plain>
 <instances>
 <instance part="FRAME2" gate="G$1" x="0" y="0" smashed="yes">
@@ -11755,91 +11798,83 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <instance part="SUPPLY5" gate="G$1" x="15.24" y="177.8" smashed="yes" grouprefs="12V-&gt;5V">
 <attribute name="VALUE" x="15.24" y="183.515" size="1.778" layer="96" align="bottom-center"/>
 </instance>
-<instance part="LP1" gate="1" x="15.24" y="124.46" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="15.24" y="129.921" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="15.24" y="127.381" size="1.778" layer="96" align="bottom-center"/>
+<instance part="R9" gate="G$1" x="35.56" y="99.06" smashed="yes" rot="R180" grouprefs="ANTENNE">
+<attribute name="NAME" x="35.56" y="97.536" size="1.778" layer="95" rot="R180" align="bottom-center"/>
+<attribute name="VALUE" x="35.56" y="100.584" size="1.778" layer="96" rot="R180" align="top-center"/>
 </instance>
-<instance part="C8" gate="G$1" x="15.24" y="114.3" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="16.51" y="116.078" size="1.778" layer="95"/>
-<attribute name="VALUE" x="16.51" y="112.522" size="1.778" layer="96" align="top-left"/>
+<instance part="R10" gate="G$1" x="55.88" y="121.92" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="55.88" y="123.444" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="55.88" y="120.396" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R9" gate="G$1" x="15.24" y="101.6" smashed="yes" rot="R90" grouprefs="ANTENNE">
-<attribute name="NAME" x="13.716" y="101.6" size="1.778" layer="95" rot="R90" align="bottom-center"/>
-<attribute name="VALUE" x="16.764" y="101.6" size="1.778" layer="96" rot="R90" align="top-center"/>
+<instance part="R11" gate="G$1" x="66.04" y="121.92" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="66.04" y="123.444" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="66.04" y="120.396" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R10" gate="G$1" x="50.8" y="111.76" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="50.8" y="113.284" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="50.8" y="110.236" size="1.778" layer="96" align="top-center"/>
+<instance part="R12" gate="G$1" x="76.2" y="121.92" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="76.2" y="123.444" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="76.2" y="120.396" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R11" gate="G$1" x="60.96" y="111.76" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="60.96" y="113.284" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="60.96" y="110.236" size="1.778" layer="96" align="top-center"/>
+<instance part="R13" gate="G$1" x="86.36" y="121.92" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="86.36" y="123.444" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="86.36" y="120.396" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R12" gate="G$1" x="71.12" y="111.76" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="71.12" y="113.284" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="71.12" y="110.236" size="1.778" layer="96" align="top-center"/>
+<instance part="R14" gate="G$1" x="96.52" y="121.92" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="96.52" y="123.444" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="96.52" y="120.396" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R13" gate="G$1" x="81.28" y="111.76" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="81.28" y="113.284" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="81.28" y="110.236" size="1.778" layer="96" align="top-center"/>
+<instance part="R15" gate="G$1" x="106.68" y="121.92" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="106.68" y="123.444" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="106.68" y="120.396" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R14" gate="G$1" x="91.44" y="111.76" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="91.44" y="113.284" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="91.44" y="110.236" size="1.778" layer="96" align="top-center"/>
+<instance part="R16" gate="G$1" x="55.88" y="127" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="55.88" y="128.524" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="55.88" y="125.476" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R15" gate="G$1" x="101.6" y="111.76" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="101.6" y="113.284" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="101.6" y="110.236" size="1.778" layer="96" align="top-center"/>
+<instance part="R17" gate="G$1" x="66.04" y="127" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="66.04" y="128.524" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="66.04" y="125.476" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R16" gate="G$1" x="50.8" y="116.84" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="50.8" y="118.364" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="50.8" y="115.316" size="1.778" layer="96" align="top-center"/>
+<instance part="R18" gate="G$1" x="76.2" y="127" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="76.2" y="128.524" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="76.2" y="125.476" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R17" gate="G$1" x="60.96" y="116.84" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="60.96" y="118.364" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="60.96" y="115.316" size="1.778" layer="96" align="top-center"/>
+<instance part="R19" gate="G$1" x="86.36" y="127" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="86.36" y="128.524" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="86.36" y="125.476" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R18" gate="G$1" x="71.12" y="116.84" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="71.12" y="118.364" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="71.12" y="115.316" size="1.778" layer="96" align="top-center"/>
+<instance part="R20" gate="G$1" x="96.52" y="127" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="96.52" y="128.524" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="96.52" y="125.476" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R19" gate="G$1" x="81.28" y="116.84" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="81.28" y="118.364" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="81.28" y="115.316" size="1.778" layer="96" align="top-center"/>
+<instance part="R21" gate="G$1" x="106.68" y="127" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="106.68" y="128.524" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="106.68" y="125.476" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R20" gate="G$1" x="91.44" y="116.84" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="91.44" y="118.364" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="91.44" y="115.316" size="1.778" layer="96" align="top-center"/>
+<instance part="D2" gate="G$1" x="68.58" y="106.68" smashed="yes" rot="R90" grouprefs="ANTENNE">
+<attribute name="NAME" x="72.898" y="106.68" size="1.778" layer="95" rot="R90" align="bottom-center"/>
+<attribute name="VALUE" x="64.262" y="106.68" size="1.778" layer="96" rot="R90" align="top-center"/>
 </instance>
-<instance part="R21" gate="G$1" x="101.6" y="116.84" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="101.6" y="118.364" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="101.6" y="115.316" size="1.778" layer="96" align="top-center"/>
+<instance part="SUPPLY6" gate="+5V" x="68.58" y="111.76" smashed="yes" grouprefs="ANTENNE">
+<attribute name="VALUE" x="68.58" y="114.935" size="1.778" layer="96" align="bottom-center"/>
 </instance>
-<instance part="D2" gate="G$1" x="45.72" y="96.52" smashed="yes" rot="R90" grouprefs="ANTENNE">
-<attribute name="NAME" x="43.688" y="96.52" size="1.778" layer="95" rot="R90" align="bottom-center"/>
-<attribute name="VALUE" x="47.752" y="96.52" size="1.778" layer="96" rot="R90" align="top-center"/>
+<instance part="D3" gate="G$1" x="68.58" y="93.98" smashed="yes" rot="R90" grouprefs="ANTENNE">
+<attribute name="NAME" x="72.898" y="93.98" size="1.778" layer="95" rot="R90" align="bottom-center"/>
+<attribute name="VALUE" x="64.262" y="93.98" size="1.778" layer="96" rot="R90" align="top-center"/>
 </instance>
-<instance part="SUPPLY6" gate="+5V" x="45.72" y="101.6" smashed="yes" grouprefs="ANTENNE">
-<attribute name="VALUE" x="45.72" y="104.775" size="1.778" layer="96" align="bottom-center"/>
+<instance part="GND14" gate="GND" x="68.58" y="86.36" smashed="yes" grouprefs="ANTENNE">
+<attribute name="VALUE" x="66.04" y="83.82" size="1.778" layer="96"/>
 </instance>
-<instance part="D3" gate="G$1" x="45.72" y="83.82" smashed="yes" rot="R90" grouprefs="ANTENNE">
-<attribute name="NAME" x="43.688" y="83.82" size="1.778" layer="95" rot="R90" align="bottom-center"/>
-<attribute name="VALUE" x="47.752" y="83.82" size="1.778" layer="96" rot="R90" align="top-center"/>
+<instance part="IC2" gate="A" x="81.28" y="99.06" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="82.55" y="102.235" size="1.778" layer="95"/>
+<attribute name="VALUE" x="82.55" y="93.98" size="1.778" layer="96"/>
 </instance>
-<instance part="GND14" gate="GND" x="45.72" y="76.2" smashed="yes" grouprefs="ANTENNE">
-<attribute name="VALUE" x="43.18" y="73.66" size="1.778" layer="96"/>
+<instance part="IC2" gate="B" x="106.68" y="99.06" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="107.95" y="102.235" size="1.778" layer="95"/>
+<attribute name="VALUE" x="107.95" y="93.98" size="1.778" layer="96"/>
 </instance>
-<instance part="IC2" gate="A" x="73.66" y="88.9" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="74.93" y="92.075" size="1.778" layer="95"/>
-<attribute name="VALUE" x="74.93" y="83.82" size="1.778" layer="96"/>
-</instance>
-<instance part="IC2" gate="B" x="101.6" y="88.9" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="102.87" y="92.075" size="1.778" layer="95"/>
-<attribute name="VALUE" x="102.87" y="83.82" size="1.778" layer="96"/>
-</instance>
-<instance part="IC2" gate="C" x="119.38" y="104.14" smashed="yes" grouprefs="ANTENNE">
-<attribute name="NAME" x="120.65" y="107.315" size="1.778" layer="95"/>
-<attribute name="VALUE" x="120.65" y="99.06" size="1.778" layer="96"/>
+<instance part="IC2" gate="C" x="124.46" y="114.3" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="125.73" y="117.475" size="1.778" layer="95"/>
+<attribute name="VALUE" x="125.73" y="109.22" size="1.778" layer="96"/>
 </instance>
 <instance part="IC2" gate="D" x="170.18" y="165.1" smashed="yes" grouprefs="LWL_IN">
 <attribute name="NAME" x="171.45" y="168.275" size="1.778" layer="95"/>
@@ -12020,29 +12055,13 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <instance part="GND4" gate="GND" x="220.98" y="99.06" smashed="yes" grouprefs="MASSE_STERN">
 <attribute name="VALUE" x="218.44" y="96.52" size="1.778" layer="96"/>
 </instance>
-<instance part="MNT1" gate="G$1" x="182.88" y="129.54" smashed="yes" rot="R180" grouprefs="MOUNT">
-<attribute name="NAME" x="180.086" y="128.9558" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="180.086" y="132.0038" size="1.778" layer="96" rot="R180"/>
+<instance part="LP1" gate="1" x="27.94" y="119.38" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="27.94" y="124.841" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="27.94" y="122.301" size="1.778" layer="96" align="bottom-center"/>
 </instance>
-<instance part="MNT2" gate="G$1" x="182.88" y="121.92" smashed="yes" grouprefs="MOUNT">
-<attribute name="NAME" x="184.912" y="122.5042" size="1.778" layer="95"/>
-<attribute name="VALUE" x="184.912" y="119.4562" size="1.778" layer="96"/>
-</instance>
-<instance part="MNT3" gate="G$1" x="182.88" y="114.3" smashed="yes" grouprefs="MOUNT">
-<attribute name="NAME" x="184.912" y="114.8842" size="1.778" layer="95"/>
-<attribute name="VALUE" x="184.912" y="111.8362" size="1.778" layer="96"/>
-</instance>
-<instance part="MNT4" gate="G$1" x="182.88" y="106.68" smashed="yes" grouprefs="MOUNT">
-<attribute name="NAME" x="184.912" y="107.2642" size="1.778" layer="95"/>
-<attribute name="VALUE" x="184.912" y="104.2162" size="1.778" layer="96"/>
-</instance>
-<instance part="LP2" gate="1" x="184.15" y="99.06" smashed="yes" rot="R90" grouprefs="MOUNT">
-<attribute name="NAME" x="179.07" y="98.679" size="1.778" layer="95" rot="R180" align="bottom-center"/>
-<attribute name="VALUE" x="184.15" y="96.139" size="1.778" layer="96" rot="R180" align="bottom-center"/>
-</instance>
-<instance part="LP3" gate="1" x="184.15" y="88.9" smashed="yes" rot="R90" grouprefs="MOUNT">
-<attribute name="NAME" x="179.07" y="88.519" size="1.778" layer="95" rot="R180" align="bottom-center"/>
-<attribute name="VALUE" x="184.15" y="85.979" size="1.778" layer="96" rot="R180" align="bottom-center"/>
+<instance part="C8" gate="G$1" x="27.94" y="109.22" smashed="yes" grouprefs="ANTENNE">
+<attribute name="NAME" x="29.21" y="110.998" size="1.778" layer="95"/>
+<attribute name="VALUE" x="29.21" y="107.442" size="1.778" layer="96" align="top-left"/>
 </instance>
 </instances>
 <busses>
@@ -12073,7 +12092,7 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <segment>
 <pinref part="D3" gate="G$1" pin="A"/>
 <pinref part="GND14" gate="GND" pin="GND"/>
-<wire x1="45.72" y1="81.28" x2="45.72" y2="78.74" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="68.58" y1="91.44" x2="68.58" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 </segment>
 <segment>
 <pinref part="IC2" gate="P" pin="GND"/>
@@ -12263,38 +12282,22 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <pinref part="C13" gate="G$1" pin="1"/>
 </segment>
 </net>
-<net name="N$7" class="0">
-<segment>
-<pinref part="LP1" gate="1" pin="MP"/>
-<pinref part="C8" gate="G$1" pin="1"/>
-<wire x1="15.24" y1="121.92" x2="15.24" y2="119.38" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-</segment>
-</net>
-<net name="N$10" class="0">
-<segment>
-<pinref part="C8" gate="G$1" pin="2"/>
-<wire x1="15.24" y1="109.22" x2="15.24" y2="106.68" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<pinref part="R9" gate="G$1" pin="2"/>
-</segment>
-</net>
 <net name="N$9" class="0">
 <segment>
 <pinref part="R9" gate="G$1" pin="1"/>
-<wire x1="15.24" y1="96.52" x2="15.24" y2="93.98" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="27.94" y1="111.76" x2="27.94" y2="93.98" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="27.94" y1="93.98" x2="15.24" y2="93.98" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<junction x="15.24" y="93.98" grouprefs="ANTENNE"/>
-<wire x1="15.24" y1="93.98" x2="15.24" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="15.24" y1="88.9" x2="45.72" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="45.72" y1="88.9" x2="45.72" y2="93.98" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="40.64" y1="99.06" x2="43.18" y2="99.06" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="43.18" y1="121.92" x2="43.18" y2="99.06" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<junction x="43.18" y="99.06" grouprefs="ANTENNE"/>
+<wire x1="43.18" y1="99.06" x2="68.58" y2="99.06" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="68.58" y1="99.06" x2="68.58" y2="104.14" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <pinref part="D2" gate="G$1" pin="A"/>
 <pinref part="D3" gate="G$1" pin="C"/>
-<wire x1="45.72" y1="88.9" x2="45.72" y2="86.36" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<junction x="45.72" y="88.9" grouprefs="ANTENNE"/>
-<wire x1="45.72" y1="88.9" x2="63.5" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="68.58" y1="99.06" x2="68.58" y2="96.52" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<junction x="68.58" y="99.06" grouprefs="ANTENNE"/>
+<wire x1="68.58" y1="99.06" x2="71.12" y2="99.06" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <pinref part="IC2" gate="A" pin="I"/>
 <pinref part="R10" gate="G$1" pin="1"/>
-<wire x1="27.94" y1="111.76" x2="45.72" y2="111.76" width="0.1524" layer="91"/>
+<wire x1="43.18" y1="121.92" x2="50.8" y2="121.92" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 </segment>
 </net>
 <net name="N$12" class="0">
@@ -12361,36 +12364,36 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <segment>
 <pinref part="R15" gate="G$1" pin="2"/>
 <pinref part="R21" gate="G$1" pin="2"/>
-<wire x1="106.68" y1="111.76" x2="106.68" y2="116.84" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="111.76" y1="121.92" x2="111.76" y2="127" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 </segment>
 </net>
 <net name="N$23" class="0">
 <segment>
 <pinref part="R16" gate="G$1" pin="1"/>
-<wire x1="45.72" y1="116.84" x2="45.72" y2="121.92" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="45.72" y1="121.92" x2="109.22" y2="121.92" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="50.8" y1="127" x2="50.8" y2="132.08" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="50.8" y1="132.08" x2="114.3" y2="132.08" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <pinref part="IC2" gate="A" pin="O"/>
 <pinref part="IC2" gate="B" pin="I"/>
-<wire x1="91.44" y1="88.9" x2="88.9" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<junction x="88.9" y="88.9" grouprefs="ANTENNE"/>
+<wire x1="96.52" y1="99.06" x2="93.98" y2="99.06" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<junction x="93.98" y="99.06" grouprefs="ANTENNE"/>
 <pinref part="IC2" gate="C" pin="I"/>
-<wire x1="109.22" y1="104.14" x2="88.9" y2="104.14" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="88.9" y1="104.14" x2="88.9" y2="88.9" width="0.1524" layer="91"/>
-<wire x1="88.9" y1="88.9" x2="83.82" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="109.22" y1="121.92" x2="109.22" y2="104.14" width="0.1524" layer="91"/>
-<junction x="109.22" y="104.14"/>
+<wire x1="114.3" y1="114.3" x2="93.98" y2="114.3" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="93.98" y1="114.3" x2="93.98" y2="99.06" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="93.98" y1="99.06" x2="91.44" y2="99.06" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="114.3" y1="132.08" x2="114.3" y2="114.3" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<junction x="114.3" y="114.3" grouprefs="ANTENNE"/>
 </segment>
 </net>
 <net name="ANTENNE_OUT" class="0">
 <segment>
-<wire x1="129.54" y1="104.14" x2="132.08" y2="104.14" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="132.08" y1="104.14" x2="132.08" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<wire x1="132.08" y1="88.9" x2="111.76" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="134.62" y1="114.3" x2="137.16" y2="114.3" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="137.16" y1="114.3" x2="137.16" y2="99.06" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="137.16" y1="99.06" x2="116.84" y2="99.06" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <pinref part="IC2" gate="B" pin="O"/>
 <pinref part="IC2" gate="C" pin="O"/>
-<wire x1="132.08" y1="88.9" x2="137.16" y2="88.9" width="0.1524" layer="91" grouprefs="ANTENNE"/>
-<junction x="132.08" y="88.9" grouprefs="ANTENNE"/>
-<label x="137.16" y="88.9" size="1.27" layer="95" xref="yes" grouprefs="ANTENNE"/>
+<wire x1="137.16" y1="99.06" x2="142.24" y2="99.06" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<junction x="137.16" y="99.06" grouprefs="ANTENNE"/>
+<label x="142.24" y="99.06" size="1.27" layer="95" xref="yes" grouprefs="ANTENNE"/>
 </segment>
 <segment>
 <wire x1="30.48" y1="25.4" x2="27.94" y2="25.4" width="0.1524" layer="91" grouprefs="DRIVER"/>
@@ -12523,20 +12526,20 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <wire x1="220.98" y1="114.3" x2="220.98" y2="116.84" width="0.1524" layer="91" grouprefs="MASSE_STERN"/>
 <label x="220.98" y="116.84" size="1.27" layer="95" rot="R90" xref="yes" grouprefs="MASSE_STERN"/>
 </segment>
+</net>
+<net name="N$7" class="0">
 <segment>
-<pinref part="MNT1" gate="G$1" pin="MOUNT"/>
-<wire x1="185.42" y1="129.54" x2="190.5" y2="129.54" width="0.1524" layer="91" grouprefs="MOUNT"/>
-<label x="190.5" y="129.54" size="1.27" layer="95" xref="yes" grouprefs="MOUNT"/>
+<pinref part="LP1" gate="1" pin="MP"/>
+<pinref part="C8" gate="G$1" pin="1"/>
+<wire x1="27.94" y1="116.84" x2="27.94" y2="114.3" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 </segment>
+</net>
+<net name="N$10" class="0">
 <segment>
-<pinref part="LP2" gate="1" pin="MP"/>
-<wire x1="186.69" y1="99.06" x2="191.77" y2="99.06" width="0.1524" layer="91" grouprefs="MOUNT"/>
-<label x="191.77" y="99.06" size="1.27" layer="95" xref="yes" grouprefs="MOUNT"/>
-</segment>
-<segment>
-<pinref part="LP3" gate="1" pin="MP"/>
-<wire x1="186.69" y1="88.9" x2="191.77" y2="88.9" width="0.1524" layer="91" grouprefs="MOUNT"/>
-<label x="191.77" y="88.9" size="1.27" layer="95" xref="yes" grouprefs="MOUNT"/>
+<pinref part="R9" gate="G$1" pin="2"/>
+<wire x1="30.48" y1="99.06" x2="27.94" y2="99.06" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<wire x1="27.94" y1="99.06" x2="27.94" y2="104.14" width="0.1524" layer="91" grouprefs="ANTENNE"/>
+<pinref part="C8" gate="G$1" pin="2"/>
 </segment>
 </net>
 </nets>

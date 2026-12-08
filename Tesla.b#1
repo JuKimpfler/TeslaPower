@@ -1961,7 +1961,6 @@ Your Eurocircuits Team
 <wire x1="24.35" y1="54.52" x2="26.75" y2="54.52" width="2" layer="16"/>
 <wire x1="26.75" y1="54.52" x2="32.104" y2="54.52" width="2" layer="16"/>
 <wire x1="32.104" y1="54.52" x2="34.65" y2="57.066" width="2" layer="16"/>
-<wire x1="26.46" y1="54.23" x2="26.75" y2="54.52" width="2" layer="16"/>
 <wire x1="17.5" y1="42.81" x2="22.47" y2="37.84" width="2" layer="1"/>
 <wire x1="22.47" y1="37.84" x2="26.2" y2="37.84" width="2" layer="1"/>
 <wire x1="34.65" y1="51.986" x2="34.65" y2="57.066" width="2" layer="1"/>
@@ -2179,15 +2178,18 @@ Your Eurocircuits Team
 <wire x1="48.422" y1="14.622" x2="48.5" y2="14.7" width="0.4" layer="16"/>
 <wire x1="48.5" y1="14.7" x2="48.5" y2="16.3" width="0.4" layer="16"/>
 <wire x1="50.622" y1="14.622" x2="48.422" y2="14.622" width="0.3" layer="16"/>
-<wire x1="53.69" y1="32.92" x2="52.69" y2="32.92" width="0.3" layer="16"/>
-<wire x1="51.338" y1="31.568" x2="51.385" y2="31.615" width="0.3" layer="16"/>
+<wire x1="53.69" y1="32.92" x2="52.805" y2="32.92" width="0.3" layer="16"/>
 <contactref element="R10" pad="1"/>
-<wire x1="51.385" y1="31.615" x2="52.69" y2="32.92" width="0.3" layer="16"/>
+<wire x1="52.805" y1="32.92" x2="52.69" y2="32.92" width="0.3" layer="16"/>
 <wire x1="53.122" y1="17.122" x2="53.122" y2="20.4" width="0.3" layer="16"/>
 <wire x1="50.622" y1="14.622" x2="53.122" y2="17.122" width="0.3" layer="16"/>
-<wire x1="51.385" y1="31.615" x2="51.385" y2="26.115" width="0.3" layer="16"/>
+<wire x1="51.385" y1="31.615" x2="51.385" y2="31.5" width="0.3" layer="16"/>
+<wire x1="51.385" y1="32" x2="51.385" y2="31.615" width="0.3" layer="16"/>
+<wire x1="51.385" y1="31.5" x2="51.385" y2="26.115" width="0.3" layer="16"/>
 <wire x1="53.122" y1="24.378" x2="53.122" y2="20.4" width="0.3" layer="16"/>
 <wire x1="51.385" y1="26.115" x2="53.122" y2="24.378" width="0.3" layer="16"/>
+<wire x1="51.385" y1="32" x2="52.305" y2="32.92" width="0.3" layer="16"/>
+<wire x1="52.305" y1="32.92" x2="52.69" y2="32.92" width="0.3" layer="16"/>
 </signal>
 <signal name="N$12">
 <contactref element="R10" pad="2"/>
@@ -2211,7 +2213,7 @@ Your Eurocircuits Team
 <signal name="N$15">
 <contactref element="R13" pad="2"/>
 <contactref element="R14" pad="1"/>
-<wire x1="47.922" y1="25.5" x2="47.922" y2="28" width="0" layer="19" extent="16-16"/>
+<wire x1="47.922" y1="25.5" x2="47.922" y2="28" width="0.3" layer="16"/>
 </signal>
 <signal name="N$16">
 <contactref element="R14" pad="2"/>
@@ -2337,7 +2339,6 @@ Your Eurocircuits Team
 <wire x1="61.31" y1="43.08" x2="61.39" y2="43" width="0.3" layer="16"/>
 <wire x1="61.39" y1="43" x2="63" y2="43" width="0.3" layer="16"/>
 <wire x1="65.5" y1="40.5" x2="63" y2="43" width="0.3" layer="16"/>
-<wire x1="76.5" y1="19" x2="77" y2="19" width="0.3" layer="16"/>
 <wire x1="77" y1="19" x2="78.5" y2="19" width="0.3" layer="16"/>
 <wire x1="78.5" y1="19" x2="79.5" y2="20" width="0.3" layer="16"/>
 <wire x1="79.5" y1="20" x2="79.5" y2="23" width="0.3" layer="16"/>
