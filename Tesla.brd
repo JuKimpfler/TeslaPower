@@ -2775,8 +2775,6 @@ Your Eurocircuits Team
 <contactref element="R28" pad="1"/>
 <contactref element="IC5" pad="1"/>
 <contactref element="IC5" pad="2"/>
-<contactref element="R31" pad="2"/>
-<wire x1="-16.922" y1="-7.5" x2="-20.078" y2="-44.5" width="0" layer="19" extent="1-1"/>
 <wire x1="-2.1035" y1="-6.96" x2="-16.922" y2="-7.5" width="0" layer="19" extent="1-1"/>
 <wire x1="-2.1035" y1="-5.69" x2="-2.1035" y2="-6.96" width="0" layer="19" extent="1-1"/>
 <wire x1="17.27" y1="-8" x2="-2.1035" y2="-6.96" width="0" layer="19" extent="1-1"/>
@@ -2787,6 +2785,8 @@ Your Eurocircuits Team
 <contactref element="R29" pad="1"/>
 <contactref element="IC5" pad="10"/>
 <contactref element="IC5" pad="9"/>
+<contactref element="R31" pad="2"/>
+<wire x1="-16.922" y1="-13.5" x2="-20.078" y2="-44.5" width="0" layer="19" extent="1-1"/>
 <wire x1="-14.4" y1="-2" x2="-16.922" y2="-13.5" width="0" layer="19" extent="1-1"/>
 <wire x1="-2.1035" y1="-8.23" x2="-14.4" y2="-2" width="0" layer="19" extent="1-1"/>
 <wire x1="3.1035" y1="-10.77" x2="-2.1035" y2="-8.23" width="0" layer="19" extent="1-1"/>

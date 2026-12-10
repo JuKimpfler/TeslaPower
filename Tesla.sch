@@ -13776,16 +13776,12 @@ TORX173.pdf</description>
 <wire x1="33.02" y1="-68.58" x2="38.1" y2="-68.58" width="0.1524" layer="91" grouprefs="FAN1"/>
 <junction x="33.02" y="-68.58" grouprefs="FAN1"/>
 <wire x1="38.1" y1="-68.58" x2="38.1" y2="-63.5" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="38.1" y1="-63.5" x2="43.18" y2="-63.5" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="38.1" y1="-63.5" x2="45.72" y2="-63.5" width="0.1524" layer="91" grouprefs="FAN1"/>
 <pinref part="IC5" gate="-1" pin="A"/>
-<wire x1="43.18" y1="-63.5" x2="45.72" y2="-63.5" width="0.1524" layer="91" grouprefs="FAN1"/>
 <wire x1="45.72" y1="-63.5" x2="45.72" y2="-60.96" width="0.1524" layer="91" grouprefs="FAN1"/>
 <pinref part="IC5" gate="-1" pin="B"/>
 <wire x1="45.72" y1="-63.5" x2="45.72" y2="-66.04" width="0.1524" layer="91" grouprefs="FAN1"/>
 <junction x="45.72" y="-63.5" grouprefs="FAN1"/>
-<pinref part="R31" gate="G$1" pin="2"/>
-<wire x1="43.18" y1="-63.5" x2="43.18" y2="-99.06" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="43.18" y="-63.5" grouprefs="FAN1"/>
 </segment>
 </net>
 <net name="N$37" class="0">
@@ -13806,6 +13802,9 @@ TORX173.pdf</description>
 <pinref part="IC5" gate="-3" pin="A"/>
 <wire x1="76.2" y1="-71.12" x2="76.2" y2="-68.58" width="0.1524" layer="91"/>
 <junction x="76.2" y="-71.12"/>
+<pinref part="R31" gate="G$1" pin="2"/>
+<wire x1="43.18" y1="-99.06" x2="43.18" y2="-71.12" width="0.1524" layer="91"/>
+<wire x1="43.18" y1="-71.12" x2="68.58" y2="-71.12" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$40" class="0">
