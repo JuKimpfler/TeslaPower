@@ -2128,15 +2128,6 @@ Your Eurocircuits Team
 <attribute name="OC_REICHELT" value="1N 4004 SMD" x="-37" y="-31.5" size="1.778" layer="27" display="off"/>
 <attribute name="VALUE" x="17" y="-21.5" size="1" layer="27" font="vector" ratio="10" align="top-center"/>
 </element>
-<element name="D6" library="1_Robo-Diode" package="SOD323" package3d_urn="urn:adsk.eagle:package:26712342/5" value="1N4148" x="-15.5" y="-2" smashed="yes">
-<attribute name="DATASHEET" value="https://ragm.cc/AoSMn" x="-15.5" y="-2" size="1.778" layer="27" display="off"/>
-<attribute name="NAME" x="-15.4" y="-0.8" size="1" layer="25" font="vector" ratio="10" align="bottom-center"/>
-<attribute name="OC_CONRAD" value="162282 - 62" x="-15.5" y="-2" size="1.778" layer="27" display="off"/>
-<attribute name="OC_FARNELL" value="1843678" x="-15.5" y="-2" size="1.778" layer="27" display="off"/>
-<attribute name="OC_MOUSER" value="621-1N4148WS-F" x="-15.5" y="-2" size="1.778" layer="27" display="off"/>
-<attribute name="OC_REICHELT" value="1N 4148WS7F DII" x="-15.5" y="-2" size="1.778" layer="27" display="off"/>
-<attribute name="VALUE" x="-15.5" y="-3.2" size="1" layer="27" font="vector" ratio="10" align="top-center"/>
-</element>
 <element name="R28" library="1_Robo-Passiv" package="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" value="10k" x="-15.5" y="-7.5" smashed="yes">
 <attribute name="DATASHEET" value="https://ragm.cc/ogWDb" x="-15.5" y="-7.5" size="1.778" layer="27" display="off"/>
 <attribute name="NAME" x="-15.5" y="-6.1" size="1" layer="25" font="vector" ratio="10" align="bottom-center"/>
@@ -2770,25 +2761,12 @@ Your Eurocircuits Team
 <wire x1="19.6" y1="-19.5" x2="-3.4" y2="-82" width="0" layer="19" extent="1-1"/>
 <wire x1="9.27" y1="-8" x2="19.6" y2="-19.5" width="0" layer="19" extent="1-1"/>
 </signal>
-<signal name="N$26">
-<contactref element="J8" pad="2"/>
-<contactref element="R28" pad="1"/>
-<contactref element="IC5" pad="1"/>
-<contactref element="IC5" pad="2"/>
-<wire x1="-2.1035" y1="-6.96" x2="-16.922" y2="-7.5" width="0" layer="19" extent="1-1"/>
-<wire x1="-2.1035" y1="-5.69" x2="-2.1035" y2="-6.96" width="0" layer="19" extent="1-1"/>
-<wire x1="17.27" y1="-8" x2="-2.1035" y2="-6.96" width="0" layer="19" extent="1-1"/>
-</signal>
 <signal name="N$37">
-<contactref element="D6" pad="A"/>
 <contactref element="IC5" pad="3"/>
 <contactref element="R29" pad="1"/>
 <contactref element="IC5" pad="10"/>
 <contactref element="IC5" pad="9"/>
-<contactref element="R31" pad="2"/>
-<wire x1="-16.922" y1="-13.5" x2="-20.078" y2="-44.5" width="0" layer="19" extent="1-1"/>
-<wire x1="-14.4" y1="-2" x2="-16.922" y2="-13.5" width="0" layer="19" extent="1-1"/>
-<wire x1="-2.1035" y1="-8.23" x2="-14.4" y2="-2" width="0" layer="19" extent="1-1"/>
+<wire x1="-2.1035" y1="-8.23" x2="-16.922" y2="-13.5" width="0" layer="19" extent="1-1"/>
 <wire x1="3.1035" y1="-10.77" x2="-2.1035" y2="-8.23" width="0" layer="19" extent="1-1"/>
 <wire x1="3.1035" y1="-12.04" x2="3.1035" y2="-10.77" width="0" layer="19" extent="1-1"/>
 </signal>
@@ -2829,7 +2807,6 @@ Your Eurocircuits Team
 <signal name="N$45">
 <contactref element="T4" pad="3"/>
 <contactref element="R32" pad="1"/>
-<contactref element="D6" pad="C"/>
 <contactref element="IC5" pad="4"/>
 <contactref element="IC5" pad="5"/>
 <contactref element="R33" pad="2"/>
@@ -2837,8 +2814,7 @@ Your Eurocircuits Team
 <contactref element="IC5" pad="13"/>
 <wire x1="-4.922" y1="-38.5" x2="-2.078" y2="-44.5" width="0" layer="19" extent="1-1"/>
 <wire x1="-3.4" y1="-32" x2="-4.922" y2="-38.5" width="0" layer="19" extent="1-1"/>
-<wire x1="-16.6" y1="-2" x2="-3.4" y2="-32" width="0" layer="19" extent="1-1"/>
-<wire x1="-2.1035" y1="-10.77" x2="-16.6" y2="-2" width="0" layer="19" extent="1-1"/>
+<wire x1="-2.1035" y1="-10.77" x2="-3.4" y2="-32" width="0" layer="19" extent="1-1"/>
 <wire x1="-2.1035" y1="-9.5" x2="-2.1035" y2="-10.77" width="0" layer="19" extent="1-1"/>
 <wire x1="3.1035" y1="-8.23" x2="-2.1035" y2="-9.5" width="0" layer="19" extent="1-1"/>
 <wire x1="3.1035" y1="-6.96" x2="3.1035" y2="-8.23" width="0" layer="19" extent="1-1"/>
@@ -2871,6 +2847,17 @@ Your Eurocircuits Team
 <contactref element="R26" pad="2"/>
 <contactref element="T6" pad="1"/>
 <wire x1="-5.6" y1="-81.05" x2="-20.078" y2="-88.5" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="N$39">
+<contactref element="R31" pad="2"/>
+<contactref element="J8" pad="2"/>
+<contactref element="R28" pad="1"/>
+<contactref element="IC5" pad="1"/>
+<contactref element="IC5" pad="2"/>
+<wire x1="-16.922" y1="-7.5" x2="-20.078" y2="-44.5" width="0" layer="19" extent="1-1"/>
+<wire x1="-2.1035" y1="-6.96" x2="-16.922" y2="-7.5" width="0" layer="19" extent="1-1"/>
+<wire x1="-2.1035" y1="-5.69" x2="-2.1035" y2="-6.96" width="0" layer="19" extent="1-1"/>
+<wire x1="17.27" y1="-8" x2="-2.1035" y2="-6.96" width="0" layer="19" extent="1-1"/>
 </signal>
 </signals>
 <mfgpreviewcolors>
