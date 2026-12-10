@@ -7625,6 +7625,25 @@ grid 2 mm, diameter 5 mm&lt;br&gt;
 <text x="0" y="1.8" size="1" layer="25" font="vector" ratio="10" align="bottom-center">&gt;NAME</text>
 <text x="0" y="-1.8" size="1" layer="27" font="vector" ratio="10" align="top-center">&gt;VALUE</text>
 </package>
+<package name="L1210" urn="urn:adsk.eagle:footprint:26767769/3">
+<description>&lt;b&gt;Chip INDUKTOR 1210 EIA (3225 Metric)&lt;/b&gt;&lt;br&gt;
+&lt;a href="https://ragm.cc/HZYu2"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<wire x1="-1.167" y1="1.219" x2="1.32" y2="1.219" width="0.2" layer="51"/>
+<wire x1="-1.167" y1="-1.219" x2="1.193" y2="-1.219" width="0.2" layer="51"/>
+<wire x1="-2.5" y1="1.65" x2="2.5" y2="1.65" width="0" layer="39"/>
+<wire x1="2.5" y1="1.65" x2="2.5" y2="-1.65" width="0" layer="39"/>
+<wire x1="2.5" y1="-1.65" x2="-2.5" y2="-1.65" width="0" layer="39"/>
+<wire x1="-2.5" y1="-1.65" x2="-2.5" y2="1.65" width="0" layer="39"/>
+<wire x1="-0.8" y1="1.25" x2="0.85" y2="1.25" width="0.2" layer="21"/>
+<wire x1="-0.8" y1="-1.25" x2="0.85" y2="-1.25" width="0.2" layer="21"/>
+<smd name="1" x="-1.625" y="0" dx="1.15" dy="2.7" layer="1"/>
+<smd name="2" x="1.625" y="0" dx="1.15" dy="2.7" layer="1"/>
+<text x="0" y="1.8" size="1" layer="25" font="vector" ratio="10" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-1.8" size="1" layer="27" font="vector" ratio="10" align="top-center">&gt;VALUE</text>
+<rectangle x1="-1.89905" y1="-1.29995" x2="-1.14895" y2="1.29995" layer="51"/>
+<rectangle x1="1.1684" y1="-1.3081" x2="1.9185" y2="1.2918" layer="51"/>
+<rectangle x1="-0.3" y1="-0.8999" x2="0.3" y2="0.8999" layer="35"/>
+</package>
 </packages>
 <packages3d>
 <package3d name="R0402" urn="urn:adsk.eagle:package:26767777/4" type="model">
@@ -7751,6 +7770,13 @@ grid 2 mm, diameter 5 mm&lt;br&gt;
 <packageinstance name="C1210"/>
 </packageinstances>
 </package3d>
+<package3d name="L1210" urn="urn:adsk.eagle:package:26767788/4" type="model">
+<description>&lt;b&gt;Chip INDUKTOR 1210 EIA (3225 Metric)&lt;/b&gt;&lt;br&gt;
+&lt;a href="https://ragm.cc/HZYu2"&gt;PAC-Datasheet&lt;/a&gt;</description>
+<packageinstances>
+<packageinstance name="L1210"/>
+</packageinstances>
+</package3d>
 </packages3d>
 <symbols>
 <symbol name="R-EU">
@@ -7786,6 +7812,13 @@ grid 2 mm, diameter 5 mm&lt;br&gt;
 <wire x1="0" y1="-2.54" x2="0" y2="-0.762" width="0.1524" layer="94"/>
 <text x="1.524" y="2.413" size="1.778" layer="95">&gt;NAME</text>
 <text x="1.524" y="-2.413" size="1.778" layer="96" align="top-left">&gt;VALUE</text>
+</symbol>
+<symbol name="L-EU">
+<text x="0" y="1.4986" size="1.778" layer="95" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-1.524" size="1.778" layer="96" align="top-center">&gt;VALUE</text>
+<rectangle x1="-1.016" y1="-3.556" x2="1.016" y2="3.556" layer="94" rot="R270"/>
+<pin name="2" x="5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1" rot="R180"/>
+<pin name="1" x="-5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1"/>
 </symbol>
 </symbols>
 <devicesets>
@@ -8763,6 +8796,44 @@ grid 2 mm, diameter 5 mm&lt;br&gt;
 <technologies>
 <technology name="">
 <attribute name="DATASHEET" value="https://ragm.cc/bi0DA" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="L-EU_*-?" prefix="L">
+<description>&lt;B&gt;INDUCTOR&lt;/B&gt;, European symbol
+&lt;p&gt;&lt;a href="https://ragm.cc/VzQXK"&gt;Datasheets&lt;/a&gt;&lt;/p&gt;</description>
+<gates>
+<gate name="G$1" symbol="L-EU" x="0" y="0"/>
+</gates>
+<devices>
+<device name="L1210" package="L1210">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:26767788/4"/>
+</package3dinstances>
+<technologies>
+<technology name="22U">
+<attribute name="DATASHEET" value="https://ragm.cc/VzQXK" constant="no"/>
+<attribute name="OC_MOUSER" value="" constant="no"/>
+<attribute name="OC_REICHELT" value="L-1212FPS-N 22µ" constant="no"/>
+<attribute name="VALUE" value="22µ" constant="no"/>
+</technology>
+<technology name="47U">
+<attribute name="DATASHEET" value="https://ragm.cc/VzQXK" constant="no"/>
+<attribute name="OC_MOUSER" value="" constant="no"/>
+<attribute name="OC_REICHELT" value="L-1210F 47µ" constant="no"/>
+<attribute name="VALUE" value="47µ" constant="no"/>
+</technology>
+<technology name="4U7">
+<attribute name="DATASHEET" value="https://ragm.cc/VzQXK" constant="no"/>
+<attribute name="OC_MOUSER" value="81-LQH32PN4R7NN0L" constant="no"/>
+<attribute name="OC_REICHELT" value="" constant="no"/>
+<attribute name="VALUE" value="4µ7" constant="no"/>
 </technology>
 </technologies>
 </device>
@@ -10556,91 +10627,6 @@ Based on the following sources:
 </deviceset>
 </devicesets>
 </library>
-<library name="TORX173">
-<description>&lt;Fiber Optic Receiver, Module&lt;/b&gt;&lt;p&gt;
-&lt;author&gt;Created by SamacSys&lt;/author&gt;</description>
-<packages>
-<package name="TORX173">
-<description>&lt;b&gt;TORX173-1&lt;/b&gt;&lt;br&gt;
-</description>
-<pad name="1" x="0" y="0" drill="0.89461875" diameter="1.454"/>
-<pad name="2" x="-2.54" y="0" drill="0.89461875" diameter="1.454"/>
-<pad name="3" x="-5.08" y="0" drill="0.89461875" diameter="1.454"/>
-<pad name="4" x="-7.62" y="0" drill="0.89461875" diameter="1.454"/>
-<pad name="5" x="-9.01" y="4.2" drill="0.9" diameter="1.4"/>
-<pad name="6" x="1.39" y="4.2" drill="0.9" diameter="1.4"/>
-<text x="-3.355" y="2.25" size="1.27" layer="25" align="center">&gt;NAME</text>
-<text x="-3.355" y="2.25" size="1.27" layer="27" align="center">&gt;VALUE</text>
-<wire x1="-10.31" y1="-5.5" x2="2.69" y2="-5.5" width="0.2" layer="51"/>
-<wire x1="2.69" y1="-5.5" x2="2.69" y2="10" width="0.2" layer="51"/>
-<wire x1="2.69" y1="10" x2="-10.31" y2="10" width="0.2" layer="51"/>
-<wire x1="-10.31" y1="10" x2="-10.31" y2="-5.5" width="0.2" layer="51"/>
-<wire x1="-10.31" y1="10" x2="2.69" y2="10" width="0.1" layer="21"/>
-<wire x1="2.69" y1="10" x2="2.69" y2="-5.5" width="0.1" layer="21"/>
-<wire x1="2.69" y1="-5.5" x2="-10.31" y2="-5.5" width="0.1" layer="21"/>
-<wire x1="-10.31" y1="-5.5" x2="-10.31" y2="10" width="0.1" layer="21"/>
-<wire x1="-11.31" y1="11" x2="4.6" y2="11" width="0.1" layer="51"/>
-<wire x1="4.6" y1="11" x2="4.6" y2="-6.5" width="0.1" layer="51"/>
-<wire x1="4.6" y1="-6.5" x2="-11.31" y2="-6.5" width="0.1" layer="51"/>
-<wire x1="-11.31" y1="-6.5" x2="-11.31" y2="11" width="0.1" layer="51"/>
-<wire x1="3.5" y1="0" x2="3.5" y2="0" width="0.2" layer="21"/>
-<wire x1="3.5" y1="0" x2="3.6" y2="0" width="0.2" layer="21" curve="180"/>
-<wire x1="3.6" y1="0" x2="3.6" y2="0" width="0.2" layer="21"/>
-<wire x1="3.6" y1="0" x2="3.5" y2="0" width="0.2" layer="21" curve="180"/>
-<wire x1="3.5" y1="0" x2="3.5" y2="0" width="0.2" layer="21"/>
-<wire x1="3.5" y1="0" x2="3.6" y2="0" width="0.2" layer="21" curve="180"/>
-</package>
-</packages>
-<symbols>
-<symbol name="TORX173">
-<wire x1="5.08" y1="2.54" x2="27.94" y2="2.54" width="0.254" layer="94"/>
-<wire x1="27.94" y1="-10.16" x2="27.94" y2="2.54" width="0.254" layer="94"/>
-<wire x1="27.94" y1="-10.16" x2="5.08" y2="-10.16" width="0.254" layer="94"/>
-<wire x1="5.08" y1="2.54" x2="5.08" y2="-10.16" width="0.254" layer="94"/>
-<text x="29.21" y="7.62" size="1.778" layer="95" align="center-left">&gt;NAME</text>
-<text x="29.21" y="5.08" size="1.778" layer="96" align="center-left">&gt;VALUE</text>
-<pin name="OUTPUT" x="0" y="-7.62" length="middle"/>
-<pin name="GND1" x="0" y="-5.08" length="middle"/>
-<pin name="VCC" x="0" y="-2.54" length="middle"/>
-<pin name="GND2" x="0" y="0" length="middle"/>
-<pin name="CASE_1" x="33.02" y="0" length="middle" rot="R180"/>
-<pin name="CASE_2" x="33.02" y="-2.54" length="middle" rot="R180"/>
-</symbol>
-</symbols>
-<devicesets>
-<deviceset name="TORX173" prefix="IC">
-<description>&lt;b&gt;Fiber Optic Receiver, Module&lt;/b&gt;&lt;p&gt;
-Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconductor/TORX173/1"&gt; Datasheet &lt;/a&gt;</description>
-<gates>
-<gate name="G$1" symbol="TORX173" x="0" y="0"/>
-</gates>
-<devices>
-<device name="" package="TORX173">
-<connects>
-<connect gate="G$1" pin="CASE_1" pad="5"/>
-<connect gate="G$1" pin="CASE_2" pad="6"/>
-<connect gate="G$1" pin="GND1" pad="2"/>
-<connect gate="G$1" pin="GND2" pad="4"/>
-<connect gate="G$1" pin="OUTPUT" pad="1"/>
-<connect gate="G$1" pin="VCC" pad="3"/>
-</connects>
-<technologies>
-<technology name="">
-<attribute name="ARROW_PART_NUMBER" value="" constant="no"/>
-<attribute name="ARROW_PRICE-STOCK" value="" constant="no"/>
-<attribute name="DESCRIPTION" value="Fiber Optic Receiver, Module" constant="no"/>
-<attribute name="HEIGHT" value="mm" constant="no"/>
-<attribute name="MANUFACTURER_NAME" value="Toshiba" constant="no"/>
-<attribute name="MANUFACTURER_PART_NUMBER" value="TORX173" constant="no"/>
-<attribute name="MOUSER_PART_NUMBER" value="757-TORX173" constant="no"/>
-<attribute name="MOUSER_PRICE-STOCK" value="https://www.mouser.co.uk/ProductDetail/Toshiba/TORX173?qs=f0GatGUIxV2nBxdN6ma1yQ%3D%3D" constant="no"/>
-</technology>
-</technologies>
-</device>
-</devices>
-</deviceset>
-</devicesets>
-</library>
 <library name="TC4427">
 <packages>
 <package name="PDIP8_300MC_MCH">
@@ -11130,6 +11116,112 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 </deviceset>
 </devicesets>
 </library>
+<library name="toshiba" urn="urn:adsk.eagle:library:388">
+<description>TOSHIBA fiber optic devices</description>
+<packages>
+<package name="TORX173" urn="urn:adsk.eagle:footprint:28012/1" library_version="1">
+<description>&lt;b&gt;FIBER OPTIC RECEIVING MODULE&lt;/b&gt;&lt;p&gt;
+FOR DIGITAL AUDIO EQUIPMENT; TTL Interface&lt;br&gt;
+TORX173.pdf</description>
+<wire x1="6.4" y1="10.2" x2="-6.4" y2="10.2" width="0.254" layer="21"/>
+<wire x1="-6.4" y1="10.2" x2="-6.4" y2="-3.1" width="0.254" layer="21"/>
+<wire x1="-6.4" y1="-3.1" x2="-5.9" y2="-3.1" width="0.254" layer="21"/>
+<wire x1="-5.9" y1="-3.1" x2="-5.9" y2="-4.3" width="0.254" layer="21"/>
+<wire x1="-5.9" y1="-4.3" x2="-6.4" y2="-4.3" width="0.254" layer="21"/>
+<wire x1="-6.4" y1="-4.3" x2="-6.4" y2="-5.1" width="0.254" layer="21"/>
+<wire x1="-6.4" y1="-5.1" x2="6.4" y2="-5.1" width="0.254" layer="21"/>
+<wire x1="6.4" y1="-5.1" x2="6.4" y2="-4.3" width="0.254" layer="21"/>
+<wire x1="6.4" y1="-4.3" x2="5.9" y2="-4.3" width="0.254" layer="21"/>
+<wire x1="5.9" y1="-4.3" x2="5.9" y2="-3.1" width="0.254" layer="21"/>
+<wire x1="5.9" y1="-3.1" x2="6.4" y2="-3.1" width="0.254" layer="21"/>
+<wire x1="6.4" y1="-3.1" x2="6.4" y2="10.2" width="0.254" layer="21"/>
+<wire x1="5.9" y1="-3.1" x2="-5.9" y2="-3.1" width="0.254" layer="21"/>
+<wire x1="5.9" y1="-4.3" x2="-5.9" y2="-4.3" width="0.254" layer="21"/>
+<wire x1="-1.27" y1="8.89" x2="-1.27" y2="5.715" width="0.254" layer="27"/>
+<wire x1="-1.27" y1="5.715" x2="-1.905" y2="6.985" width="0.254" layer="27"/>
+<wire x1="-0.635" y1="6.985" x2="-1.27" y2="5.715" width="0.254" layer="27"/>
+<wire x1="1.27" y1="8.89" x2="1.27" y2="5.715" width="0.254" layer="27"/>
+<wire x1="1.27" y1="5.715" x2="0.635" y2="6.985" width="0.254" layer="27"/>
+<wire x1="1.905" y1="6.985" x2="1.27" y2="5.715" width="0.254" layer="27"/>
+<pad name="1" x="-3.81" y="0" drill="0.6" shape="octagon"/>
+<pad name="2" x="-1.27" y="0" drill="0.6" shape="octagon"/>
+<pad name="3" x="1.27" y="0" drill="0.6" shape="octagon"/>
+<pad name="4" x="3.81" y="0" drill="0.6" shape="octagon"/>
+<pad name="6" x="-5.2" y="4.5" drill="0.7" shape="octagon"/>
+<pad name="5" x="5.2" y="4.5" drill="0.7" shape="octagon"/>
+<text x="-6.985" y="-2.54" size="1.27" layer="25" rot="R90">&gt;NAME</text>
+<text x="8.255" y="-2.54" size="1.27" layer="27" rot="R90">&gt;VALUE</text>
+</package>
+</packages>
+<packages3d>
+<package3d name="TORX173" urn="urn:adsk.eagle:package:28021/1" type="box" library_version="1">
+<description>FIBER OPTIC RECEIVING MODULE
+FOR DIGITAL AUDIO EQUIPMENT; TTL Interface
+TORX173.pdf</description>
+<packageinstances>
+<packageinstance name="TORX173"/>
+</packageinstances>
+</package3d>
+</packages3d>
+<symbols>
+<symbol name="TORX173" urn="urn:adsk.eagle:symbol:28011/1" library_version="1">
+<wire x1="-2.54" y1="10.16" x2="5.08" y2="10.16" width="0.254" layer="94"/>
+<wire x1="5.08" y1="10.16" x2="5.08" y2="-7.62" width="0.254" layer="94"/>
+<wire x1="5.08" y1="-7.62" x2="-2.54" y2="-7.62" width="0.254" layer="94"/>
+<wire x1="-2.54" y1="-7.62" x2="-2.54" y2="10.16" width="0.254" layer="94"/>
+<wire x1="-7.366" y1="2.794" x2="-3.556" y2="2.794" width="0.4064" layer="94"/>
+<wire x1="-3.556" y1="2.794" x2="-5.588" y2="3.556" width="0.4064" layer="94"/>
+<wire x1="-3.556" y1="2.794" x2="-5.588" y2="2.032" width="0.4064" layer="94"/>
+<wire x1="-7.366" y1="-0.254" x2="-3.556" y2="-0.254" width="0.4064" layer="94"/>
+<wire x1="-3.556" y1="-0.254" x2="-5.588" y2="0.508" width="0.4064" layer="94"/>
+<wire x1="-3.556" y1="-0.254" x2="-5.588" y2="-1.016" width="0.4064" layer="94"/>
+<text x="-1.524" y="1.778" size="1.524" layer="95">GND</text>
+<text x="-1.778" y="-6.858" size="1.524" layer="95">GND</text>
+<text x="-1.778" y="7.874" size="1.524" layer="95">GND</text>
+<text x="2.54" y="11.43" size="1.778" layer="95">&gt;NAME</text>
+<text x="2.54" y="-10.16" size="1.778" layer="96">&gt;VALUE</text>
+<pin name="GND@6" x="0" y="12.7" visible="pad" length="short" direction="pwr" rot="R270"/>
+<pin name="GND@5" x="0" y="-10.16" visible="pad" length="short" direction="pwr" rot="R90"/>
+<pin name="GND@2" x="7.62" y="2.54" visible="pad" length="short" direction="pwr" rot="R180"/>
+<pin name="GND" x="7.62" y="-2.54" length="short" direction="pwr" rot="R180"/>
+<pin name="VCC" x="7.62" y="0" length="short" direction="pwr" rot="R180"/>
+<pin name="OUT" x="7.62" y="5.08" length="short" direction="out" rot="R180"/>
+</symbol>
+</symbols>
+<devicesets>
+<deviceset name="TORX173" urn="urn:adsk.eagle:component:28026/1" prefix="OX" library_version="1">
+<description>&lt;b&gt;FIBER OPTIC RECEIVING MODULE&lt;/b&gt;&lt;p&gt;
+FOR DIGITAL AUDIO EQUIPMENT, TTL Interface&lt;br&gt;
+TORX173.pdf</description>
+<gates>
+<gate name="G$1" symbol="TORX173" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="TORX173">
+<connects>
+<connect gate="G$1" pin="GND" pad="4"/>
+<connect gate="G$1" pin="GND@2" pad="2"/>
+<connect gate="G$1" pin="GND@5" pad="5"/>
+<connect gate="G$1" pin="GND@6" pad="6"/>
+<connect gate="G$1" pin="OUT" pad="1"/>
+<connect gate="G$1" pin="VCC" pad="3"/>
+</connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:28021/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="MF" value="" constant="no"/>
+<attribute name="MPN" value="" constant="no"/>
+<attribute name="OC_FARNELL" value="unknown" constant="no"/>
+<attribute name="OC_NEWARK" value="unknown" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</devicesets>
+</library>
 </libraries>
 <attributes>
 <attribute name="AENDERUNG1" value=""/>
@@ -11258,7 +11350,7 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <part name="SW1" library="1_Robo-Switch" deviceset="SW_SPDT" device="_25136NH" package3d_urn="urn:adsk.eagle:package:26768759/4"/>
 <part name="R24" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="10K" value="10k"/>
 <part name="GND18" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="IC4" library="TORX173" deviceset="TORX173" device=""/>
+<part name="IC4" library="toshiba" library_urn="urn:adsk.eagle:library:388" deviceset="TORX173" device="" package3d_urn="urn:adsk.eagle:package:28021/1"/>
 <part name="GND19" library="1_Robo-Supply" deviceset="GND" device=""/>
 <part name="GND20" library="1_Robo-Supply" deviceset="GND" device=""/>
 <part name="SUPPLY10" library="1_Robo-Supply" deviceset="+5V" device=""/>
@@ -11285,7 +11377,6 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <part name="GND2" library="1_Robo-Supply" deviceset="GND" device=""/>
 <part name="SUPPLY14" library="1_Robo-Supply" deviceset="VBAT-3S" device=""/>
 <part name="C13" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
-<part name="SUPPLY15" library="1_Robo-Supply" deviceset="+5V" device=""/>
 <part name="GND3" library="1_Robo-Supply" deviceset="GND" device=""/>
 <part name="TP2" library="1_Robo-Classic" deviceset="TESTPUNKT" device="P1-13" package3d_urn="urn:adsk.eagle:package:26779402/5" value="TESTPUNKTP1-13"/>
 <part name="TP5" library="1_Robo-Classic" deviceset="TESTPUNKT" device="P1-13" package3d_urn="urn:adsk.eagle:package:26779402/5" value="TESTPUNKTP1-13"/>
@@ -11303,6 +11394,7 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <part name="MNT4" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3"/>
 <part name="LP2" library="1_Robo-Connect" deviceset="SOLDER-PAD" device="10" package3d_urn="urn:adsk.eagle:package:26779404/4" value="NETZTEIL_PE"/>
 <part name="LP3" library="1_Robo-Connect" deviceset="SOLDER-PAD" device="10" package3d_urn="urn:adsk.eagle:package:26779404/4" value="SEK_Spule_PE"/>
+<part name="L1" library="1_Robo-Passiv" deviceset="L-EU_*-?" device="L1210" package3d_urn="urn:adsk.eagle:package:26767788/4" technology="47U" value="47µ"/>
 </parts>
 <sheets>
 <sheet>
@@ -11921,18 +12013,18 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <instance part="GND18" gate="GND" x="233.68" y="152.4" smashed="yes" grouprefs="LWL_IN">
 <attribute name="VALUE" x="231.14" y="149.86" size="1.778" layer="96"/>
 </instance>
-<instance part="IC4" gate="G$1" x="119.38" y="170.18" smashed="yes" grouprefs="LWL_IN">
-<attribute name="NAME" x="148.59" y="177.8" size="1.778" layer="95" align="center-left"/>
-<attribute name="VALUE" x="148.59" y="175.26" size="1.778" layer="96" align="center-left"/>
+<instance part="IC4" gate="G$1" x="134.62" y="170.18" smashed="yes" grouprefs="LWL_IN">
+<attribute name="NAME" x="163.83" y="177.8" size="1.778" layer="95" align="center-left"/>
+<attribute name="VALUE" x="163.83" y="175.26" size="1.778" layer="96" align="center-left"/>
 </instance>
-<instance part="GND19" gate="GND" x="114.3" y="152.4" smashed="yes" grouprefs="LWL_IN">
-<attribute name="VALUE" x="111.76" y="149.86" size="1.778" layer="96"/>
+<instance part="GND19" gate="GND" x="134.62" y="152.4" smashed="yes" grouprefs="LWL_IN">
+<attribute name="VALUE" x="132.08" y="149.86" size="1.778" layer="96"/>
 </instance>
 <instance part="GND20" gate="GND" x="154.94" y="152.4" smashed="yes" grouprefs="LWL_IN">
 <attribute name="VALUE" x="152.4" y="149.86" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY10" gate="+5V" x="116.84" y="180.34" smashed="yes" grouprefs="LWL_IN">
-<attribute name="VALUE" x="116.84" y="183.515" size="1.778" layer="96" align="bottom-center"/>
+<instance part="SUPPLY10" gate="+5V" x="151.13" y="180.34" smashed="yes" grouprefs="LWL_IN">
+<attribute name="VALUE" x="151.13" y="183.515" size="1.778" layer="96" align="bottom-center"/>
 </instance>
 <instance part="U1" gate="A" x="91.44" y="38.1" smashed="yes" grouprefs="DRIVER">
 <attribute name="NAME" x="117.1946" y="47.2186" size="2.083" layer="95" ratio="6"/>
@@ -12026,9 +12118,6 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <attribute name="NAME" x="262.89" y="166.878" size="1.778" layer="95"/>
 <attribute name="VALUE" x="262.89" y="163.322" size="1.778" layer="96" align="top-left"/>
 </instance>
-<instance part="SUPPLY15" gate="+5V" x="261.62" y="175.26" smashed="yes" grouprefs="LWL_IN">
-<attribute name="VALUE" x="261.62" y="178.435" size="1.778" layer="96" align="bottom-center"/>
-</instance>
 <instance part="GND3" gate="GND" x="261.62" y="154.94" smashed="yes" grouprefs="LWL_IN">
 <attribute name="VALUE" x="259.08" y="152.4" size="1.778" layer="96"/>
 </instance>
@@ -12062,6 +12151,10 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <instance part="C8" gate="G$1" x="27.94" y="109.22" smashed="yes" grouprefs="ANTENNE">
 <attribute name="NAME" x="29.21" y="110.998" size="1.778" layer="95"/>
 <attribute name="VALUE" x="29.21" y="107.442" size="1.778" layer="96" align="top-left"/>
+</instance>
+<instance part="L1" gate="G$1" x="147.32" y="170.18" smashed="yes">
+<attribute name="NAME" x="147.32" y="171.6786" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="147.32" y="168.656" size="1.778" layer="96" align="top-center"/>
 </instance>
 </instances>
 <busses>
@@ -12107,26 +12200,6 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <segment>
 <pinref part="R24" gate="G$1" pin="1"/>
 <pinref part="GND18" gate="GND" pin="GND"/>
-</segment>
-<segment>
-<pinref part="IC4" gate="G$1" pin="GND1"/>
-<wire x1="119.38" y1="165.1" x2="114.3" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<wire x1="114.3" y1="165.1" x2="114.3" y2="154.94" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<pinref part="IC4" gate="G$1" pin="GND2"/>
-<wire x1="119.38" y1="170.18" x2="114.3" y2="170.18" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<wire x1="114.3" y1="170.18" x2="114.3" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<junction x="114.3" y="165.1" grouprefs="LWL_IN"/>
-<pinref part="GND19" gate="GND" pin="GND"/>
-</segment>
-<segment>
-<pinref part="IC4" gate="G$1" pin="CASE_1"/>
-<wire x1="152.4" y1="170.18" x2="154.94" y2="170.18" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<wire x1="154.94" y1="170.18" x2="154.94" y2="167.64" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<pinref part="IC4" gate="G$1" pin="CASE_2"/>
-<wire x1="154.94" y1="167.64" x2="152.4" y2="167.64" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<wire x1="154.94" y1="167.64" x2="154.94" y2="154.94" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<junction x="154.94" y="167.64" grouprefs="LWL_IN"/>
-<pinref part="GND20" gate="GND" pin="GND"/>
 </segment>
 <segment>
 <pinref part="U1" gate="A" pin="GND"/>
@@ -12193,6 +12266,26 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <pinref part="R25" gate="G$1" pin="1"/>
 <pinref part="GND4" gate="GND" pin="GND"/>
 <wire x1="220.98" y1="104.14" x2="220.98" y2="101.6" width="0.1524" layer="91" grouprefs="MASSE_STERN"/>
+</segment>
+<segment>
+<pinref part="IC4" gate="G$1" pin="GND@2"/>
+<wire x1="142.24" y1="172.72" x2="154.94" y2="172.72" width="0.1524" layer="91"/>
+<wire x1="154.94" y1="172.72" x2="154.94" y2="167.64" width="0.1524" layer="91"/>
+<pinref part="IC4" gate="G$1" pin="GND"/>
+<wire x1="154.94" y1="167.64" x2="142.24" y2="167.64" width="0.1524" layer="91"/>
+<wire x1="154.94" y1="167.64" x2="154.94" y2="154.94" width="0.1524" layer="91"/>
+<junction x="154.94" y="167.64"/>
+<pinref part="GND20" gate="GND" pin="GND"/>
+<pinref part="IC4" gate="G$1" pin="GND@6"/>
+<wire x1="134.62" y1="182.88" x2="134.62" y2="187.96" width="0.1524" layer="91"/>
+<wire x1="134.62" y1="187.96" x2="154.94" y2="187.96" width="0.1524" layer="91"/>
+<wire x1="154.94" y1="187.96" x2="154.94" y2="172.72" width="0.1524" layer="91"/>
+<junction x="154.94" y="172.72"/>
+</segment>
+<segment>
+<pinref part="IC4" gate="G$1" pin="GND@5"/>
+<pinref part="GND19" gate="GND" pin="GND"/>
+<wire x1="134.62" y1="160.02" x2="134.62" y2="154.94" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="VBAT-3S" class="0">
@@ -12261,12 +12354,6 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <pinref part="IC3" gate="P" pin="VCC"/>
 </segment>
 <segment>
-<pinref part="IC4" gate="G$1" pin="VCC"/>
-<wire x1="119.38" y1="167.64" x2="116.84" y2="167.64" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<wire x1="116.84" y1="167.64" x2="116.84" y2="177.8" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<pinref part="SUPPLY10" gate="+5V" pin="+5V"/>
-</segment>
-<segment>
 <wire x1="220.98" y1="71.12" x2="220.98" y2="73.66" width="0.1524" layer="91" grouprefs="IC"/>
 <pinref part="SUPPLY11" gate="+5V" pin="+5V"/>
 <pinref part="C10" gate="G$1" pin="1"/>
@@ -12277,9 +12364,10 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <pinref part="C9" gate="G$1" pin="1"/>
 </segment>
 <segment>
-<wire x1="261.62" y1="170.18" x2="261.62" y2="172.72" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<pinref part="SUPPLY15" gate="+5V" pin="+5V"/>
-<pinref part="C13" gate="G$1" pin="1"/>
+<pinref part="SUPPLY10" gate="+5V" pin="+5V"/>
+<pinref part="L1" gate="G$1" pin="2"/>
+<wire x1="151.13" y1="177.8" x2="152.4" y2="177.8" width="0.1524" layer="91"/>
+<wire x1="152.4" y1="177.8" x2="152.4" y2="170.18" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$9" class="0">
@@ -12449,12 +12537,10 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <net name="N$35" class="0">
 <segment>
 <pinref part="IC2" gate="D" pin="I"/>
-<wire x1="160.02" y1="165.1" x2="157.48" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<pinref part="IC4" gate="G$1" pin="OUTPUT"/>
-<wire x1="119.38" y1="162.56" x2="116.84" y2="162.56" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<wire x1="116.84" y1="162.56" x2="116.84" y2="157.48" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<wire x1="116.84" y1="157.48" x2="157.48" y2="157.48" width="0.1524" layer="91" grouprefs="LWL_IN"/>
-<wire x1="157.48" y1="157.48" x2="157.48" y2="165.1" width="0.1524" layer="91" grouprefs="LWL_IN"/>
+<wire x1="160.02" y1="165.1" x2="157.48" y2="165.1" width="0.1524" layer="91"/>
+<wire x1="157.48" y1="165.1" x2="157.48" y2="175.26" width="0.1524" layer="91"/>
+<pinref part="IC4" gate="G$1" pin="OUT"/>
+<wire x1="157.48" y1="175.26" x2="142.24" y2="175.26" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$27" class="0">
@@ -12540,6 +12626,19 @@ Source: &lt;a href="https://datasheetspdf.com/pdf-file/309171/ToshibaSemiconduct
 <wire x1="30.48" y1="99.06" x2="27.94" y2="99.06" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <wire x1="27.94" y1="99.06" x2="27.94" y2="104.14" width="0.1524" layer="91" grouprefs="ANTENNE"/>
 <pinref part="C8" gate="G$1" pin="2"/>
+</segment>
+</net>
+<net name="N$11" class="0">
+<segment>
+<pinref part="IC4" gate="G$1" pin="VCC"/>
+<pinref part="L1" gate="G$1" pin="1"/>
+</segment>
+</net>
+<net name="TORX_VCC" class="0">
+<segment>
+<wire x1="261.62" y1="170.18" x2="261.62" y2="172.72" width="0.1524" layer="91" grouprefs="LWL_IN"/>
+<pinref part="C13" gate="G$1" pin="1"/>
+<label x="261.62" y="172.72" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 </net>
 </nets>
