@@ -12276,11 +12276,9 @@ TORX173.pdf</description>
 <part name="D6" library="1_Robo-Diode" deviceset="DIODE-*-?" device="SOD323" package3d_urn="urn:adsk.eagle:package:26712342/5" technology="1N4148" value="1N4148"/>
 <part name="R28" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="10K" value="10k"/>
 <part name="R29" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="10K" value="10k"/>
-<part name="IC6" library="1_Robo-IC" deviceset="74HC132" device="D" package3d_urn="urn:adsk.eagle:package:26714434/4"/>
 <part name="T3" library="1_Robo-Transistor" deviceset="BC847" device="" package3d_urn="urn:adsk.eagle:package:26714431/4"/>
 <part name="R30" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="1K" value="1k"/>
 <part name="LED1" library="1_Robo-Diode" deviceset="LED-*-?" device="1206" package3d_urn="urn:adsk.eagle:package:26712349/5" technology="ORANGE" value="ORANGE"/>
-<part name="SUPPLY19" library="1_Robo-Supply" deviceset="VBAT" device=""/>
 <part name="GND9" library="1_Robo-Supply" deviceset="GND" device=""/>
 <part name="R31" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="10K" value="10k"/>
 <part name="T4" library="1_Robo-Transistor" deviceset="BC847" device="" package3d_urn="urn:adsk.eagle:package:26714431/4"/>
@@ -12292,11 +12290,12 @@ TORX173.pdf</description>
 <part name="R35" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="10K" value="10k"/>
 <part name="SUPPLY21" library="1_Robo-Supply" deviceset="+5V" device=""/>
 <part name="R36" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="1K" value="1k"/>
-<part name="R37" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="10K" value="10k"/>
 <part name="T5" library="1_Robo-Transistor" deviceset="BC847" device="" package3d_urn="urn:adsk.eagle:package:26714431/4"/>
 <part name="T6" library="1_Robo-Transistor" deviceset="BC847" device="" package3d_urn="urn:adsk.eagle:package:26714431/4"/>
 <part name="GND25" library="1_Robo-Supply" deviceset="GND" device=""/>
 <part name="GND27" library="1_Robo-Supply" deviceset="GND" device=""/>
+<part name="SUPPLY19" library="1_Robo-Supply" deviceset="VBAT-3S" device=""/>
+<part name="R26" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="1K" value="1k"/>
 </parts>
 <sheets>
 <sheet>
@@ -12892,9 +12891,9 @@ TORX173.pdf</description>
 <attribute name="NAME" x="246.38" y="31.115" size="1.778" layer="95"/>
 <attribute name="VALUE" x="246.38" y="22.86" size="1.778" layer="96"/>
 </instance>
-<instance part="IC3" gate="D" x="119.38" y="-68.58" smashed="yes" grouprefs="FAN1">
-<attribute name="NAME" x="121.92" y="-65.405" size="1.778" layer="95"/>
-<attribute name="VALUE" x="121.92" y="-73.66" size="1.778" layer="96"/>
+<instance part="IC3" gate="D" x="116.84" y="-68.58" smashed="yes" grouprefs="FAN1">
+<attribute name="NAME" x="119.38" y="-65.405" size="1.778" layer="95"/>
+<attribute name="VALUE" x="119.38" y="-73.66" size="1.778" layer="96"/>
 </instance>
 <instance part="IC3" gate="P" x="246.38" y="68.58" smashed="yes" grouprefs="IC">
 <attribute name="NAME" x="245.745" y="67.945" size="1.778" layer="95"/>
@@ -13142,10 +13141,6 @@ TORX173.pdf</description>
 <attribute name="NAME" x="81.28" y="-49.276" size="1.778" layer="95" align="bottom-center"/>
 <attribute name="VALUE" x="81.28" y="-52.324" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="IC6" gate="-3" x="88.9" y="-71.12" smashed="yes" grouprefs="FAN1">
-<attribute name="NAME" x="83.82" y="-65.278" size="1.778" layer="95"/>
-<attribute name="VALUE" x="83.82" y="-78.74" size="1.778" layer="96"/>
-</instance>
 <instance part="T3" gate="G$1" x="88.9" y="-50.8" smashed="yes" grouprefs="FAN1">
 <attribute name="NAME" x="93.98" y="-48.26" size="1.778" layer="95"/>
 <attribute name="VALUE" x="93.98" y="-50.8" size="1.778" layer="96"/>
@@ -13157,9 +13152,6 @@ TORX173.pdf</description>
 <instance part="LED1" gate="G$1" x="109.22" y="-43.18" smashed="yes" rot="R270" grouprefs="FAN1">
 <attribute name="NAME" x="109.728" y="-45.72" size="1.778" layer="95" rot="R270"/>
 <attribute name="VALUE" x="107.569" y="-45.72" size="1.778" layer="96" rot="R270"/>
-</instance>
-<instance part="SUPPLY19" gate="G$1" x="119.38" y="-40.64" smashed="yes" grouprefs="FAN1">
-<attribute name="VALUE" x="119.38" y="-34.925" size="1.778" layer="96" align="bottom-center"/>
 </instance>
 <instance part="GND9" gate="GND" x="91.44" y="-58.42" smashed="yes" grouprefs="FAN1">
 <attribute name="VALUE" x="88.9" y="-60.96" size="1.778" layer="96"/>
@@ -13201,10 +13193,6 @@ TORX173.pdf</description>
 <attribute name="NAME" x="91.44" y="-112.776" size="1.778" layer="95" align="bottom-center"/>
 <attribute name="VALUE" x="91.44" y="-115.824" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R37" gate="G$1" x="96.52" y="-154.94" smashed="yes" rot="R180" grouprefs="FAN1">
-<attribute name="NAME" x="96.52" y="-156.464" size="1.778" layer="95" rot="R180" align="bottom-center"/>
-<attribute name="VALUE" x="96.52" y="-153.416" size="1.778" layer="96" rot="R180" align="top-center"/>
-</instance>
 <instance part="T5" gate="G$1" x="99.06" y="-114.3" smashed="yes" grouprefs="FAN1">
 <attribute name="NAME" x="96.52" y="-111.76" size="1.778" layer="95"/>
 <attribute name="VALUE" x="93.98" y="-119.38" size="1.778" layer="96"/>
@@ -13218,6 +13206,17 @@ TORX173.pdf</description>
 </instance>
 <instance part="GND27" gate="GND" x="106.68" y="-162.56" smashed="yes" grouprefs="FAN1">
 <attribute name="VALUE" x="104.14" y="-165.1" size="1.778" layer="96"/>
+</instance>
+<instance part="SUPPLY19" gate="G$1" x="119.38" y="-40.64" smashed="yes">
+<attribute name="VALUE" x="119.38" y="-34.925" size="1.778" layer="96" align="bottom-center"/>
+</instance>
+<instance part="R26" gate="G$1" x="96.52" y="-154.94" smashed="yes">
+<attribute name="NAME" x="96.52" y="-153.416" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="96.52" y="-156.464" size="1.778" layer="96" align="top-center"/>
+</instance>
+<instance part="IC5" gate="-3" x="86.36" y="-71.12" smashed="yes">
+<attribute name="NAME" x="81.28" y="-65.278" size="1.778" layer="95"/>
+<attribute name="VALUE" x="81.28" y="-78.74" size="1.778" layer="96"/>
 </instance>
 </instances>
 <busses>
@@ -13412,6 +13411,11 @@ TORX173.pdf</description>
 <wire x1="106.68" y1="-143.51" x2="106.68" y2="-142.24" width="0.1524" layer="91" grouprefs="FAN1"/>
 <junction x="106.68" y="-142.24" grouprefs="FAN1"/>
 <pinref part="SUPPLY18" gate="G$1" pin="VBAT-3S"/>
+</segment>
+<segment>
+<pinref part="LED1" gate="G$1" pin="A"/>
+<wire x1="111.76" y1="-43.18" x2="119.38" y2="-43.18" width="0.1524" layer="91" grouprefs="FAN1"/>
+<pinref part="SUPPLY19" gate="G$1" pin="VBAT-3S"/>
 </segment>
 </net>
 <net name="+5V" class="0">
@@ -13617,8 +13621,8 @@ TORX173.pdf</description>
 </segment>
 <segment>
 <pinref part="IC3" gate="D" pin="O"/>
-<wire x1="127" y1="-68.58" x2="129.54" y2="-68.58" width="0.1524" layer="91" grouprefs="FAN1"/>
-<label x="129.54" y="-68.58" size="1.27" layer="95" xref="yes" grouprefs="FAN1"/>
+<wire x1="124.46" y1="-68.58" x2="127" y2="-68.58" width="0.1524" layer="91" grouprefs="FAN1"/>
+<label x="127" y="-68.58" size="1.27" layer="95" xref="yes" grouprefs="FAN1"/>
 </segment>
 </net>
 <net name="N$33" class="0">
@@ -13786,22 +13790,22 @@ TORX173.pdf</description>
 </net>
 <net name="N$37" class="0">
 <segment>
-<pinref part="IC6" gate="-3" pin="A"/>
-<wire x1="78.74" y1="-71.12" x2="78.74" y2="-68.58" width="0.1524" layer="91" grouprefs="FAN1"/>
-<pinref part="IC6" gate="-3" pin="B"/>
-<wire x1="78.74" y1="-71.12" x2="78.74" y2="-73.66" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="78.74" y="-71.12" grouprefs="FAN1"/>
 <pinref part="D6" gate="G$1" pin="A"/>
 <wire x1="68.58" y1="-73.66" x2="68.58" y2="-71.12" width="0.1524" layer="91" grouprefs="FAN1"/>
 <pinref part="IC5" gate="-1" pin="Y"/>
 <wire x1="68.58" y1="-71.12" x2="68.58" y2="-63.5" width="0.1524" layer="91" grouprefs="FAN1"/>
 <wire x1="68.58" y1="-63.5" x2="66.04" y2="-63.5" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="68.58" y1="-71.12" x2="78.74" y2="-71.12" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="68.58" y1="-71.12" x2="76.2" y2="-71.12" width="0.1524" layer="91" grouprefs="FAN1"/>
 <junction x="68.58" y="-71.12" grouprefs="FAN1"/>
 <wire x1="68.58" y1="-63.5" x2="68.58" y2="-50.8" width="0.1524" layer="91" grouprefs="FAN1"/>
 <junction x="68.58" y="-63.5" grouprefs="FAN1"/>
 <wire x1="68.58" y1="-50.8" x2="76.2" y2="-50.8" width="0.1524" layer="91" grouprefs="FAN1"/>
 <pinref part="R29" gate="G$1" pin="1"/>
+<pinref part="IC5" gate="-3" pin="B"/>
+<wire x1="76.2" y1="-71.12" x2="76.2" y2="-73.66" width="0.1524" layer="91"/>
+<pinref part="IC5" gate="-3" pin="A"/>
+<wire x1="76.2" y1="-71.12" x2="76.2" y2="-68.58" width="0.1524" layer="91"/>
+<junction x="76.2" y="-71.12"/>
 </segment>
 </net>
 <net name="N$40" class="0">
@@ -13825,25 +13829,18 @@ TORX173.pdf</description>
 <wire x1="106.68" y1="-43.18" x2="104.14" y2="-43.18" width="0.1524" layer="91" grouprefs="FAN1"/>
 </segment>
 </net>
-<net name="VBAT" class="0">
-<segment>
-<pinref part="LED1" gate="G$1" pin="A"/>
-<pinref part="SUPPLY19" gate="G$1" pin="VBAT"/>
-<wire x1="111.76" y1="-43.18" x2="119.38" y2="-43.18" width="0.1524" layer="91" grouprefs="FAN1"/>
-</segment>
-</net>
 <net name="N$25" class="0">
 <segment>
 <pinref part="IC3" gate="D" pin="I1"/>
-<pinref part="IC6" gate="-3" pin="Y"/>
-<wire x1="111.76" y1="-71.12" x2="99.06" y2="-71.12" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="109.22" y1="-71.12" x2="96.52" y2="-71.12" width="0.1524" layer="91" grouprefs="FAN1"/>
+<pinref part="IC5" gate="-3" pin="Y"/>
 </segment>
 </net>
 <net name="INT_EN_ROH" class="0">
 <segment>
 <pinref part="IC3" gate="D" pin="I0"/>
-<wire x1="111.76" y1="-66.04" x2="110.49" y2="-66.04" width="0.1524" layer="91" grouprefs="FAN1"/>
-<label x="110.49" y="-66.04" size="1.27" layer="95" rot="R180" xref="yes" grouprefs="FAN1"/>
+<wire x1="109.22" y1="-66.04" x2="107.95" y2="-66.04" width="0.1524" layer="91" grouprefs="FAN1"/>
+<label x="107.95" y="-66.04" size="1.27" layer="95" rot="R180" xref="yes" grouprefs="FAN1"/>
 </segment>
 <segment>
 <pinref part="SW1" gate="G$1" pin="NC"/>
@@ -13923,9 +13920,9 @@ TORX173.pdf</description>
 </net>
 <net name="N$47" class="0">
 <segment>
-<pinref part="R37" gate="G$1" pin="2"/>
 <pinref part="IC5" gate="-4" pin="Y"/>
 <wire x1="91.44" y1="-154.94" x2="88.9" y2="-154.94" width="0.1524" layer="91" grouprefs="FAN1"/>
+<pinref part="R26" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="N$49" class="0">
@@ -13934,10 +13931,10 @@ TORX173.pdf</description>
 <pinref part="R36" gate="G$1" pin="2"/>
 </segment>
 </net>
-<net name="N$50" class="0">
+<net name="N$38" class="0">
 <segment>
+<pinref part="R26" gate="G$1" pin="2"/>
 <pinref part="T6" gate="G$1" pin="B"/>
-<pinref part="R37" gate="G$1" pin="1"/>
 </segment>
 </net>
 </nets>
