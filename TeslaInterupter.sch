@@ -6056,6 +6056,12 @@ Based on the following sources:
 <part name="GND21" library="1_Robo-Supply" deviceset="GND" device=""/>
 <part name="R14" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="470" value="470"/>
 <part name="SUPPLY10" library="1_Robo-Supply" deviceset="+5V" device=""/>
+<part name="SUPPLY12" library="1_Robo-Supply" deviceset="+5V" device=""/>
+<part name="GND22" library="1_Robo-Supply" deviceset="GND" device=""/>
+<part name="C11" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
+<part name="SUPPLY13" library="1_Robo-Supply" deviceset="+5V" device=""/>
+<part name="GND23" library="1_Robo-Supply" deviceset="GND" device=""/>
+<part name="GND24" library="1_Robo-Supply" deviceset="GND" device=""/>
 </parts>
 <sheets>
 <sheet>
@@ -6372,6 +6378,40 @@ Based on the following sources:
 <instance part="SUPPLY10" gate="+5V" x="129.54" y="177.8" smashed="yes">
 <attribute name="VALUE" x="129.54" y="180.975" size="1.778" layer="96" align="bottom-center"/>
 </instance>
+<instance part="IC2" gate="P" x="228.6" y="109.22" smashed="yes">
+<attribute name="NAME" x="227.965" y="108.585" size="1.778" layer="95"/>
+</instance>
+<instance part="IC2" gate="F" x="251.46" y="124.46" smashed="yes">
+<attribute name="NAME" x="252.73" y="127.635" size="1.778" layer="95"/>
+<attribute name="VALUE" x="252.73" y="119.38" size="1.778" layer="96"/>
+</instance>
+<instance part="IC2" gate="D" x="251.46" y="109.22" smashed="yes">
+<attribute name="NAME" x="252.73" y="112.395" size="1.778" layer="95"/>
+<attribute name="VALUE" x="252.73" y="104.14" size="1.778" layer="96"/>
+</instance>
+<instance part="IC2" gate="E" x="251.46" y="93.98" smashed="yes">
+<attribute name="NAME" x="252.73" y="97.155" size="1.778" layer="95"/>
+<attribute name="VALUE" x="252.73" y="88.9" size="1.778" layer="96"/>
+</instance>
+<instance part="SUPPLY12" gate="+5V" x="228.6" y="119.38" smashed="yes">
+<attribute name="VALUE" x="228.6" y="122.555" size="1.778" layer="96" align="bottom-center"/>
+</instance>
+<instance part="GND22" gate="GND" x="228.6" y="99.06" smashed="yes">
+<attribute name="VALUE" x="226.06" y="96.52" size="1.778" layer="96"/>
+</instance>
+<instance part="C11" gate="G$1" x="218.44" y="109.22" smashed="yes">
+<attribute name="NAME" x="219.71" y="110.998" size="1.778" layer="95"/>
+<attribute name="VALUE" x="219.71" y="107.442" size="1.778" layer="96" align="top-left"/>
+</instance>
+<instance part="SUPPLY13" gate="+5V" x="218.44" y="119.38" smashed="yes">
+<attribute name="VALUE" x="218.44" y="122.555" size="1.778" layer="96" align="bottom-center"/>
+</instance>
+<instance part="GND23" gate="GND" x="218.44" y="99.06" smashed="yes">
+<attribute name="VALUE" x="215.9" y="96.52" size="1.778" layer="96"/>
+</instance>
+<instance part="GND24" gate="GND" x="238.76" y="88.9" smashed="yes">
+<attribute name="VALUE" x="236.22" y="86.36" size="1.778" layer="96"/>
+</instance>
 </instances>
 <busses>
 </busses>
@@ -6485,6 +6525,29 @@ Based on the following sources:
 <pinref part="LED4" gate="G$1" pin="C"/>
 <wire x1="129.54" y1="152.4" x2="129.54" y2="154.94" width="0.1524" layer="91" grouprefs="12V-&gt;5V"/>
 </segment>
+<segment>
+<pinref part="GND22" gate="GND" pin="GND"/>
+<pinref part="IC2" gate="P" pin="GND"/>
+</segment>
+<segment>
+<wire x1="218.44" y1="104.14" x2="218.44" y2="101.6" width="0.1524" layer="91"/>
+<pinref part="GND23" gate="GND" pin="GND"/>
+<pinref part="C11" gate="G$1" pin="2"/>
+</segment>
+<segment>
+<pinref part="IC2" gate="F" pin="I"/>
+<wire x1="241.3" y1="124.46" x2="238.76" y2="124.46" width="0.1524" layer="91"/>
+<wire x1="238.76" y1="124.46" x2="238.76" y2="109.22" width="0.1524" layer="91"/>
+<pinref part="IC2" gate="D" pin="I"/>
+<wire x1="238.76" y1="109.22" x2="241.3" y2="109.22" width="0.1524" layer="91"/>
+<pinref part="IC2" gate="E" pin="I"/>
+<wire x1="238.76" y1="109.22" x2="238.76" y2="93.98" width="0.1524" layer="91"/>
+<wire x1="238.76" y1="93.98" x2="241.3" y2="93.98" width="0.1524" layer="91"/>
+<junction x="238.76" y="109.22"/>
+<pinref part="GND24" gate="GND" pin="GND"/>
+<wire x1="238.76" y1="93.98" x2="238.76" y2="91.44" width="0.1524" layer="91"/>
+<junction x="238.76" y="93.98"/>
+</segment>
 </net>
 <net name="VBAT-3S" class="0">
 <segment>
@@ -6566,6 +6629,15 @@ Based on the following sources:
 <pinref part="SUPPLY9" gate="+5V" pin="+5V"/>
 <pinref part="C9" gate="G$1" pin="1"/>
 <wire x1="144.78" y1="53.34" x2="144.78" y2="50.8" width="0.1524" layer="91" grouprefs="NE555_IN"/>
+</segment>
+<segment>
+<pinref part="SUPPLY12" gate="+5V" pin="+5V"/>
+<pinref part="IC2" gate="P" pin="VCC"/>
+</segment>
+<segment>
+<wire x1="218.44" y1="114.3" x2="218.44" y2="116.84" width="0.1524" layer="91"/>
+<pinref part="SUPPLY13" gate="+5V" pin="+5V"/>
+<pinref part="C11" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="N$1" class="0">
