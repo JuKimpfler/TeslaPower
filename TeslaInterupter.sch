@@ -6902,6 +6902,17 @@ Based on the following sources:
 </nets>
 </sheet>
 </sheets>
+<errors>
+<approved hash="101,1,261.62,124.46,IC2F,O,,,,"/>
+<approved hash="101,1,261.62,109.22,IC2D,O,,,,"/>
+<approved hash="101,1,261.62,93.98,IC2E,O,,,,"/>
+<approved hash="104,1,213.36,165.1,OX1,VCC,+5V,,,"/>
+<approved hash="104,1,213.36,162.56,OX1,RLED,TOTX_LED,,,"/>
+<approved hash="104,1,228.6,116.84,IC2P,VCC,+5V,,,"/>
+<approved hash="104,1,96.52,45.72,U1,VCC,+5V,,,"/>
+<approved hash="113,1,55.6895,163.844,J4,,,,,"/>
+<approved hash="113,1,220.98,171.155,SW1,,,,,"/>
+</errors>
 </schematic>
 </drawing>
 <compatibility>
