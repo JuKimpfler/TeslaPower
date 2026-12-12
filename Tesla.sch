@@ -12126,7 +12126,7 @@ TORX173.pdf</description>
 <schematic_group name="IC"/>
 <schematic_group name="MASSE_STERN"/>
 <schematic_group name="MOUNT1"/>
-<schematic_group name="FAN1"/>
+<schematic_group name="TMP_SAFE"/>
 <schematic_group name="IC_FAN1"/>
 </groups>
 <parts>
@@ -12165,8 +12165,8 @@ TORX173.pdf</description>
 <part name="R4" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="100K" value="100k"/>
 <part name="J2" library="1_Robo-Connect" deviceset="XT60?-F" device="UPB" package3d_urn="urn:adsk.eagle:package:35085696/5"/>
 <part name="C5" library="capacitor-wima" library_urn="urn:adsk.eagle:library:116" deviceset="C" device="5/7.2" package3d_urn="urn:adsk.eagle:package:5430/1" value="1µ/100V"/>
-<part name="Q1" library="transistor-power" library_urn="urn:adsk.eagle:library:400" deviceset="IRFP240" device="" package3d_urn="urn:adsk.eagle:package:29500/1" value="IRFP460"/>
-<part name="Q2" library="transistor-power" library_urn="urn:adsk.eagle:library:400" deviceset="IRFP240" device="" package3d_urn="urn:adsk.eagle:package:29500/1" value="IRFP460"/>
+<part name="Q1" library="transistor-power" library_urn="urn:adsk.eagle:library:400" deviceset="IRFP240" device="" package3d_urn="urn:adsk.eagle:package:29500/1" value="IRFP460/IRFP260N"/>
+<part name="Q2" library="transistor-power" library_urn="urn:adsk.eagle:library:400" deviceset="IRFP240" device="" package3d_urn="urn:adsk.eagle:package:29500/1" value="IRFP460/IRFP260N"/>
 <part name="SUPPLY3" library="1_Robo-Supply" deviceset="VBAT" device="" value="VPow"/>
 <part name="ZD1" library="1_Robo-Diode" deviceset="Z-DIODE-*-?" device="SOD80" package3d_urn="urn:adsk.eagle:package:26712343/4" technology="3V6" value="BZV55-C15"/>
 <part name="ZD2" library="1_Robo-Diode" deviceset="Z-DIODE-*-?" device="SOD80" package3d_urn="urn:adsk.eagle:package:26712343/4" technology="3V6" value="BZV55-C15"/>
@@ -12731,7 +12731,7 @@ TORX173.pdf</description>
 -&gt; Funktionsgenerator: 
          100-300KHZ / 50% dutycycle / Max. 12V MainPower ( Hitze ) 
 -&gt; Antenne: 13-20cm zu Toroid.</text>
-<text x="17.78" y="-177.8" size="1.778" layer="97" grouprefs="FAN1">Temperatur Regelung von zwei 12V/70mA Lüftern zur FET Kühlung</text>
+<text x="17.78" y="-177.8" size="1.778" layer="97" grouprefs="TMP_SAFE">Temperatur Regelung von zwei 12V/70mA Lüftern zur FET Kühlung</text>
 </plain>
 <instances>
 <instance part="FRAME2" gate="G$1" x="0" y="0" smashed="yes">
@@ -12890,7 +12890,7 @@ TORX173.pdf</description>
 <attribute name="NAME" x="246.38" y="31.115" size="1.778" layer="95"/>
 <attribute name="VALUE" x="246.38" y="22.86" size="1.778" layer="96"/>
 </instance>
-<instance part="IC3" gate="D" x="116.84" y="-68.58" smashed="yes" grouprefs="FAN1">
+<instance part="IC3" gate="D" x="116.84" y="-68.58" smashed="yes" grouprefs="TMP_SAFE">
 <attribute name="NAME" x="119.38" y="-65.405" size="1.778" layer="95"/>
 <attribute name="VALUE" x="119.38" y="-73.66" size="1.778" layer="96"/>
 </instance>
@@ -13066,40 +13066,40 @@ TORX173.pdf</description>
 <attribute name="PROJEKT" x="90.932" y="-203.708" size="2.54" layer="95" font="fixed"/>
 <attribute name="LAST_DATE_TIME" x="245.872" y="-207.645" size="1.778" layer="95" font="fixed"/>
 </instance>
-<instance part="J6" gate="G$1" x="116.84" y="-106.68" smashed="yes" grouprefs="FAN1">
-<attribute name="NAME" x="110.49" y="-100.965" size="1.778" layer="95"/>
-<attribute name="VALUE" x="110.49" y="-111.76" size="1.778" layer="96"/>
+<instance part="J6" gate="G$1" x="152.4" y="-106.68" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="146.05" y="-100.965" size="1.778" layer="95"/>
+<attribute name="VALUE" x="146.05" y="-111.76" size="1.778" layer="96"/>
 </instance>
-<instance part="J7" gate="G$1" x="137.16" y="-149.86" smashed="yes" grouprefs="FAN1">
-<attribute name="NAME" x="130.81" y="-144.145" size="1.778" layer="95"/>
+<instance part="J7" gate="G$1" x="152.4" y="-152.4" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="146.05" y="-146.685" size="1.778" layer="95"/>
 </instance>
 <instance part="GND2" gate="GND" x="170.18" y="88.9" smashed="yes" grouprefs="IC_FAN1">
 <attribute name="VALUE" x="167.64" y="86.36" size="1.778" layer="96"/>
 </instance>
-<instance part="J8" gate="G$1" x="22.86" y="-68.58" smashed="yes" rot="R180" grouprefs="FAN1">
+<instance part="J8" gate="G$1" x="22.86" y="-68.58" smashed="yes" rot="R180" grouprefs="TMP_SAFE">
 <attribute name="NAME" x="29.21" y="-74.295" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="29.21" y="-63.5" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="GND5" gate="GND" x="33.02" y="-76.2" smashed="yes" grouprefs="FAN1">
+<instance part="GND5" gate="GND" x="33.02" y="-76.2" smashed="yes" grouprefs="TMP_SAFE">
 <attribute name="VALUE" x="30.48" y="-78.74" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY15" gate="+5V" x="33.02" y="-50.8" smashed="yes" grouprefs="FAN1">
+<instance part="SUPPLY15" gate="+5V" x="33.02" y="-50.8" smashed="yes" grouprefs="TMP_SAFE">
 <attribute name="VALUE" x="33.02" y="-47.625" size="1.778" layer="96" align="bottom-center"/>
 </instance>
-<instance part="IC5" gate="-1" x="55.88" y="-63.5" smashed="yes" grouprefs="FAN1">
+<instance part="IC5" gate="-1" x="55.88" y="-63.5" smashed="yes" grouprefs="TMP_SAFE">
 <attribute name="NAME" x="50.8" y="-57.658" size="1.778" layer="95"/>
 <attribute name="VALUE" x="50.8" y="-71.12" size="1.778" layer="96"/>
 </instance>
 <instance part="IC5" gate="-PWR" x="177.8" y="99.06" smashed="yes" grouprefs="IC_FAN1">
 <attribute name="NAME" x="177.8" y="91.44" size="1.778" layer="95" align="center"/>
 </instance>
-<instance part="IC5" gate="-2" x="73.66" y="-114.3" smashed="yes" grouprefs="FAN1">
-<attribute name="NAME" x="68.58" y="-108.458" size="1.778" layer="95"/>
-<attribute name="VALUE" x="68.58" y="-121.92" size="1.778" layer="96"/>
+<instance part="IC5" gate="-2" x="109.22" y="-114.3" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="104.14" y="-108.458" size="1.778" layer="95"/>
+<attribute name="VALUE" x="104.14" y="-121.92" size="1.778" layer="96"/>
 </instance>
-<instance part="IC5" gate="-4" x="78.74" y="-154.94" smashed="yes" grouprefs="FAN1">
-<attribute name="NAME" x="73.66" y="-149.098" size="1.778" layer="95"/>
-<attribute name="VALUE" x="73.66" y="-162.56" size="1.778" layer="96"/>
+<instance part="IC5" gate="-4" x="76.2" y="-114.3" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="71.12" y="-108.458" size="1.778" layer="95"/>
+<attribute name="VALUE" x="71.12" y="-121.92" size="1.778" layer="96"/>
 </instance>
 <instance part="C14" gate="G$1" x="170.18" y="99.06" smashed="yes" grouprefs="IC_FAN1">
 <attribute name="NAME" x="171.45" y="100.838" size="1.778" layer="95"/>
@@ -13114,102 +13114,102 @@ TORX173.pdf</description>
 <instance part="GND6" gate="GND" x="177.8" y="86.36" smashed="yes" grouprefs="IC_FAN1">
 <attribute name="VALUE" x="175.26" y="83.82" size="1.778" layer="96"/>
 </instance>
-<instance part="D4" gate="G$1" x="101.6" y="-102.87" smashed="yes" rot="R90" grouprefs="FAN1">
-<attribute name="NAME" x="99.568" y="-102.87" size="1.778" layer="95" rot="R90" align="bottom-center"/>
-<attribute name="VALUE" x="96.012" y="-102.87" size="1.778" layer="96" rot="R90" align="top-center"/>
+<instance part="D4" gate="G$1" x="137.16" y="-102.87" smashed="yes" rot="R90" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="135.128" y="-102.87" size="1.778" layer="95" rot="R90" align="bottom-center"/>
+<attribute name="VALUE" x="131.572" y="-102.87" size="1.778" layer="96" rot="R90" align="top-center"/>
 </instance>
-<instance part="D5" gate="G$1" x="106.68" y="-146.05" smashed="yes" rot="R90" grouprefs="FAN1">
-<attribute name="NAME" x="104.648" y="-146.05" size="1.778" layer="95" rot="R90" align="bottom-center"/>
-<attribute name="VALUE" x="101.092" y="-146.05" size="1.778" layer="96" rot="R90" align="top-center"/>
+<instance part="D5" gate="G$1" x="137.16" y="-148.59" smashed="yes" rot="R90" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="135.128" y="-148.59" size="1.778" layer="95" rot="R90" align="bottom-center"/>
+<attribute name="VALUE" x="131.572" y="-148.59" size="1.778" layer="96" rot="R90" align="top-center"/>
 </instance>
-<instance part="SUPPLY17" gate="G$1" x="101.6" y="-93.98" smashed="yes" grouprefs="FAN1">
-<attribute name="VALUE" x="101.6" y="-88.265" size="1.778" layer="96" align="bottom-center"/>
+<instance part="SUPPLY17" gate="G$1" x="137.16" y="-93.98" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="VALUE" x="137.16" y="-88.265" size="1.778" layer="96" align="bottom-center"/>
 </instance>
-<instance part="SUPPLY18" gate="G$1" x="106.68" y="-137.16" smashed="yes" grouprefs="FAN1">
-<attribute name="VALUE" x="106.68" y="-131.445" size="1.778" layer="96" align="bottom-center"/>
+<instance part="SUPPLY18" gate="G$1" x="137.16" y="-139.7" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="VALUE" x="137.16" y="-133.985" size="1.778" layer="96" align="bottom-center"/>
 </instance>
-<instance part="R28" gate="G$1" x="33.02" y="-60.96" smashed="yes" rot="R90" grouprefs="FAN1">
+<instance part="R28" gate="G$1" x="33.02" y="-60.96" smashed="yes" rot="R90" grouprefs="TMP_SAFE">
 <attribute name="NAME" x="31.496" y="-60.96" size="1.778" layer="95" rot="R90" align="bottom-center"/>
 <attribute name="VALUE" x="34.544" y="-60.96" size="1.778" layer="96" rot="R90" align="top-center"/>
 </instance>
-<instance part="R29" gate="G$1" x="81.28" y="-50.8" smashed="yes" grouprefs="FAN1">
+<instance part="R29" gate="G$1" x="81.28" y="-50.8" smashed="yes" grouprefs="TMP_SAFE">
 <attribute name="NAME" x="81.28" y="-49.276" size="1.778" layer="95" align="bottom-center"/>
 <attribute name="VALUE" x="81.28" y="-52.324" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="T3" gate="G$1" x="88.9" y="-50.8" smashed="yes" grouprefs="FAN1">
+<instance part="T3" gate="G$1" x="88.9" y="-50.8" smashed="yes" grouprefs="TMP_SAFE">
 <attribute name="NAME" x="93.98" y="-48.26" size="1.778" layer="95"/>
 <attribute name="VALUE" x="93.98" y="-50.8" size="1.778" layer="96"/>
 </instance>
-<instance part="R30" gate="G$1" x="99.06" y="-43.18" smashed="yes" grouprefs="FAN1">
+<instance part="R30" gate="G$1" x="99.06" y="-43.18" smashed="yes" grouprefs="TMP_SAFE">
 <attribute name="NAME" x="99.06" y="-41.656" size="1.778" layer="95" align="bottom-center"/>
 <attribute name="VALUE" x="99.06" y="-44.704" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="LED1" gate="G$1" x="109.22" y="-43.18" smashed="yes" rot="R270" grouprefs="FAN1">
+<instance part="LED1" gate="G$1" x="109.22" y="-43.18" smashed="yes" rot="R270" grouprefs="TMP_SAFE">
 <attribute name="NAME" x="109.728" y="-45.72" size="1.778" layer="95" rot="R270"/>
 <attribute name="VALUE" x="107.569" y="-45.72" size="1.778" layer="96" rot="R270"/>
 </instance>
-<instance part="GND9" gate="GND" x="91.44" y="-58.42" smashed="yes" grouprefs="FAN1">
+<instance part="GND9" gate="GND" x="91.44" y="-58.42" smashed="yes" grouprefs="TMP_SAFE">
 <attribute name="VALUE" x="88.9" y="-60.96" size="1.778" layer="96"/>
 </instance>
-<instance part="R31" gate="G$1" x="43.18" y="-104.14" smashed="yes" rot="R90" grouprefs="FAN1">
+<instance part="R31" gate="G$1" x="43.18" y="-104.14" smashed="yes" rot="R90" grouprefs="TMP_SAFE">
 <attribute name="NAME" x="41.656" y="-104.14" size="1.778" layer="95" rot="R90" align="bottom-center"/>
 <attribute name="VALUE" x="44.704" y="-104.14" size="1.778" layer="96" rot="R90" align="top-center"/>
 </instance>
-<instance part="T4" gate="G$1" x="48.26" y="-114.3" smashed="yes" grouprefs="FAN1">
+<instance part="T4" gate="G$1" x="48.26" y="-114.3" smashed="yes" grouprefs="TMP_SAFE">
 <attribute name="NAME" x="45.72" y="-111.76" size="1.778" layer="95"/>
 <attribute name="VALUE" x="43.18" y="-119.38" size="1.778" layer="96"/>
 </instance>
-<instance part="R32" gate="G$1" x="50.8" y="-101.6" smashed="yes" rot="R90" grouprefs="FAN1">
-<attribute name="NAME" x="49.276" y="-101.6" size="1.778" layer="95" rot="R90" align="bottom-center"/>
-<attribute name="VALUE" x="52.324" y="-101.6" size="1.778" layer="96" rot="R90" align="top-center"/>
+<instance part="R32" gate="G$1" x="50.8" y="-99.06" smashed="yes" rot="R90" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="49.276" y="-99.06" size="1.778" layer="95" rot="R90" align="bottom-center"/>
+<attribute name="VALUE" x="52.324" y="-99.06" size="1.778" layer="96" rot="R90" align="top-center"/>
 </instance>
-<instance part="SUPPLY20" gate="+5V" x="50.8" y="-93.98" smashed="yes" grouprefs="FAN1">
-<attribute name="VALUE" x="50.8" y="-90.805" size="1.778" layer="96" align="bottom-center"/>
+<instance part="SUPPLY20" gate="+5V" x="50.8" y="-91.44" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="VALUE" x="50.8" y="-88.265" size="1.778" layer="96" align="bottom-center"/>
 </instance>
-<instance part="R33" gate="G$1" x="55.88" y="-114.3" smashed="yes" rot="R90" grouprefs="FAN1">
+<instance part="R33" gate="G$1" x="55.88" y="-114.3" smashed="yes" rot="R90" grouprefs="TMP_SAFE">
 <attribute name="NAME" x="54.356" y="-114.3" size="1.778" layer="95" rot="R90" align="bottom-center"/>
 <attribute name="VALUE" x="57.404" y="-114.3" size="1.778" layer="96" rot="R90" align="top-center"/>
 </instance>
-<instance part="R34" gate="G$1" x="50.8" y="-129.54" smashed="yes" rot="R90" grouprefs="FAN1">
-<attribute name="NAME" x="49.276" y="-129.54" size="1.778" layer="95" rot="R90" align="bottom-center"/>
-<attribute name="VALUE" x="52.324" y="-129.54" size="1.778" layer="96" rot="R90" align="top-center"/>
+<instance part="R34" gate="G$1" x="50.8" y="-147.32" smashed="yes" rot="R90" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="49.276" y="-147.32" size="1.778" layer="95" rot="R90" align="bottom-center"/>
+<attribute name="VALUE" x="52.324" y="-147.32" size="1.778" layer="96" rot="R90" align="top-center"/>
 </instance>
-<instance part="GND26" gate="GND" x="50.8" y="-137.16" smashed="yes" grouprefs="FAN1">
-<attribute name="VALUE" x="48.26" y="-139.7" size="1.778" layer="96"/>
+<instance part="GND26" gate="GND" x="50.8" y="-154.94" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="VALUE" x="48.26" y="-157.48" size="1.778" layer="96"/>
 </instance>
-<instance part="R35" gate="G$1" x="58.42" y="-129.54" smashed="yes" rot="R90" grouprefs="FAN1">
-<attribute name="NAME" x="56.896" y="-129.54" size="1.778" layer="95" rot="R90" align="bottom-center"/>
-<attribute name="VALUE" x="59.944" y="-129.54" size="1.778" layer="96" rot="R90" align="top-center"/>
+<instance part="R35" gate="G$1" x="60.96" y="-132.08" smashed="yes" rot="R270" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="62.484" y="-132.08" size="1.778" layer="95" rot="R270" align="bottom-center"/>
+<attribute name="VALUE" x="59.436" y="-132.08" size="1.778" layer="96" rot="R270" align="top-center"/>
 </instance>
-<instance part="SUPPLY21" gate="+5V" x="58.42" y="-137.16" smashed="yes" rot="R180" grouprefs="FAN1">
-<attribute name="VALUE" x="58.42" y="-140.335" size="1.778" layer="96" rot="R180" align="bottom-center"/>
+<instance part="SUPPLY21" gate="+5V" x="60.96" y="-124.46" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="VALUE" x="60.96" y="-121.285" size="1.778" layer="96" align="bottom-center"/>
 </instance>
-<instance part="R36" gate="G$1" x="91.44" y="-114.3" smashed="yes" grouprefs="FAN1">
-<attribute name="NAME" x="91.44" y="-112.776" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="91.44" y="-115.824" size="1.778" layer="96" align="top-center"/>
+<instance part="R36" gate="G$1" x="127" y="-114.3" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="127" y="-112.776" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="127" y="-115.824" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="T5" gate="G$1" x="99.06" y="-114.3" smashed="yes" grouprefs="FAN1">
-<attribute name="NAME" x="96.52" y="-111.76" size="1.778" layer="95"/>
-<attribute name="VALUE" x="93.98" y="-119.38" size="1.778" layer="96"/>
+<instance part="T5" gate="G$1" x="134.62" y="-114.3" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="132.08" y="-111.76" size="1.778" layer="95"/>
+<attribute name="VALUE" x="129.54" y="-119.38" size="1.778" layer="96"/>
 </instance>
-<instance part="T6" gate="G$1" x="104.14" y="-154.94" smashed="yes" grouprefs="FAN1">
-<attribute name="NAME" x="101.6" y="-152.4" size="1.778" layer="95"/>
-<attribute name="VALUE" x="99.06" y="-160.02" size="1.778" layer="96"/>
+<instance part="T6" gate="G$1" x="134.62" y="-157.48" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="132.08" y="-154.94" size="1.778" layer="95"/>
+<attribute name="VALUE" x="129.54" y="-162.56" size="1.778" layer="96"/>
 </instance>
-<instance part="GND25" gate="GND" x="101.6" y="-121.92" smashed="yes" grouprefs="FAN1">
-<attribute name="VALUE" x="99.06" y="-124.46" size="1.778" layer="96"/>
+<instance part="GND25" gate="GND" x="137.16" y="-121.92" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="VALUE" x="134.62" y="-124.46" size="1.778" layer="96"/>
 </instance>
-<instance part="GND27" gate="GND" x="106.68" y="-162.56" smashed="yes" grouprefs="FAN1">
-<attribute name="VALUE" x="104.14" y="-165.1" size="1.778" layer="96"/>
+<instance part="GND27" gate="GND" x="137.16" y="-165.1" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="VALUE" x="134.62" y="-167.64" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY19" gate="G$1" x="119.38" y="-40.64" smashed="yes">
+<instance part="SUPPLY19" gate="G$1" x="119.38" y="-40.64" smashed="yes" grouprefs="TMP_SAFE">
 <attribute name="VALUE" x="119.38" y="-34.925" size="1.778" layer="96" align="bottom-center"/>
 </instance>
-<instance part="R26" gate="G$1" x="96.52" y="-154.94" smashed="yes">
-<attribute name="NAME" x="96.52" y="-153.416" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="96.52" y="-156.464" size="1.778" layer="96" align="top-center"/>
+<instance part="R26" gate="G$1" x="127" y="-157.48" smashed="yes" grouprefs="TMP_SAFE">
+<attribute name="NAME" x="127" y="-155.956" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="127" y="-159.004" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="IC5" gate="-3" x="86.36" y="-71.12" smashed="yes">
+<instance part="IC5" gate="-3" x="86.36" y="-71.12" smashed="yes" grouprefs="TMP_SAFE">
 <attribute name="NAME" x="81.28" y="-65.278" size="1.778" layer="95"/>
 <attribute name="VALUE" x="81.28" y="-78.74" size="1.778" layer="96"/>
 </instance>
@@ -13326,9 +13326,9 @@ TORX173.pdf</description>
 </segment>
 <segment>
 <pinref part="J8" gate="G$1" pin="1"/>
-<wire x1="30.48" y1="-71.12" x2="33.02" y2="-71.12" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="30.48" y1="-71.12" x2="33.02" y2="-71.12" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="GND5" gate="GND" pin="GND"/>
-<wire x1="33.02" y1="-71.12" x2="33.02" y2="-73.66" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="33.02" y1="-71.12" x2="33.02" y2="-73.66" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 </segment>
 <segment>
 <pinref part="GND6" gate="GND" pin="GND"/>
@@ -13387,29 +13387,29 @@ TORX173.pdf</description>
 </segment>
 <segment>
 <pinref part="J6" gate="G$1" pin="1"/>
-<wire x1="109.22" y1="-104.14" x2="106.68" y2="-104.14" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="106.68" y1="-104.14" x2="106.68" y2="-99.06" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="106.68" y1="-99.06" x2="101.6" y2="-99.06" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="101.6" y1="-99.06" x2="101.6" y2="-96.52" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="144.78" y1="-104.14" x2="142.24" y2="-104.14" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="142.24" y1="-104.14" x2="142.24" y2="-99.06" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="142.24" y1="-99.06" x2="137.16" y2="-99.06" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="137.16" y1="-99.06" x2="137.16" y2="-96.52" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="D4" gate="G$1" pin="C"/>
-<wire x1="101.6" y1="-100.33" x2="101.6" y2="-99.06" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="101.6" y="-99.06" grouprefs="FAN1"/>
+<wire x1="137.16" y1="-100.33" x2="137.16" y2="-99.06" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="137.16" y="-99.06" grouprefs="TMP_SAFE"/>
 <pinref part="SUPPLY17" gate="G$1" pin="VBAT-3S"/>
 </segment>
 <segment>
 <pinref part="J7" gate="G$1" pin="1"/>
-<wire x1="129.54" y1="-147.32" x2="111.76" y2="-147.32" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="111.76" y1="-147.32" x2="111.76" y2="-142.24" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="111.76" y1="-142.24" x2="106.68" y2="-142.24" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="106.68" y1="-142.24" x2="106.68" y2="-139.7" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="144.78" y1="-149.86" x2="142.24" y2="-149.86" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="142.24" y1="-149.86" x2="142.24" y2="-144.78" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="142.24" y1="-144.78" x2="137.16" y2="-144.78" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="137.16" y1="-144.78" x2="137.16" y2="-142.24" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="D5" gate="G$1" pin="C"/>
-<wire x1="106.68" y1="-143.51" x2="106.68" y2="-142.24" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="106.68" y="-142.24" grouprefs="FAN1"/>
+<wire x1="137.16" y1="-146.05" x2="137.16" y2="-144.78" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="137.16" y="-144.78" grouprefs="TMP_SAFE"/>
 <pinref part="SUPPLY18" gate="G$1" pin="VBAT-3S"/>
 </segment>
 <segment>
 <pinref part="LED1" gate="G$1" pin="A"/>
-<wire x1="111.76" y1="-43.18" x2="119.38" y2="-43.18" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="111.76" y1="-43.18" x2="119.38" y2="-43.18" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="SUPPLY19" gate="G$1" pin="VBAT-3S"/>
 </segment>
 </net>
@@ -13466,7 +13466,7 @@ TORX173.pdf</description>
 <segment>
 <pinref part="R28" gate="G$1" pin="2"/>
 <pinref part="SUPPLY15" gate="+5V" pin="+5V"/>
-<wire x1="33.02" y1="-55.88" x2="33.02" y2="-53.34" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="33.02" y1="-55.88" x2="33.02" y2="-53.34" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 </segment>
 <segment>
 <pinref part="R32" gate="G$1" pin="2"/>
@@ -13616,8 +13616,8 @@ TORX173.pdf</description>
 </segment>
 <segment>
 <pinref part="IC3" gate="D" pin="O"/>
-<wire x1="124.46" y1="-68.58" x2="127" y2="-68.58" width="0.1524" layer="91" grouprefs="FAN1"/>
-<label x="127" y="-68.58" size="1.27" layer="95" xref="yes" grouprefs="FAN1"/>
+<wire x1="124.46" y1="-68.58" x2="127" y2="-68.58" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<label x="127" y="-68.58" size="1.27" layer="95" xref="yes" grouprefs="TMP_SAFE"/>
 </segment>
 </net>
 <net name="N$33" class="0">
@@ -13744,39 +13744,39 @@ TORX173.pdf</description>
 <net name="N$24" class="0">
 <segment>
 <pinref part="J6" gate="G$1" pin="2"/>
-<wire x1="109.22" y1="-106.68" x2="101.6" y2="-106.68" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="101.6" y1="-106.68" x2="101.6" y2="-109.22" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="144.78" y1="-106.68" x2="137.16" y2="-106.68" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="137.16" y1="-106.68" x2="137.16" y2="-109.22" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="D4" gate="G$1" pin="A"/>
-<wire x1="101.6" y1="-105.41" x2="101.6" y2="-106.68" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="101.6" y="-106.68" grouprefs="FAN1"/>
+<wire x1="137.16" y1="-105.41" x2="137.16" y2="-106.68" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="137.16" y="-106.68" grouprefs="TMP_SAFE"/>
 <pinref part="T5" gate="G$1" pin="C"/>
 </segment>
 </net>
 <net name="N$41" class="0">
 <segment>
 <pinref part="J7" gate="G$1" pin="2"/>
-<wire x1="106.68" y1="-149.86" x2="129.54" y2="-149.86" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="137.16" y1="-152.4" x2="144.78" y2="-152.4" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="D5" gate="G$1" pin="A"/>
-<wire x1="106.68" y1="-148.59" x2="106.68" y2="-149.86" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="137.16" y1="-151.13" x2="137.16" y2="-152.4" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="T6" gate="G$1" pin="C"/>
-<junction x="106.68" y="-149.86" grouprefs="FAN1"/>
+<junction x="137.16" y="-152.4" grouprefs="TMP_SAFE"/>
 </segment>
 </net>
 <net name="N$37" class="0">
 <segment>
 <pinref part="IC5" gate="-1" pin="Y"/>
-<wire x1="68.58" y1="-71.12" x2="68.58" y2="-63.5" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="68.58" y1="-63.5" x2="66.04" y2="-63.5" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="68.58" y1="-71.12" x2="76.2" y2="-71.12" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="68.58" y1="-63.5" x2="68.58" y2="-50.8" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="68.58" y="-63.5" grouprefs="FAN1"/>
-<wire x1="68.58" y1="-50.8" x2="76.2" y2="-50.8" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="68.58" y1="-71.12" x2="68.58" y2="-63.5" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="68.58" y1="-63.5" x2="66.04" y2="-63.5" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="68.58" y1="-71.12" x2="76.2" y2="-71.12" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="68.58" y1="-63.5" x2="68.58" y2="-50.8" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="68.58" y="-63.5" grouprefs="TMP_SAFE"/>
+<wire x1="68.58" y1="-50.8" x2="76.2" y2="-50.8" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="R29" gate="G$1" pin="1"/>
 <pinref part="IC5" gate="-3" pin="B"/>
-<wire x1="76.2" y1="-71.12" x2="76.2" y2="-73.66" width="0.1524" layer="91"/>
+<wire x1="76.2" y1="-71.12" x2="76.2" y2="-73.66" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="IC5" gate="-3" pin="A"/>
-<wire x1="76.2" y1="-71.12" x2="76.2" y2="-68.58" width="0.1524" layer="91"/>
-<junction x="76.2" y="-71.12"/>
+<wire x1="76.2" y1="-71.12" x2="76.2" y2="-68.58" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="76.2" y="-71.12" grouprefs="TMP_SAFE"/>
 </segment>
 </net>
 <net name="N$40" class="0">
@@ -13789,29 +13789,29 @@ TORX173.pdf</description>
 <segment>
 <pinref part="R30" gate="G$1" pin="1"/>
 <pinref part="T3" gate="G$1" pin="C"/>
-<wire x1="93.98" y1="-43.18" x2="91.44" y2="-43.18" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="91.44" y1="-43.18" x2="91.44" y2="-45.72" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="93.98" y1="-43.18" x2="91.44" y2="-43.18" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="91.44" y1="-43.18" x2="91.44" y2="-45.72" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 </segment>
 </net>
 <net name="N$43" class="0">
 <segment>
 <pinref part="LED1" gate="G$1" pin="C"/>
 <pinref part="R30" gate="G$1" pin="2"/>
-<wire x1="106.68" y1="-43.18" x2="104.14" y2="-43.18" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="106.68" y1="-43.18" x2="104.14" y2="-43.18" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 </segment>
 </net>
 <net name="N$25" class="0">
 <segment>
 <pinref part="IC3" gate="D" pin="I1"/>
-<wire x1="109.22" y1="-71.12" x2="96.52" y2="-71.12" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="109.22" y1="-71.12" x2="96.52" y2="-71.12" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="IC5" gate="-3" pin="Y"/>
 </segment>
 </net>
 <net name="INT_EN_ROH" class="0">
 <segment>
 <pinref part="IC3" gate="D" pin="I0"/>
-<wire x1="109.22" y1="-66.04" x2="107.95" y2="-66.04" width="0.1524" layer="91" grouprefs="FAN1"/>
-<label x="107.95" y="-66.04" size="1.27" layer="95" rot="R180" xref="yes" grouprefs="FAN1"/>
+<wire x1="109.22" y1="-66.04" x2="107.95" y2="-66.04" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<label x="107.95" y="-66.04" size="1.27" layer="95" rot="R180" xref="yes" grouprefs="TMP_SAFE"/>
 </segment>
 <segment>
 <pinref part="SW1" gate="G$1" pin="NC"/>
@@ -13828,68 +13828,36 @@ TORX173.pdf</description>
 <net name="N$44" class="0">
 <segment>
 <pinref part="T4" gate="G$1" pin="B"/>
-<wire x1="45.72" y1="-114.3" x2="43.18" y2="-114.3" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="45.72" y1="-114.3" x2="43.18" y2="-114.3" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="R31" gate="G$1" pin="1"/>
-<wire x1="43.18" y1="-114.3" x2="43.18" y2="-109.22" width="0.1524" layer="91" grouprefs="FAN1"/>
-</segment>
-</net>
-<net name="N$45" class="0">
-<segment>
-<pinref part="T4" gate="G$1" pin="C"/>
-<wire x1="50.8" y1="-109.22" x2="50.8" y2="-106.68" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="50.8" y1="-106.68" x2="55.88" y2="-106.68" width="0.1524" layer="91" grouprefs="FAN1"/>
-<pinref part="R32" gate="G$1" pin="1"/>
-<junction x="50.8" y="-106.68" grouprefs="FAN1"/>
-<wire x1="55.88" y1="-106.68" x2="60.96" y2="-106.68" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="55.88" y="-106.68" grouprefs="FAN1"/>
-<wire x1="60.96" y1="-106.68" x2="60.96" y2="-114.3" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="60.96" y1="-114.3" x2="63.5" y2="-114.3" width="0.1524" layer="91" grouprefs="FAN1"/>
-<pinref part="IC5" gate="-2" pin="A"/>
-<wire x1="63.5" y1="-114.3" x2="63.5" y2="-111.76" width="0.1524" layer="91" grouprefs="FAN1"/>
-<pinref part="IC5" gate="-2" pin="B"/>
-<wire x1="63.5" y1="-114.3" x2="63.5" y2="-116.84" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="63.5" y="-114.3" grouprefs="FAN1"/>
-<pinref part="R33" gate="G$1" pin="2"/>
-<wire x1="55.88" y1="-106.68" x2="55.88" y2="-109.22" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="60.96" y1="-114.3" x2="60.96" y2="-124.46" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="60.96" y="-114.3" grouprefs="FAN1"/>
-<wire x1="60.96" y1="-124.46" x2="66.04" y2="-124.46" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="66.04" y1="-124.46" x2="66.04" y2="-154.94" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="66.04" y1="-154.94" x2="68.58" y2="-154.94" width="0.1524" layer="91" grouprefs="FAN1"/>
-<pinref part="IC5" gate="-4" pin="A"/>
-<wire x1="68.58" y1="-154.94" x2="68.58" y2="-152.4" width="0.1524" layer="91" grouprefs="FAN1"/>
-<pinref part="IC5" gate="-4" pin="B"/>
-<wire x1="68.58" y1="-154.94" x2="68.58" y2="-157.48" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="68.58" y="-154.94" grouprefs="FAN1"/>
+<wire x1="43.18" y1="-114.3" x2="43.18" y2="-109.22" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 </segment>
 </net>
 <net name="N$46" class="0">
 <segment>
 <pinref part="T4" gate="G$1" pin="E"/>
 <pinref part="R34" gate="G$1" pin="2"/>
-<wire x1="50.8" y1="-124.46" x2="50.8" y2="-121.92" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="50.8" y1="-142.24" x2="50.8" y2="-139.7" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="R35" gate="G$1" pin="2"/>
-<wire x1="50.8" y1="-121.92" x2="50.8" y2="-119.38" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="50.8" y1="-124.46" x2="58.42" y2="-124.46" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="50.8" y="-124.46" grouprefs="FAN1"/>
+<wire x1="50.8" y1="-139.7" x2="50.8" y2="-119.38" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="R33" gate="G$1" pin="1"/>
-<wire x1="55.88" y1="-119.38" x2="55.88" y2="-121.92" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="55.88" y1="-121.92" x2="50.8" y2="-121.92" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="50.8" y="-121.92" grouprefs="FAN1"/>
+<wire x1="55.88" y1="-119.38" x2="55.88" y2="-139.7" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="55.88" y1="-139.7" x2="50.8" y2="-139.7" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="50.8" y="-139.7" grouprefs="TMP_SAFE"/>
+<wire x1="60.96" y1="-137.16" x2="60.96" y2="-139.7" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="60.96" y1="-139.7" x2="55.88" y2="-139.7" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="55.88" y="-139.7" grouprefs="TMP_SAFE"/>
 </segment>
 </net>
 <net name="N$48" class="0">
 <segment>
-<pinref part="R36" gate="G$1" pin="1"/>
 <pinref part="IC5" gate="-2" pin="Y"/>
-<wire x1="86.36" y1="-114.3" x2="83.82" y2="-114.3" width="0.1524" layer="91" grouprefs="FAN1"/>
-</segment>
-</net>
-<net name="N$47" class="0">
-<segment>
-<pinref part="IC5" gate="-4" pin="Y"/>
-<wire x1="91.44" y1="-154.94" x2="88.9" y2="-154.94" width="0.1524" layer="91" grouprefs="FAN1"/>
+<pinref part="R36" gate="G$1" pin="1"/>
+<wire x1="121.92" y1="-114.3" x2="119.38" y2="-114.3" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="R26" gate="G$1" pin="1"/>
+<wire x1="121.92" y1="-157.48" x2="119.38" y2="-157.48" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="119.38" y1="-157.48" x2="119.38" y2="-114.3" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="119.38" y="-114.3" grouprefs="TMP_SAFE"/>
 </segment>
 </net>
 <net name="N$49" class="0">
@@ -13907,22 +13875,54 @@ TORX173.pdf</description>
 <net name="N$39" class="0">
 <segment>
 <pinref part="R31" gate="G$1" pin="2"/>
-<wire x1="43.18" y1="-99.06" x2="43.18" y2="-68.58" width="0.1524" layer="91"/>
+<wire x1="43.18" y1="-99.06" x2="43.18" y2="-68.58" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="J8" gate="G$1" pin="2"/>
-<wire x1="30.48" y1="-68.58" x2="33.02" y2="-68.58" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="33.02" y1="-68.58" x2="33.02" y2="-66.04" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="30.48" y1="-68.58" x2="33.02" y2="-68.58" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="33.02" y1="-68.58" x2="33.02" y2="-66.04" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="R28" gate="G$1" pin="1"/>
-<wire x1="33.02" y1="-68.58" x2="38.1" y2="-68.58" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="33.02" y="-68.58" grouprefs="FAN1"/>
-<wire x1="38.1" y1="-68.58" x2="38.1" y2="-63.5" width="0.1524" layer="91" grouprefs="FAN1"/>
-<wire x1="38.1" y1="-63.5" x2="45.72" y2="-63.5" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="33.02" y1="-68.58" x2="38.1" y2="-68.58" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="33.02" y="-68.58" grouprefs="TMP_SAFE"/>
+<wire x1="38.1" y1="-68.58" x2="38.1" y2="-63.5" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="38.1" y1="-63.5" x2="45.72" y2="-63.5" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="IC5" gate="-1" pin="A"/>
-<wire x1="45.72" y1="-63.5" x2="45.72" y2="-60.96" width="0.1524" layer="91" grouprefs="FAN1"/>
+<wire x1="45.72" y1="-63.5" x2="45.72" y2="-60.96" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 <pinref part="IC5" gate="-1" pin="B"/>
-<wire x1="45.72" y1="-63.5" x2="45.72" y2="-66.04" width="0.1524" layer="91" grouprefs="FAN1"/>
-<junction x="45.72" y="-63.5" grouprefs="FAN1"/>
-<wire x1="43.18" y1="-68.58" x2="38.1" y2="-68.58" width="0.1524" layer="91"/>
-<junction x="38.1" y="-68.58"/>
+<wire x1="45.72" y1="-63.5" x2="45.72" y2="-66.04" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="45.72" y="-63.5" grouprefs="TMP_SAFE"/>
+<wire x1="43.18" y1="-68.58" x2="38.1" y2="-68.58" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="38.1" y="-68.58" grouprefs="TMP_SAFE"/>
+</segment>
+</net>
+<net name="N$26" class="0">
+<segment>
+<pinref part="IC5" gate="-2" pin="A"/>
+<pinref part="IC5" gate="-2" pin="B"/>
+<wire x1="99.06" y1="-114.3" x2="99.06" y2="-116.84" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="99.06" y="-114.3" grouprefs="TMP_SAFE"/>
+<wire x1="99.06" y1="-114.3" x2="99.06" y2="-111.76" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="99.06" y1="-114.3" x2="86.36" y2="-114.3" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<pinref part="IC5" gate="-4" pin="Y"/>
+</segment>
+</net>
+<net name="N$45" class="0">
+<segment>
+<wire x1="66.04" y1="-111.76" x2="66.04" y2="-114.3" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="66.04" y1="-114.3" x2="63.5" y2="-114.3" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="63.5" y1="-114.3" x2="63.5" y2="-106.68" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="66.04" y="-114.3" grouprefs="TMP_SAFE"/>
+<pinref part="R32" gate="G$1" pin="1"/>
+<pinref part="T4" gate="G$1" pin="C"/>
+<wire x1="50.8" y1="-109.22" x2="50.8" y2="-106.68" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<pinref part="R33" gate="G$1" pin="2"/>
+<wire x1="55.88" y1="-106.68" x2="55.88" y2="-109.22" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="55.88" y1="-106.68" x2="50.8" y2="-106.68" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="50.8" y="-106.68" grouprefs="TMP_SAFE"/>
+<wire x1="50.8" y1="-106.68" x2="50.8" y2="-104.14" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<wire x1="63.5" y1="-106.68" x2="55.88" y2="-106.68" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
+<junction x="55.88" y="-106.68" grouprefs="TMP_SAFE"/>
+<pinref part="IC5" gate="-4" pin="A"/>
+<pinref part="IC5" gate="-4" pin="B"/>
+<wire x1="66.04" y1="-114.3" x2="66.04" y2="-116.84" width="0.1524" layer="91" grouprefs="TMP_SAFE"/>
 </segment>
 </net>
 </nets>
