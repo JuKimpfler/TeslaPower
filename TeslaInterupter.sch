@@ -6808,6 +6808,9 @@ Based on the following sources:
 <wire x1="124.46" y1="43.18" x2="124.46" y2="50.8" width="0.1524" layer="91" grouprefs="NE555_IN"/>
 <pinref part="R9" gate="G$1" pin="1"/>
 <wire x1="124.46" y1="50.8" x2="129.54" y2="50.8" width="0.1524" layer="91" grouprefs="NE555_IN"/>
+<pinref part="R10" gate="1" pin="1"/>
+<wire x1="129.54" y1="48.26" x2="129.54" y2="50.8" width="0.1524" layer="91"/>
+<junction x="129.54" y="50.8"/>
 </segment>
 </net>
 <net name="TRIG_555" class="0">

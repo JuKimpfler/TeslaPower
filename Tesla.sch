@@ -12942,13 +12942,13 @@ TORX173.pdf</description>
 <attribute name="NAME" x="165.1" y="35.814" size="1.778" layer="95" align="bottom-center"/>
 <attribute name="VALUE" x="160.02" y="34.036" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="R23" gate="G$1" x="157.48" y="30.48" smashed="yes" grouprefs="DRIVER">
-<attribute name="NAME" x="162.56" y="30.734" size="1.778" layer="95" align="bottom-center"/>
-<attribute name="VALUE" x="157.48" y="28.956" size="1.778" layer="96" align="top-center"/>
+<instance part="R23" gate="G$1" x="160.02" y="30.48" smashed="yes" grouprefs="DRIVER">
+<attribute name="NAME" x="165.1" y="30.734" size="1.778" layer="95" align="bottom-center"/>
+<attribute name="VALUE" x="160.02" y="28.956" size="1.778" layer="96" align="top-center"/>
 </instance>
-<instance part="J5" gate="G$1" x="185.42" y="30.48" smashed="yes" grouprefs="DRIVER">
-<attribute name="NAME" x="179.07" y="36.195" size="1.778" layer="95"/>
-<attribute name="VALUE" x="179.07" y="25.4" size="1.778" layer="96"/>
+<instance part="J5" gate="G$1" x="193.04" y="30.48" smashed="yes" grouprefs="DRIVER">
+<attribute name="NAME" x="186.69" y="36.195" size="1.778" layer="95"/>
+<attribute name="VALUE" x="186.69" y="25.4" size="1.778" layer="96"/>
 </instance>
 <instance part="GND21" gate="GND" x="233.68" y="20.32" smashed="yes" grouprefs="IC">
 <attribute name="VALUE" x="231.14" y="17.78" size="1.778" layer="96"/>
@@ -13017,13 +13017,13 @@ TORX173.pdf</description>
 <attribute name="NAME" x="232.664" y="170.18" size="1.778" layer="95" rot="R90"/>
 <attribute name="TP_SIGNAL_NAME" x="234.95" y="175.26" size="1.778" layer="97"/>
 </instance>
-<instance part="TP6" gate="G$1" x="172.72" y="43.18" smashed="yes">
-<attribute name="NAME" x="171.704" y="40.64" size="1.778" layer="95" rot="R90"/>
-<attribute name="TP_SIGNAL_NAME" x="173.99" y="45.72" size="1.778" layer="97"/>
+<instance part="TP6" gate="G$1" x="182.88" y="43.18" smashed="yes">
+<attribute name="NAME" x="181.864" y="40.64" size="1.778" layer="95" rot="R90"/>
+<attribute name="TP_SIGNAL_NAME" x="184.15" y="45.72" size="1.778" layer="97"/>
 </instance>
-<instance part="TP7" gate="G$1" x="172.72" y="22.86" smashed="yes" rot="R180">
-<attribute name="NAME" x="173.736" y="25.4" size="1.778" layer="95" rot="R270"/>
-<attribute name="TP_SIGNAL_NAME" x="171.45" y="20.32" size="1.778" layer="97" rot="R180"/>
+<instance part="TP7" gate="G$1" x="182.88" y="22.86" smashed="yes" rot="R180">
+<attribute name="NAME" x="183.896" y="25.4" size="1.778" layer="95" rot="R270"/>
+<attribute name="TP_SIGNAL_NAME" x="181.61" y="20.32" size="1.778" layer="97" rot="R180"/>
 </instance>
 <instance part="R25" gate="G$1" x="114.3" y="162.56" smashed="yes" rot="R90" grouprefs="MASSE_STERN">
 <attribute name="NAME" x="112.776" y="162.56" size="1.778" layer="95" rot="R90" align="bottom-center"/>
@@ -13214,9 +13214,9 @@ TORX173.pdf</description>
 <attribute name="NAME" x="81.28" y="-65.278" size="1.778" layer="95"/>
 <attribute name="VALUE" x="81.28" y="-78.74" size="1.778" layer="96"/>
 </instance>
-<instance part="C15" gate="G$1" x="170.18" y="33.02" smashed="yes">
-<attribute name="NAME" x="171.45" y="34.798" size="1.778" layer="95"/>
-<attribute name="VALUE" x="171.45" y="31.242" size="1.778" layer="96" align="top-left"/>
+<instance part="C15" gate="G$1" x="175.26" y="38.1" smashed="yes" rot="R90">
+<attribute name="NAME" x="173.482" y="39.37" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="177.038" y="39.37" size="1.778" layer="96" rot="R90" align="top-left"/>
 </instance>
 </instances>
 <busses>
@@ -13683,7 +13683,7 @@ TORX173.pdf</description>
 <segment>
 <pinref part="U1" gate="A" pin="OUT_B"/>
 <pinref part="R23" gate="G$1" pin="1"/>
-<wire x1="149.86" y1="30.48" x2="152.4" y2="30.48" width="0.1524" layer="91" grouprefs="DRIVER"/>
+<wire x1="149.86" y1="30.48" x2="154.94" y2="30.48" width="0.1524" layer="91" grouprefs="DRIVER"/>
 </segment>
 </net>
 <net name="GND_HV" class="0">
@@ -13907,38 +13907,37 @@ TORX173.pdf</description>
 </net>
 <net name="N$11" class="0">
 <segment>
-<pinref part="C15" gate="G$1" pin="1"/>
-<wire x1="167.64" y1="38.1" x2="170.18" y2="38.1" width="0.1524" layer="91"/>
-<wire x1="167.64" y1="35.56" x2="167.64" y2="38.1" width="0.1524" layer="91"/>
-<pinref part="R22" gate="G$1" pin="2"/>
-<wire x1="165.1" y1="35.56" x2="167.64" y2="35.56" width="0.1524" layer="91" grouprefs="DRIVER"/>
 <pinref part="J5" gate="G$1" pin="1"/>
-<wire x1="175.26" y1="33.02" x2="177.8" y2="33.02" width="0.1524" layer="91" grouprefs="DRIVER"/>
+<wire x1="182.88" y1="33.02" x2="185.42" y2="33.02" width="0.1524" layer="91" grouprefs="DRIVER"/>
 <pinref part="TP6" gate="G$1" pin="TP"/>
-<wire x1="172.72" y1="40.64" x2="172.72" y2="38.1" width="0.1524" layer="91"/>
-<wire x1="170.18" y1="38.1" x2="172.72" y2="38.1" width="0.1524" layer="91"/>
-<junction x="170.18" y="38.1"/>
-<junction x="172.72" y="38.1"/>
-<wire x1="172.72" y1="38.1" x2="175.26" y2="38.1" width="0.1524" layer="91"/>
-<wire x1="175.26" y1="38.1" x2="175.26" y2="33.02" width="0.1524" layer="91"/>
+<wire x1="182.88" y1="40.64" x2="182.88" y2="38.1" width="0.1524" layer="91"/>
+<pinref part="C15" gate="G$1" pin="2"/>
+<wire x1="182.88" y1="38.1" x2="182.88" y2="33.02" width="0.1524" layer="91"/>
+<wire x1="182.88" y1="38.1" x2="180.34" y2="38.1" width="0.1524" layer="91"/>
+<junction x="182.88" y="38.1"/>
 </segment>
 </net>
 <net name="N$32" class="0">
 <segment>
-<pinref part="C15" gate="G$1" pin="2"/>
-<wire x1="167.64" y1="27.94" x2="170.18" y2="27.94" width="0.1524" layer="91"/>
-<wire x1="167.64" y1="30.48" x2="167.64" y2="27.94" width="0.1524" layer="91"/>
-<pinref part="R23" gate="G$1" pin="2"/>
-<wire x1="162.56" y1="30.48" x2="167.64" y2="30.48" width="0.1524" layer="91" grouprefs="DRIVER"/>
 <pinref part="J5" gate="G$1" pin="2"/>
 <pinref part="TP7" gate="G$1" pin="TP"/>
-<wire x1="175.26" y1="30.48" x2="177.8" y2="30.48" width="0.1524" layer="91" grouprefs="DRIVER"/>
-<wire x1="172.72" y1="25.4" x2="172.72" y2="27.94" width="0.1524" layer="91"/>
-<wire x1="170.18" y1="27.94" x2="172.72" y2="27.94" width="0.1524" layer="91"/>
-<junction x="170.18" y="27.94"/>
-<junction x="172.72" y="27.94"/>
-<wire x1="175.26" y1="30.48" x2="175.26" y2="27.94" width="0.1524" layer="91"/>
-<wire x1="175.26" y1="27.94" x2="172.72" y2="27.94" width="0.1524" layer="91"/>
+<wire x1="182.88" y1="30.48" x2="185.42" y2="30.48" width="0.1524" layer="91" grouprefs="DRIVER"/>
+<wire x1="182.88" y1="30.48" x2="182.88" y2="27.94" width="0.1524" layer="91"/>
+<wire x1="182.88" y1="27.94" x2="182.88" y2="25.4" width="0.1524" layer="91"/>
+<junction x="182.88" y="27.94"/>
+<wire x1="167.64" y1="30.48" x2="167.64" y2="27.94" width="0.1524" layer="91"/>
+<pinref part="R23" gate="G$1" pin="2"/>
+<wire x1="165.1" y1="30.48" x2="167.64" y2="30.48" width="0.1524" layer="91" grouprefs="DRIVER"/>
+<wire x1="182.88" y1="27.94" x2="167.64" y2="27.94" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="N$36" class="0">
+<segment>
+<wire x1="167.64" y1="35.56" x2="167.64" y2="38.1" width="0.1524" layer="91"/>
+<pinref part="R22" gate="G$1" pin="2"/>
+<wire x1="165.1" y1="35.56" x2="167.64" y2="35.56" width="0.1524" layer="91" grouprefs="DRIVER"/>
+<pinref part="C15" gate="G$1" pin="1"/>
+<wire x1="170.18" y1="38.1" x2="167.64" y2="38.1" width="0.1524" layer="91"/>
 </segment>
 </net>
 </nets>
