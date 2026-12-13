@@ -5973,95 +5973,787 @@ Based on the following sources:
 <attribute name="PROJEKT" value="TeslaPower"/>
 <attribute name="PRUEFER" value=""/>
 <attribute name="PRUEF_DATUM" value=""/>
+<attribute name="SPICEMODEL" value="SIM_NOPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
 <attribute name="URSPRUNG" value="TeslaPower"/>
 <attribute name="VERSION" value="V1"/>
 </part>
-<part name="MNT2" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3"/>
-<part name="MNT3" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3"/>
-<part name="MNT4" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3"/>
-<part name="J4" library="1_Robo-Connect" deviceset="XT60?-M" device="UPB" package3d_urn="urn:adsk.eagle:package:26685200/6"/>
-<part name="GND10" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="C6" library="1_Robo-Passiv" deviceset="CPOL-EU_*-?" device="E2.5-6.3" package3d_urn="urn:adsk.eagle:package:26767787/5" technology="100U-25V" value="100µ/25V"/>
-<part name="GND11" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="IC1" library="1_Robo-IC" deviceset="TSR_1-*" device="" package3d_urn="urn:adsk.eagle:package:26714421/4" technology="2450"/>
-<part name="GND12" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="C7" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
-<part name="GND13" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="SUPPLY4" library="1_Robo-Supply" deviceset="+5V" device=""/>
-<part name="SUPPLY5" library="1_Robo-Supply" deviceset="VBAT-3S" device=""/>
-<part name="C12" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
-<part name="GND1" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="C13" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
-<part name="SUPPLY15" library="1_Robo-Supply" deviceset="+5V" device=""/>
-<part name="GND3" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="MNT1" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3"/>
-<part name="OX1" library="toshiba" library_urn="urn:adsk.eagle:library:388" deviceset="TOTX173" device="" package3d_urn="urn:adsk.eagle:package:28023/1"/>
-<part name="SW1" library="1_Robo-Switch" deviceset="SW_SPDT" device="_25136NH" package3d_urn="urn:adsk.eagle:package:26768759/4"/>
-<part name="GND2" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="R1" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="6K8" value="6k8"/>
-<part name="R2" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="1K" value="1k"/>
-<part name="R3" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="470" value="470"/>
-<part name="SUPPLY1" library="1_Robo-Supply" deviceset="+5V" device=""/>
-<part name="SUPPLY2" library="1_Robo-Supply" deviceset="+5V" device=""/>
-<part name="J1" library="1_Robo-Connect" deviceset="PSS-1X2" device="G" package3d_urn="urn:adsk.eagle:package:26685192/4" value="Klinke"/>
-<part name="C1" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
-<part name="C2" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
-<part name="C3" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
-<part name="C4" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
-<part name="GND4" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="R4" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="100K" value="100k"/>
-<part name="D1" library="1_Robo-Diode" deviceset="DIODE-*-?" device="SOD523" package3d_urn="urn:adsk.eagle:package:26712339/5" technology="1N4148" value="1N4148"/>
-<part name="GND5" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="GND6" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="T1" library="1_Robo-Transistor" deviceset="BC847" device="" package3d_urn="urn:adsk.eagle:package:26714431/4"/>
-<part name="GND7" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="R5" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="10K" value="10k"/>
-<part name="SUPPLY3" library="1_Robo-Supply" deviceset="+5V" device=""/>
-<part name="IC2" library="74xx-eu" library_urn="urn:adsk.eagle:library:85" deviceset="74*14" device="N" package3d_urn="urn:adsk.eagle:package:16407/2" technology="HC">
-<attribute name="SPICEPREFIX" value="I"/>
+<part name="MNT2" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3" value="MOUNT-HOLE3.3">
+<attribute name="SPICEMODEL" value="SIM_NOPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
 </part>
-<part name="C5" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
-<part name="R6" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="22K" value="22k"/>
-<part name="D2" library="1_Robo-Diode" deviceset="DIODE-*-?" device="SOD523" package3d_urn="urn:adsk.eagle:package:26712339/5" technology="1N4148" value="1N4148"/>
-<part name="GND8" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="GND9" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="R7" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="4K7" value="4k7"/>
-<part name="U1" library="NE555" deviceset="NE555DR" device="D8"/>
-<part name="R8" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="82K" value="82k"/>
-<part name="D3" library="1_Robo-Diode" deviceset="DIODE-*-?" device="SOD523" package3d_urn="urn:adsk.eagle:package:26712339/5" technology="1N4148" value="1N4148"/>
-<part name="R9" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="4K7" value="4k7"/>
-<part name="R10" library="1_Robo-Passiv" deviceset="POT" device="_RK09D113V" package3d_urn="urn:adsk.eagle:package:26767779/5" value="100K"/>
-<part name="SUPPLY6" library="1_Robo-Supply" deviceset="+5V" device=""/>
-<part name="SUPPLY7" library="1_Robo-Supply" deviceset="+5V" device=""/>
-<part name="GND14" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="SUPPLY8" library="1_Robo-Supply" deviceset="+5V" device=""/>
-<part name="C8" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
-<part name="C9" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
-<part name="SUPPLY9" library="1_Robo-Supply" deviceset="+5V" device=""/>
-<part name="GND15" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="GND16" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="C10" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="15N" value="15n"/>
-<part name="GND17" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="LED1" library="1_Robo-Diode" deviceset="LED-*-?" device="1206" package3d_urn="urn:adsk.eagle:package:26712349/5" technology="RED" value="RED"/>
-<part name="LED2" library="1_Robo-Diode" deviceset="LED-*-?" device="1206" package3d_urn="urn:adsk.eagle:package:26712349/5" technology="RED" value="RED"/>
-<part name="GND18" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="GND19" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="R11" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="1K" value="1k"/>
-<part name="R12" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="1K" value="1k"/>
-<part name="LED3" library="1_Robo-Diode" deviceset="LED-*-?" device="1206" package3d_urn="urn:adsk.eagle:package:26712349/5" technology="RED" value="RED"/>
-<part name="GND20" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="R13" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="1K" value="1k"/>
-<part name="SUPPLY11" library="1_Robo-Supply" deviceset="VBAT-3S" device=""/>
-<part name="LED4" library="1_Robo-Diode" deviceset="LED-*-?" device="1206" package3d_urn="urn:adsk.eagle:package:26712349/5" technology="RED" value="RED"/>
-<part name="GND21" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="R14" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="470" value="470"/>
-<part name="SUPPLY10" library="1_Robo-Supply" deviceset="+5V" device=""/>
-<part name="SUPPLY12" library="1_Robo-Supply" deviceset="+5V" device=""/>
-<part name="GND22" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="C11" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n"/>
-<part name="SUPPLY13" library="1_Robo-Supply" deviceset="+5V" device=""/>
-<part name="GND23" library="1_Robo-Supply" deviceset="GND" device=""/>
-<part name="GND24" library="1_Robo-Supply" deviceset="GND" device=""/>
+<part name="MNT3" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3" value="MOUNT-HOLE3.3">
+<attribute name="SPICEMODEL" value="SIM_NOPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="MNT4" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3" value="MOUNT-HOLE3.3">
+<attribute name="SPICEMODEL" value="SIM_NOPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="J4" library="1_Robo-Connect" deviceset="XT60?-M" device="UPB" package3d_urn="urn:adsk.eagle:package:26685200/6">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="+" pinorder="1"/>
+<pinmap gate="G$1" pin="-" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="LINK1M"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND10" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEGROUND" value=""/>
+</part>
+<part name="C6" library="1_Robo-Passiv" deviceset="CPOL-EU_*-?" device="E2.5-6.3" package3d_urn="urn:adsk.eagle:package:26767787/5" technology="100U-25V" value="100u">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="+" pinorder="1"/>
+<pinmap gate="G$1" pin="-" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="RATING" value="25V"/>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="GND11" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="IC1" library="1_Robo-IC" deviceset="TSR_1-*" device="" package3d_urn="urn:adsk.eagle:package:26714421/4" technology="2450" value="TSR_1-2450">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="GND" pinorder="2"/>
+<pinmap gate="G$1" pin="VI" pinorder="1"/>
+<pinmap gate="G$1" pin="VO" pinorder="3"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="TSR_1"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND12" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="C7" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="GND13" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="SUPPLY4" library="1_Robo-Supply" deviceset="+5V" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="+5V" pin="+5V" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="SUPPLY5" library="1_Robo-Supply" deviceset="VBAT-3S" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="VBAT-3S" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="C12" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="GND1" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="C13" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="SUPPLY15" library="1_Robo-Supply" deviceset="+5V" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="+5V" pin="+5V" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND3" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="MNT1" library="1_Robo-Mechanik" deviceset="MOUNT-HOLE" device="3.3" package3d_urn="urn:adsk.eagle:package:35087691/3" value="MOUNT-HOLE3.3">
+<attribute name="SPICEMODEL" value="SIM_NOPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="OX1" library="toshiba" library_urn="urn:adsk.eagle:library:388" deviceset="TOTX173" device="" package3d_urn="urn:adsk.eagle:package:28023/1" value="TOTX173">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="GND" pinorder="2"/>
+<pinmap gate="G$1" pin="IN" pinorder="4"/>
+<pinmap gate="G$1" pin="RLED" pinorder="3"/>
+<pinmap gate="G$1" pin="VCC" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="ISO4G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="SW1" library="1_Robo-Switch" deviceset="SW_SPDT" device="_25136NH" package3d_urn="urn:adsk.eagle:package:26768759/4">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="C" pinorder="1"/>
+<pinmap gate="G$1" pin="NC" pinorder="3"/>
+<pinmap gate="G$1" pin="NO" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SW_SPDT"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND2" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="R1" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="6K8" value="6.8k">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="R2" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="1K" value="1k">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="R3" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="470" value="470">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="SUPPLY1" library="1_Robo-Supply" deviceset="+5V" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="+5V" pin="+5V" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="SUPPLY2" library="1_Robo-Supply" deviceset="+5V" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="+5V" pin="+5V" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="J1" library="1_Robo-Connect" deviceset="PSS-1X2" device="G" package3d_urn="urn:adsk.eagle:package:26685192/4" value="Klinke">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="ISO2G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="C1" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="C2" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="C3" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="C4" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="GND4" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="R4" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="100K" value="100k">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="D1" library="1_Robo-Diode" deviceset="DIODE-*-?" device="SOD523" package3d_urn="urn:adsk.eagle:package:26712339/5" technology="1N4148" value="1N4148">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="A" pinorder="1"/>
+<pinmap gate="G$1" pin="C" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="DIODE_GEN"/>
+<attribute name="SPICEPREFIX" value="D"/>
+</part>
+<part name="GND5" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND6" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="T1" library="1_Robo-Transistor" deviceset="BC847" device="" package3d_urn="urn:adsk.eagle:package:26714431/4" value="BC847">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="B" pinorder="2"/>
+<pinmap gate="G$1" pin="C" pinorder="1"/>
+<pinmap gate="G$1" pin="E" pinorder="3"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="BC847"/>
+<attribute name="SPICEPREFIX" value="Q"/>
+</part>
+<part name="GND7" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="R5" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="10K" value="10k">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="SUPPLY3" library="1_Robo-Supply" deviceset="+5V" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="+5V" pin="+5V" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="IC2" library="74xx-eu" library_urn="urn:adsk.eagle:library:85" deviceset="74*14" device="N" package3d_urn="urn:adsk.eagle:package:16407/2" technology="HC" value="74HC14N">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="no">
+<pinmap gate="A" pin="I" pinorder="3"/>
+<pinmap gate="A" pin="O" pinorder="4"/>
+<pinmap gate="B" pin="I" pinorder="5"/>
+<pinmap gate="B" pin="O" pinorder="6"/>
+<pinmap gate="C" pin="I" pinorder="7"/>
+<pinmap gate="C" pin="O" pinorder="8"/>
+<pinmap gate="D" pin="I" pinorder="9"/>
+<pinmap gate="D" pin="O" pinorder="10"/>
+<pinmap gate="E" pin="I" pinorder="11"/>
+<pinmap gate="E" pin="O" pinorder="12"/>
+<pinmap gate="F" pin="I" pinorder="13"/>
+<pinmap gate="F" pin="O" pinorder="14"/>
+<pinmap gate="P" pin="GND" pinorder="2"/>
+<pinmap gate="P" pin="VCC" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="74HC14"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="C5" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="R6" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="22K" value="22k">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="D2" library="1_Robo-Diode" deviceset="DIODE-*-?" device="SOD523" package3d_urn="urn:adsk.eagle:package:26712339/5" technology="1N4148" value="1N4148">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="A" pinorder="1"/>
+<pinmap gate="G$1" pin="C" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="DIODE_GEN"/>
+<attribute name="SPICEPREFIX" value="D"/>
+</part>
+<part name="GND8" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND9" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="R7" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="4K7" value="4.7k">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="U1" library="NE555" deviceset="NE555DR" device="D8" value="NE555DRD8">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="A" pin="CONT" pinorder="5"/>
+<pinmap gate="A" pin="DISCH" pinorder="7"/>
+<pinmap gate="A" pin="GND" pinorder="1"/>
+<pinmap gate="A" pin="OUT" pinorder="3"/>
+<pinmap gate="A" pin="RESET" pinorder="4"/>
+<pinmap gate="A" pin="THRES" pinorder="6"/>
+<pinmap gate="A" pin="TRIG" pinorder="2"/>
+<pinmap gate="A" pin="VCC" pinorder="8"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="NE555"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="R8" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="82K" value="82k">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="D3" library="1_Robo-Diode" deviceset="DIODE-*-?" device="SOD523" package3d_urn="urn:adsk.eagle:package:26712339/5" technology="1N4148" value="1N4148">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="A" pinorder="1"/>
+<pinmap gate="G$1" pin="C" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="DIODE_GEN"/>
+<attribute name="SPICEPREFIX" value="D"/>
+</part>
+<part name="R9" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="4K7" value="4.7k">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="R10" library="1_Robo-Passiv" deviceset="POT" device="_RK09D113V" package3d_urn="urn:adsk.eagle:package:26767779/5" value="100k">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="1" pin="1" pinorder="1"/>
+<pinmap gate="1" pin="2" pinorder="2"/>
+<pinmap gate="1" pin="3" pinorder="3"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="POT"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="SUPPLY6" library="1_Robo-Supply" deviceset="+5V" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="+5V" pin="+5V" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="SUPPLY7" library="1_Robo-Supply" deviceset="+5V" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="+5V" pin="+5V" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND14" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="SUPPLY8" library="1_Robo-Supply" deviceset="+5V" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="+5V" pin="+5V" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="C8" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="C9" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="SUPPLY9" library="1_Robo-Supply" deviceset="+5V" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="+5V" pin="+5V" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND15" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND16" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="C10" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="15N" value="15n">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="GND17" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="LED1" library="1_Robo-Diode" deviceset="LED-*-?" device="1206" package3d_urn="urn:adsk.eagle:package:26712349/5" technology="RED" value="RED">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="A" pinorder="1"/>
+<pinmap gate="G$1" pin="C" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="LED"/>
+<attribute name="SPICEPREFIX" value="D"/>
+</part>
+<part name="LED2" library="1_Robo-Diode" deviceset="LED-*-?" device="1206" package3d_urn="urn:adsk.eagle:package:26712349/5" technology="RED" value="RED">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="A" pinorder="1"/>
+<pinmap gate="G$1" pin="C" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="LED"/>
+<attribute name="SPICEPREFIX" value="D"/>
+</part>
+<part name="GND18" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND19" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="R11" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="1K" value="1k">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="R12" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="1K" value="1k">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="LED3" library="1_Robo-Diode" deviceset="LED-*-?" device="1206" package3d_urn="urn:adsk.eagle:package:26712349/5" technology="RED" value="RED">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="A" pinorder="1"/>
+<pinmap gate="G$1" pin="C" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="LED"/>
+<attribute name="SPICEPREFIX" value="D"/>
+</part>
+<part name="GND20" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="R13" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="1K" value="1k">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="SUPPLY11" library="1_Robo-Supply" deviceset="VBAT-3S" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="VBAT-3S" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="LED4" library="1_Robo-Diode" deviceset="LED-*-?" device="1206" package3d_urn="urn:adsk.eagle:package:26712349/5" technology="RED" value="RED">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="A" pinorder="1"/>
+<pinmap gate="G$1" pin="C" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="LED"/>
+<attribute name="SPICEPREFIX" value="D"/>
+</part>
+<part name="GND21" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="R14" library="1_Robo-Passiv" deviceset="R-EU_*-?" device="R1206" package3d_urn="urn:adsk.eagle:package:26767783/4" technology="470" value="470">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="R"/>
+</part>
+<part name="SUPPLY10" library="1_Robo-Supply" deviceset="+5V" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="+5V" pin="+5V" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="SUPPLY12" library="1_Robo-Supply" deviceset="+5V" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="+5V" pin="+5V" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND22" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="C11" library="1_Robo-Passiv" deviceset="C-EU_*-?" device="C1206" package3d_urn="urn:adsk.eagle:package:26767789/4" technology="100N" value="100n">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="G$1" pin="1" pinorder="1"/>
+<pinmap gate="G$1" pin="2" pinorder="2"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEPREFIX" value="C"/>
+</part>
+<part name="SUPPLY13" library="1_Robo-Supply" deviceset="+5V" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="+5V" pin="+5V" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_TIE1G"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND23" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
+<part name="GND24" library="1_Robo-Supply" deviceset="GND" device="">
+<spice>
+<pinmapping isusermap="yes" isdevicewide="yes">
+<pinmap gate="GND" pin="GND" pinorder="1"/>
+</pinmapping>
+</spice>
+<attribute name="SPICEMODEL" value="SIM_GNDPIN"/>
+<attribute name="SPICEPREFIX" value="X"/>
+</part>
 </parts>
 <sheets>
 <sheet>
@@ -6939,6 +7631,12 @@ packages will not be understood (or retained) with this version.
 Since Version 9.5, EAGLE supports persistent groups with
 schematics, and board files. Those persistent groups
 will not be understood (or retained) with this version.
+</note>
+<note version="8.4" severity="warning">
+Since Version 8.4, EAGLE supports properties for SPICE simulation. 
+Probes in schematics and SPICE mapping objects found in parts and library devices
+will not be understood with this version. Update EAGLE to the latest version
+for full support of SPICE simulation. 
 </note>
 </compatibility>
 </eagle>

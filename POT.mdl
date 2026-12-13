@@ -1,0 +1,5 @@
+.SUBCKT POT 1 2 3
+* Potentiometer 100k, Schleifer Mitte (Position nicht simulierbar)
+RA 1 2 50k
+RB 2 3 50k
+.ENDS POT

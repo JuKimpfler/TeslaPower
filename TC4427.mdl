@@ -1,0 +1,6 @@
+.SUBCKT TC4427 1 2 3 4 5 6
+BA OUTA_INT 2 V = { V(3) > V(1)/2 ? V(1) : 0 }
+RA OUTA_INT 5 1.5
+BB OUTB_INT 2 V = { V(4) > V(1)/2 ? V(1) : 0 }
+RB OUTB_INT 6 1.5
+.ENDS TC4427

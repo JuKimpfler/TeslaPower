@@ -1,0 +1,2 @@
+* BZV55-C15 - Zener-Diode 15V (Name ohne Bindestrich fuer ngspice-26)
+.MODEL BZV55C15 D(IS=5e-15 RS=1.2 N=1.1 BV=15 IBV=5m)
