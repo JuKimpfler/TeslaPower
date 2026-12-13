@@ -1,0 +1,81 @@
+
+Circuit: * spicenetlist
+
+Doing analysis at TEMP = 0.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
++5v                                          0
+n_13                                         0
+out_555                                      0
+n_2                                          0
+n_9                                          0
+totx_led                                     0
+n_1                                          0
+n_10                                         0
+n_11                                         0
+n_7                                          0
+n_6                                          0
+trig_555                                     0
+n_12                                         0
+n_15                                         0
+n_5                                          0
+n_4                                          0
+n_3                                          0
+vbat-3s                                      0
+n_14                                         0
+x_ic2.f1                                     0
+x_ic2.gs1_int1                               0
+x_ic2.gr1_int1                               0
+x_ic2.n1                                     0
+x_ic2.f2                                     0
+x_ic2.gs2_int1                               0
+x_ic2.gr2_int1                               0
+x_ic2.n2                                     0
+n_8                                          0
+x_ic2.f3                                     0
+x_ic2.gs3_int1                               0
+x_ic2.gr3_int1                               0
+x_ic2.n3                                     0
+audio_int                                    0
+x_ic2.f4                                     0
+x_ic2.gs4_int1                               0
+x_ic2.gr4_int1                               0
+x_ic2.n4                                     0
+x_ic2.nd4                                    0
+n_16                                         0
+ctl_555                                      0
+x_ic1.n1                                     0
+x_u1.ff                                      0
+x_u1.gset_int1                               0
+x_u1.grst_int1                               0
+x_u1.nout                                    0
+x_u1.ncont                                   0
+b.x_u1.bcont#branch                          0
+b.x_u1.bout#branch                           0
+b.x_u1.bgrst#branch                          0
+b.x_u1.bgset#branch                          0
+b.x_ic1.b1#branch                            0
+b.x_ic2.b4#branch                            0
+b.x_ic2.bgr4#branch                          0
+b.x_ic2.bgs4#branch                          0
+b.x_ic2.b3#branch                            0
+b.x_ic2.bgr3#branch                          0
+b.x_ic2.bgs3#branch                          0
+b.x_ic2.b2#branch                            0
+b.x_ic2.bgr2#branch                          0
+b.x_ic2.bgs2#branch                          0
+b.x_ic2.b1#branch                            0
+b.x_ic2.bgr1#branch                          0
+b.x_ic2.bgs1#branch                          0
+v_v1#branch                                  0
+
+
+No. of Data Rows : 1206
+ASCII raw file
+
+Note: No ".plot", ".print", or ".fourier" lines; no simulations run

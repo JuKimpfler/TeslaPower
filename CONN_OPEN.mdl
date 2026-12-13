@@ -1,0 +1,4 @@
+* CONN_OPEN - 2-Pin-Stecker-Platzhalter (fuer Simulation offen, nicht kurz)
+.SUBCKT CONN_OPEN 1 2
+R1 1 2 1e9
+.ENDS CONN_OPEN

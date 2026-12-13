@@ -1,0 +1,18 @@
+* NE555 - Verhaltensmodell fuer ngspice-26 (kein ddt, kein limit)
+* Ports: 1=GND 2=TRIG 3=OUT 4=RESET 5=CONT 6=THRES 7=DISCH 8=VCC
+* DC/Start: time<1ms -> OUT hart HIGH, DISCH aus (OP konvergiert garantiert,
+* Astabil startet aus voll geladenem Kondensator). Danach normale Kipplogik.
+.SUBCKT NE555 1 2 3 4 5 6 7 8
+RFF FF 0 1e13
+CFF FF 0 1n IC=0
+GSET 0 FF VALUE = { V(2) < V(8)/3 ? 1m : 0 }
+GRST FF 0 VALUE = { V(6) > 2*V(8)/3 ? 2m : 0 }
+BOUT NOUT 0 V = { time < 1m ? V(8) : ((V(FF) > V(8)/2 && V(4) > 0.7) ? V(8) : 0) }
+ROUT NOUT 3 10
+BCONT NCONT 0 V = { 2*V(8)/3 }
+RCONT NCONT 5 1k
+BDIS 7 1 I = { time < 1m ? 0 : (V(FF) < V(8)/2 ? (V(7) > 0.1 ? 10m : V(7)/10) : 0) }
+DHI FF 8 N555CLMP
+DLO 0 FF N555CLMP
+.MODEL N555CLMP D(IS=1e-12)
+.ENDS NE555

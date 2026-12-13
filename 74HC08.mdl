@@ -1,12 +1,13 @@
 * 74HC08 - Quad-AND, verhaltensmodelliert (Schwellwert 0.5*VCC)
-.SUBCKT 74HC08 1 2 3 4 5 6 7 8 9 10 11 12 13 14
-* 1=VCC 2=GND; Kanal A: I0=3 I1=4 O=5, B: 6/7/8, C: 9/10/11, D: 12/13/14
+* Variante mit 13 Ports (Kanal C nur Eingaenge, Ausgang intern)
+* Ports: 1=VCC 2=GND; A: 3,4->5; B: 6,7->8; C: 9,10->(intern); D: 11,12->13
+.SUBCKT 74HC08 1 2 3 4 5 6 7 8 9 10 11 12 13
 BA N1 0 V = { (V(3) > V(1)/2 && V(4) > V(1)/2) ? V(1) : 0 }
 RA N1 5 50
 BB N2 0 V = { (V(6) > V(1)/2 && V(7) > V(1)/2) ? V(1) : 0 }
 RB N2 8 50
 BC N3 0 V = { (V(9) > V(1)/2 && V(10) > V(1)/2) ? V(1) : 0 }
-RC N3 11 50
-BD N4 0 V = { (V(12) > V(1)/2 && V(13) > V(1)/2) ? V(1) : 0 }
-RD N4 14 50
+RC3 N3 NC3 50
+BD N4 0 V = { (V(11) > V(1)/2 && V(12) > V(1)/2) ? V(1) : 0 }
+RD N4 13 50
 .ENDS 74HC08

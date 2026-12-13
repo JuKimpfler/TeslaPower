@@ -1,0 +1,30 @@
+* 74HC14_9 - Hex-Inverter, Variante fuer Interrupter-IC2 (9 verbundene Pins)
+* Ports: 1=VCC 2=GND 3=A.I 4=A.O 5=B.I 6=B.O 7=C.I 8=C.O 9=D.I (nur Eingang)
+* Schwellen: steigend 0.7*VCC, fallend 0.3*VCC (RC-Latch, Zeitkonstante 1ns)
+.SUBCKT 74HC14_9 1 2 3 4 5 6 7 8 9
+C1 F1 0 1p IC=0
+RL1 F1 0 1G
+GS1 0 F1 VALUE = { V(3) > 0.7*V(1) ? (V(1)-V(F1))/1k : 0 }
+GR1 F1 0 VALUE = { V(3) < 0.3*V(1) ? V(F1)/1k : 0 }
+B1 N1 0 V = { V(F1) > 0.5*V(1) ? 0 : V(1) }
+R1 N1 4 50
+C2 F2 0 1p IC=0
+RL2 F2 0 1G
+GS2 0 F2 VALUE = { V(5) > 0.7*V(1) ? (V(1)-V(F2))/1k : 0 }
+GR2 F2 0 VALUE = { V(5) < 0.3*V(1) ? V(F2)/1k : 0 }
+B2 N2 0 V = { V(F2) > 0.5*V(1) ? 0 : V(1) }
+R2 N2 6 50
+C3 F3 0 1p IC=0
+RL3 F3 0 1G
+GS3 0 F3 VALUE = { V(7) > 0.7*V(1) ? (V(1)-V(F3))/1k : 0 }
+GR3 F3 0 VALUE = { V(7) < 0.3*V(1) ? V(F3)/1k : 0 }
+B3 N3 0 V = { V(F3) > 0.5*V(1) ? 0 : V(1) }
+R3 N3 8 50
+* Kanal D: nur Eingang vorhanden, Ausgang treibt internen Knoten
+C4 F4 0 1p IC=0
+RL4 F4 0 1G
+GS4 0 F4 VALUE = { V(9) > 0.7*V(1) ? (V(1)-V(F4))/1k : 0 }
+GR4 F4 0 VALUE = { V(9) < 0.3*V(1) ? V(F4)/1k : 0 }
+B4 N4 0 V = { V(F4) > 0.5*V(1) ? 0 : V(1) }
+RD4 N4 ND4 50
+.ENDS 74HC14_9

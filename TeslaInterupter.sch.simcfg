@@ -6,7 +6,7 @@
     },
     "dc parameters": {
         "dc end value": "",
-        "dc source": "",
+        "dc source": "V_V1",
         "dc start value": ""
     },
     "settings": {
@@ -27,11 +27,11 @@
         "trtol": "7",
         "vntol": "1e-6"
     },
-    "simulation type": "OP",
+    "simulation type": "TRAN",
     "temperature": 25,
     "tran parameters": {
-        "tran start value": "",
-        "tran stop value": "",
-        "tran tmax": ""
+        "tran start value": "0",
+        "tran stop value": "100m",
+        "tran tmax": "0.0002"
     }
 }

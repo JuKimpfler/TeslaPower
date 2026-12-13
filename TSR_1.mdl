@@ -1,5 +1,5 @@
 .SUBCKT TSR_1 1 2 3
-* TSR_1: VI GND VO, 3.3V-Variante
-B1 N1 2 V = { V(1) > 4.2 ? 3.3 : 0 }
+* TSR_1: VI GND VO, 5.0V-Variante (TSR_1-2450)
+B1 N1 2 V = { V(1) > 4.2 ? 5.0 : 0 }
 R1 N1 3 0.05
 .ENDS TSR_1
