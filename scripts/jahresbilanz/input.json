@@ -1,0 +1,10 @@
+{
+    "verein": {
+        "name": "Musterverein e.V.",
+        "strasse": "Musterstrasse 12",
+        "plz": "12345",
+        "ort": "Musterstadt"
+    },
+    "csv_datei": "bilanz.csv",
+    "pdf_datei": "jahresbilanz.pdf"
+}
