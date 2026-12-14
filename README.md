@@ -13,7 +13,7 @@ Physik-LK28 · Bildungszentrum Markdorf · Roboter-AG BZM
 [![EAGLE Docu](https://github.com/JuKimpfler/TeslaPower/actions/workflows/eagle-docu.yml/badge.svg)](https://github.com/JuKimpfler/TeslaPower/actions/workflows/eagle-docu.yml)
 [![Doku](https://img.shields.io/badge/Doku-GitHub%20Pages-2ea043?logo=github)](https://jukimpfler.github.io/TeslaPower/)
 [![EAGLE](https://img.shields.io/badge/EAGLE-9.6-f26f21)](#pipeline)
-[![Review](https://img.shields.io/badge/Schaltplan--Review-Fehler.md-d29922)](docs/Fehler.md)
+[![Review](https://img.shields.io/badge/Platinentest-Fehler.md-d29922)](docs/Fehler.md)
 
 [📘 Online-Doku](https://jukimpfler.github.io/TeslaPower/) ·
 [🔍 iBOM Tesla](https://jukimpfler.github.io/TeslaPower/iBOM/Tesla_ibom.html) ·
@@ -43,8 +43,8 @@ Physik-LK28 · Bildungszentrum Markdorf · Roboter-AG BZM
 | ✅ Prüfbericht | [Tesla-checks.md](https://github.com/JuKimpfler/TeslaPower/blob/eagle-docs/checks/Tesla-checks.md) | [TeslaInterupter-checks.md](https://github.com/JuKimpfler/TeslaPower/blob/eagle-docs/checks/TeslaInterupter-checks.md) |
 
 > [!WARNING]
-> Der Schaltplan-Review hat **3 kritische Fehler** gefunden (u. a. IC2 im Interrupter ohne Versorgung und C13 nicht am
-> TORX173). Details und Lösungen stehen in **[Fehler.md](docs/Fehler.md)**.
+> Der Review dokumentiert offene Risiken zu Bauteilauswahl, GDT-Ansteuerung und Platinenfertigung. Aktuell behobene
+> Befunde und Prüfumfang stehen in **[Fehler.md](docs/Fehler.md)**.
 
 ---
 
