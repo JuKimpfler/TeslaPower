@@ -13,12 +13,12 @@ Physik-LK28 · Bildungszentrum Markdorf · Roboter-AG BZM
 [![EAGLE Docu](https://github.com/JuKimpfler/TeslaPower/actions/workflows/eagle-docu.yml/badge.svg)](https://github.com/JuKimpfler/TeslaPower/actions/workflows/eagle-docu.yml)
 [![Doku](https://img.shields.io/badge/Doku-GitHub%20Pages-2ea043?logo=github)](https://jukimpfler.github.io/TeslaPower/)
 [![EAGLE](https://img.shields.io/badge/EAGLE-9.6-f26f21)](#pipeline)
-[![Review](https://img.shields.io/badge/Schaltplan--Review-Fehler.md-d29922)](Fehler.md)
+[![Review](https://img.shields.io/badge/Schaltplan--Review-Fehler.md-d29922)](docs/Fehler.md)
 
 [📘 Online-Doku](https://jukimpfler.github.io/TeslaPower/) ·
 [🔍 iBOM Tesla](https://jukimpfler.github.io/TeslaPower/iBOM/Tesla_ibom.html) ·
 [🔍 iBOM Interrupter](https://jukimpfler.github.io/TeslaPower/iBOM/TeslaInterupter_ibom.html) ·
-[🐞 Fehlerliste](Fehler.md)
+[🐞 Fehlerliste](docs/Fehler.md)
 
 </div>
 
@@ -44,7 +44,7 @@ Physik-LK28 · Bildungszentrum Markdorf · Roboter-AG BZM
 
 > [!WARNING]
 > Der Schaltplan-Review hat **3 kritische Fehler** gefunden (u. a. IC2 im Interrupter ohne Versorgung und C13 nicht am
-> TORX173). Details und Lösungen stehen in **[Fehler.md](Fehler.md)**.
+> TORX173). Details und Lösungen stehen in **[Fehler.md](docs/Fehler.md)**.
 
 ---
 
@@ -102,8 +102,10 @@ Physik-LK28 · Bildungszentrum Markdorf · Roboter-AG BZM
 ```
 ├── Tesla.sch / Tesla.brd                      Leistungsteil (EAGLE 9)
 ├── TeslaInterupter.sch / TeslaInterupter.brd  Interrupter (EAGLE 9)
-├── Platinen.zip                               Archiv der Design-Dateien
-├── Fehler.md                                  Schaltplan-Review
+├── models/                                    SPICE-Modelle
+├── simulation/                                Simulationsergebnisse und -einstellungen
+├── archive/                                    ZIP-Archiv und gesicherte Dateiversionen
+├── docs/Fehler.md                              Schaltplan-Review
 ├── scripts/eagle_render.py                    Doku-Generator (Renderings, PDFs, BOM, Prüfbericht)
 └── .github/workflows/eagle-docu.yml           CI-Pipeline
 ```
